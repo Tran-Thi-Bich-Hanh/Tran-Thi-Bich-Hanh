@@ -1,0 +1,57 @@
+name: Update Contribution Waves
+
+on:
+  schedule:
+    # Run every 12 hours
+    - cron: "0 */12 * * *"
+  workflow_dispatch:
+  push:
+    branches:
+      - main
+    paths:
+      - ".github/workflows/update-activity-graph.yml"
+      - ".github/scripts/generate-activity-graph.mjs"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: update-activity-graph
+  cancel-in-progress: true
+
+jobs:
+  update-graph:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: "20"
+
+      - name: Generate Contribution Waves SVGs
+        env:
+          GITHUB_USERNAME: ${{ github.repository_owner }}
+          GITHUB_TOKEN: ${{ secrets.GH_STATS_TOKEN || secrets.GITHUB_TOKEN }}
+          OUTPUT_DIR: dist
+        run: node .github/scripts/generate-activity-graph.mjs
+
+      - name: Publish SVGs to output branch
+        run: |
+          set -euo pipefail
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+
+          TEMP_DIR="$(mktemp -d)"
+          cp dist/activity-graph-dark.svg dist/activity-graph-light.svg "$TEMP_DIR/"
+
+          git checkout --orphan output
+          git rm -rf --quiet .
+          git clean -fdq
+
+          cp "$TEMP_DIR/activity-graph-dark.svg" "$TEMP_DIR/activity-graph-light.svg" .
+          git add activity-graph-dark.svg activity-graph-light.svg
+          git commit -m "chore: update contribution waves activity graph"
+          git push --force origin output

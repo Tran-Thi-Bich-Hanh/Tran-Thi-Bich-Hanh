@@ -217,9 +217,9 @@
 
   <a href="https://github.com/Tran-Thi-Bich-Hanh">
     <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-activity-graph.vercel.app/graph?username=Tran-Thi-Bich-Hanh&custom_title=Contribution%20Waves&bg_color=0d1117&color=E2E8F0&line=7DD3FC&point=F9A8D4&area=true&area_color=38BDF8&hide_border=true" />
-      <source media="(prefers-color-scheme: light)" srcset="https://github-readme-activity-graph.vercel.app/graph?username=Tran-Thi-Bich-Hanh&custom_title=Contribution%20Waves&bg_color=ffffff&color=16324F&line=38BDF8&point=FB7185&area=true&area_color=BAE6FD&hide_border=true" />
-      <img src="https://github-readme-activity-graph.vercel.app/graph?username=Tran-Thi-Bich-Hanh&custom_title=Contribution%20Waves&bg_color=ffffff&color=16324F&line=38BDF8&point=FB7185&area=true&area_color=BAE6FD&hide_border=true" alt="Contribution Waves Activity Graph" />
+      <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Tran-Thi-Bich-Hanh/Tran-Thi-Bich-Hanh/output/activity-graph-dark.svg" />
+      <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Tran-Thi-Bich-Hanh/Tran-Thi-Bich-Hanh/output/activity-graph-light.svg" />
+      <img src="https://raw.githubusercontent.com/Tran-Thi-Bich-Hanh/Tran-Thi-Bich-Hanh/output/activity-graph-light.svg" width="100%" alt="Contribution Waves Activity Graph" />
     </picture>
   </a>
 </div>
