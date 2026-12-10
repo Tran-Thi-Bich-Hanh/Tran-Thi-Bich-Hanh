@@ -97,46 +97,46 @@
   <tr>
     <td><strong>Languages</strong></td>
     <td>
-      <img src="https://img.shields.io/badge/C-CBEAFE?style=for-the-badge&logo=c&logoColor=16324F" alt="C" />
-      <img src="https://img.shields.io/badge/C%2B%2B-CBEAFE?style=for-the-badge&logo=cplusplus&logoColor=16324F" alt="C++" />
-      <img src="https://img.shields.io/badge/Python-CBEAFE?style=for-the-badge&logo=python&logoColor=16324F" alt="Python" />
-      <img src="https://img.shields.io/badge/JavaScript-CBEAFE?style=for-the-badge&logo=javascript&logoColor=16324F" alt="JavaScript" />
-      <img src="https://img.shields.io/badge/TypeScript-CBEAFE?style=for-the-badge&logo=typescript&logoColor=16324F" alt="TypeScript" />
-      <img src="https://img.shields.io/badge/SQL-CBEAFE?style=for-the-badge&logo=postgresql&logoColor=16324F" alt="SQL" />
-      <img src="https://img.shields.io/badge/HTML5-CBEAFE?style=for-the-badge&logo=html5&logoColor=16324F" alt="HTML5" />
-      <img src="https://img.shields.io/badge/CSS3-CBEAFE?style=for-the-badge&logo=css3&logoColor=16324F" alt="CSS3" />
+      <img src="https://img.shields.io/badge/C-E8C0FC?style=for-the-badge&logo=c&logoColor=16324F" alt="C" />
+      <img src="https://img.shields.io/badge/C%2B%2B-E8C0FC?style=for-the-badge&logo=cplusplus&logoColor=16324F" alt="C++" />
+      <img src="https://img.shields.io/badge/Python-E8C0FC?style=for-the-badge&logo=python&logoColor=16324F" alt="Python" />
+      <img src="https://img.shields.io/badge/JavaScript-E8C0FC?style=for-the-badge&logo=javascript&logoColor=16324F" alt="JavaScript" />
+      <img src="https://img.shields.io/badge/TypeScript-E8C0FC?style=for-the-badge&logo=typescript&logoColor=16324F" alt="TypeScript" />
+      <img src="https://img.shields.io/badge/SQL-E8C0FC?style=for-the-badge&logo=postgresql&logoColor=16324F" alt="SQL" />
+      <img src="https://img.shields.io/badge/HTML5-E8C0FC?style=for-the-badge&logo=html5&logoColor=16324F" alt="HTML5" />
+      <img src="https://img.shields.io/badge/CSS3-E8C0FC?style=for-the-badge&logo=css3&logoColor=16324F" alt="CSS3" />
     </td>
   </tr>
   <tr>
     <td><strong>Frontend &amp; UI</strong></td>
     <td>
-      <img src="https://img.shields.io/badge/React-CCFBF1?style=for-the-badge&logo=react&logoColor=16324F" alt="React" />
-      <img src="https://img.shields.io/badge/Next.js-CCFBF1?style=for-the-badge&logo=nextdotjs&logoColor=16324F" alt="Next.js" />
-      <img src="https://img.shields.io/badge/Tailwind%20CSS-CCFBF1?style=for-the-badge&logo=tailwindcss&logoColor=16324F" alt="Tailwind CSS" />
-      <img src="https://img.shields.io/badge/Vite-CCFBF1?style=for-the-badge&logo=vite&logoColor=16324F" alt="Vite" />
-      <img src="https://img.shields.io/badge/Figma-CCFBF1?style=for-the-badge&logo=figma&logoColor=16324F" alt="Figma" />
+      <img src="https://img.shields.io/badge/React-A8DEFA?style=for-the-badge&logo=react&logoColor=16324F" alt="React" />
+      <img src="https://img.shields.io/badge/Next.js-A8DEFA?style=for-the-badge&logo=nextdotjs&logoColor=16324F" alt="Next.js" />
+      <img src="https://img.shields.io/badge/Tailwind%20CSS-A8DEFA?style=for-the-badge&logo=tailwindcss&logoColor=16324F" alt="Tailwind CSS" />
+      <img src="https://img.shields.io/badge/Vite-A8DEFA?style=for-the-badge&logo=vite&logoColor=16324F" alt="Vite" />
+      <img src="https://img.shields.io/badge/Figma-A8DEFA?style=for-the-badge&logo=figma&logoColor=16324F" alt="Figma" />
     </td>
   </tr>
   <tr>
     <td><strong>Backend &amp; Data</strong></td>
     <td>
-      <img src="https://img.shields.io/badge/PostgreSQL-E9D5FF?style=for-the-badge&logo=postgresql&logoColor=16324F" alt="PostgreSQL" />
-      <img src="https://img.shields.io/badge/Prisma-E9D5FF?style=for-the-badge&logo=prisma&logoColor=16324F" alt="Prisma" />
-      <img src="https://img.shields.io/badge/Supabase-E9D5FF?style=for-the-badge&logo=supabase&logoColor=16324F" alt="Supabase" />
-      <img src="https://img.shields.io/badge/SQL%20Server-E9D5FF?style=for-the-badge&logoColor=16324F" alt="SQL Server" />
-      <img src="https://img.shields.io/badge/Solidity-E9D5FF?style=for-the-badge&logo=solidity&logoColor=16324F" alt="Solidity" />
+      <img src="https://img.shields.io/badge/PostgreSQL-D0F4E0?style=for-the-badge&logo=postgresql&logoColor=16324F" alt="PostgreSQL" />
+      <img src="https://img.shields.io/badge/Prisma-D0F4E0?style=for-the-badge&logo=prisma&logoColor=16324F" alt="Prisma" />
+      <img src="https://img.shields.io/badge/Supabase-D0F4E0?style=for-the-badge&logo=supabase&logoColor=16324F" alt="Supabase" />
+      <img src="https://img.shields.io/badge/SQL%20Server-D0F4E0?style=for-the-badge&logoColor=16324F" alt="SQL Server" />
+      <img src="https://img.shields.io/badge/Solidity-D0F4E0?style=for-the-badge&logo=solidity&logoColor=16324F" alt="Solidity" />
     </td>
   </tr>
   <tr>
     <td><strong>Tools &amp; Workflow</strong></td>
     <td>
-      <img src="https://img.shields.io/badge/Git-FED7AA?style=for-the-badge&logo=git&logoColor=16324F" alt="Git" />
-      <img src="https://img.shields.io/badge/GitHub-FED7AA?style=for-the-badge&logo=github&logoColor=16324F" alt="GitHub" />
-      <img src="https://img.shields.io/badge/Docker-FED7AA?style=for-the-badge&logo=docker&logoColor=16324F" alt="Docker" />
-      <img src="https://img.shields.io/badge/Linux-FED7AA?style=for-the-badge&logo=linux&logoColor=16324F" alt="Linux" />
-      <img src="https://img.shields.io/badge/VS%20Code-FED7AA?style=for-the-badge&logoColor=16324F" alt="VS Code" />
-      <img src="https://img.shields.io/badge/Visual%20Studio-FED7AA?style=for-the-badge&logoColor=16324F" alt="Visual Studio" />
-      <img src="https://img.shields.io/badge/LaTeX-FED7AA?style=for-the-badge&logo=latex&logoColor=16324F" alt="LaTeX" />
+      <img src="https://img.shields.io/badge/Git-FCF5BF?style=for-the-badge&logo=git&logoColor=16324F" alt="Git" />
+      <img src="https://img.shields.io/badge/GitHub-FCF5BF?style=for-the-badge&logo=github&logoColor=16324F" alt="GitHub" />
+      <img src="https://img.shields.io/badge/Docker-FCF5BF?style=for-the-badge&logo=docker&logoColor=16324F" alt="Docker" />
+      <img src="https://img.shields.io/badge/Linux-FCF5BF?style=for-the-badge&logo=linux&logoColor=16324F" alt="Linux" />
+      <img src="https://img.shields.io/badge/VS%20Code-FCF5BF?style=for-the-badge&logoColor=16324F" alt="VS Code" />
+      <img src="https://img.shields.io/badge/Visual%20Studio-FCF5BF?style=for-the-badge&logoColor=16324F" alt="Visual Studio" />
+      <img src="https://img.shields.io/badge/LaTeX-FCF5BF?style=for-the-badge&logo=latex&logoColor=16324F" alt="LaTeX" />
     </td>
   </tr>
 </table>
