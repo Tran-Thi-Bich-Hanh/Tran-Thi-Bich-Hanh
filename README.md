@@ -58,10 +58,20 @@
       <source media="(prefers-color-scheme: light)" srcset="./assets/signal-52hz-light.svg" />
       <img src="./assets/signal-52hz-light.svg" width="76%" alt="52 Hz Pixel Soundwave — The 52-Hertz Whale Signal" />
     </picture>
+    <br /><br />
     <p align="center">
-      First detected in the Pacific in <strong>1989</strong>, the <strong>52-hertz whale</strong> ("52 Blue") calls at a frequency higher than any other blue or fin whale—earning the nickname <em>"the loneliest whale in the world."</em><br />
-      Yet for decades, its consistent migrations across thousands of miles suggested it was thriving on its own wavelength—until hydrophones in 2010 picked up similar 52 Hz signals elsewhere, hinting it might not be the only one of its kind.<br /><br />
-      <em>A quiet reminder to stay curious, build on your own frequency, and keep sending out signals—others out there may be tuned to 52 Hz too.</em>
+      First detected in the Pacific in <strong>1989</strong>, the <strong>52-hertz whale</strong> ("52 Blue")<br />
+      calls at a higher frequency than any other blue or fin whale, earning<br />
+      the quiet nickname <em>"the loneliest whale in the world."</em>
+    </p>
+    <p align="center">
+      Yet for decades, it migrated thousands of miles, healthy and thriving,<br />
+      until hydrophones in 2010 picked up other 52 Hz calls across the sea,<br />
+      hinting it was never alone in the ocean after all.
+    </p>
+    <p align="center">
+      <em>Being different has never been a flaw. Stay true to your own frequency,<br />
+      and you'll find the waters, and the people, where you truly belong.</em>
     </p>
   </details>
 </div>
