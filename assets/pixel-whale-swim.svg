@@ -1,84 +1,15 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 250" width="100%" shape-rendering="crispEdges" role="img" aria-label="Living Pixel Ocean Diorama with Starry Whale, Jellyfish, Fish, Sea Turtle, and Kelp">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 250" width="100%" shape-rendering="crispEdges" role="img" aria-label="Living Pixel Ocean Diorama with Cute Pastel Whale, Jellyfish, Fish, Sea Turtle, and Kelp">
   <defs>
     <style>
-      .p0{fill:#0284C7}.p1{fill:#059669}.p2{fill:#10B981}.p3{fill:#6EE7B7}.p4{fill:#EA580C}.p5{fill:#FB923C}.p6{fill:#FFF7ED}.p7{fill:#DB2777}.p8{fill:#F472B6}.p9{fill:#FCE7F3}.pO{fill:#2563EB}.pD{fill:#3B82F6}.pB{fill:#60A5FA}.pL{fill:#7DD3FC}.pH{fill:#BAE6FD}.pP{fill:#E0F2FE}.pS{fill:#93C5FD}.pW{fill:#FFFFFF}.pE{fill:#1E3A8A}.pG{fill:#F59E0B}.pY{fill:#F59E0B}.pK{fill:#FACC15}.pC{fill:#FEF08A}.pA{fill:#38BDF8}.pU{fill:#2563EB}.pR{fill:#38BDF8}.pM{fill:#818CF8}.pI{fill:#7DD3FC;fill-opacity:0.26}.pJ{fill:#FFFFFF;fill-opacity:0.95}.pQ{fill:#38BDF8}.pX{fill:#E0F2FE}.pV{fill:#D97706}.pT{fill:#FDBA74}.pZ{fill:#E5C69B}.pN{fill:#0F172A}.pF{fill:#F472B6;fill-opacity:0.3}.pq{fill:#38BDF8;fill-opacity:0.3}
-      
-      .whaleGlide { animation: wGlide 3.2s ease-in-out infinite; transform-origin: 0px 0px; }
-      .pecFinRow { animation: pFin 3.2s ease-in-out infinite -0.4s; transform-origin: 0px 0px; }
-      .midRearFlex { animation: mFlex 3.2s ease-in-out infinite -0.45s; transform-origin: 0px 0px; }
-      .tailStockFlex { animation: sFlex 3.2s ease-in-out infinite -0.9s; transform-origin: 0px 0px; }
-      .tailFlukeWhip { animation: fWhip 3.2s ease-in-out infinite -1.35s; transform-origin: 0px 0px; }
+      .p0{fill:#0284C7}.p1{fill:#059669}.p2{fill:#10B981}.p3{fill:#6EE7B7}.p4{fill:#EA580C}.p5{fill:#FB923C}.p6{fill:#FFF7ED}.p7{fill:#DB2777}.p8{fill:#F9A8D4}.p9{fill:#FCE7F3}.pO{fill:#5B9BD5}.pD{fill:#3B82F6}.pB{fill:#60A5FA}.pL{fill:#7DD3FC}.pH{fill:#BAE6FD}.pP{fill:#E0F2FE}.pS{fill:#93C5FD}.pW{fill:#FFFFFF}.pE{fill:#1E3A8A}.pG{fill:#F59E0B}.pY{fill:#FEF3C7}.pK{fill:#FDE68A}.pC{fill:#FEF08A}.pA{fill:#38BDF8}.pU{fill:#2563EB}.pR{fill:#7DD3FC}.pM{fill:#C4B5FD}.pI{fill:#7DD3FC;fill-opacity:0.26}.pJ{fill:#FFFFFF;fill-opacity:0.95}.pQ{fill:#38BDF8}.pX{fill:#E0F2FE}.pV{fill:#D97706}.pT{fill:#FDBA74}.pZ{fill:#E5C69B}.pN{fill:#1E293B}.pF{fill:#F472B6;fill-opacity:0.3}.pq{fill:#38BDF8;fill-opacity:0.3}
+      .cruise { animation: whaleCruise 18s linear infinite; }
+      .swimWave { animation: sWave 3.2s ease-in-out infinite; transform-origin: 0px 0px; }
+      .chubbyFin { animation: cFin 3.2s ease-in-out infinite -0.35s; transform-origin: 0px 0px; }
+      .chubbyTail { animation: cTail 3.2s ease-in-out infinite -0.75s; transform-origin: 0px 0px; }
       .spoutJet { animation: spJet 3.2s cubic-bezier(0.22, 0.8, 0.36, 1) infinite; transform-origin: 0px 0px; }
       .spoutArcL { animation: spArcL 3.2s ease-out infinite; transform-origin: 0px 0px; }
       .spoutArcR { animation: spArcR 3.2s ease-out infinite; transform-origin: 0px 0px; }
       .spoutMist { animation: spMist 3.2s ease-out infinite; transform-origin: 0px 0px; }
-      .ribbonWaveBack { animation: rWaveA 3.6s ease-in-out infinite; }
-      .ribbonWaveFront { animation: rWaveB 3.6s ease-in-out infinite -1.1s; }
-      .starCorePulse { animation: stCore 2.6s ease-in-out infinite; transform-origin: 0px 0px; }
-      .starRaysPulse { animation: stRays 2.6s ease-in-out infinite -0.6s; transform-origin: 0px 0px; }
-      @keyframes wGlide {
-        0%, 100% { transform: translateY(4px) rotate(-3.5deg); }
-        30% { transform: translateY(-5px) rotate(0deg); }
-        65% { transform: translateY(2px) rotate(3.5deg); }
-      }
-      @keyframes pFin { 0%, 100% { transform: rotate(-6deg); } 50% { transform: rotate(9deg); } }
-      @keyframes mFlex { 0%, 100% { transform: rotate(-4deg); } 50% { transform: rotate(5deg); } }
-      @keyframes sFlex { 0%, 100% { transform: rotate(-7.5deg); } 50% { transform: rotate(9.5deg); } }
-      @keyframes fWhip { 0%, 100% { transform: rotate(-12deg); } 50% { transform: rotate(15deg); } }
-      @keyframes spJet {
-        0% { transform: translateY(4px) scaleY(0.15); opacity: 0; }
-        16% { transform: translateY(0px) scaleY(1); opacity: 0.95; }
-        40% { transform: translateY(-6px) scaleY(1.06); opacity: 0.78; }
-        60%, 100% { transform: translateY(-10px) scaleY(0.7); opacity: 0; }
-      }
-      @keyframes spArcL {
-        0%, 8% { transform: translate(2px, 16px) scale(0.35); opacity: 0; }
-        30% { transform: translate(0px, 0px) scale(1); opacity: 0.95; }
-        58% { transform: translate(-6px, 8px) scale(1.08); opacity: 0.55; }
-        82%, 100% { transform: translate(-10px, 18px) scale(0.9); opacity: 0; }
-      }
-      @keyframes spArcR {
-        0%, 8% { transform: translate(-2px, 16px) scale(0.35); opacity: 0; }
-        30% { transform: translate(0px, 0px) scale(1); opacity: 0.95; }
-        58% { transform: translate(6px, 8px) scale(1.08); opacity: 0.55; }
-        82%, 100% { transform: translate(10px, 18px) scale(0.9); opacity: 0; }
-      }
-      @keyframes spMist {
-        0%, 20% { transform: translateY(8px); opacity: 0; }
-        46% { transform: translateY(-2px); opacity: 0.92; }
-        88%, 100% { transform: translateY(-14px); opacity: 0; }
-      }
-      @keyframes rWaveA { 0%, 100% { transform: translateY(-2px); opacity: 0.85; } 50% { transform: translateY(2px); opacity: 1; } }
-      @keyframes rWaveB { 0%, 100% { transform: translateY(2px); opacity: 0.88; } 50% { transform: translateY(-2px); opacity: 1; } }
-      @keyframes stCore { 0%, 100% { transform: scale(0.92); opacity: 0.88; } 50% { transform: scale(1.08); opacity: 1; } }
-      @keyframes stRays { 0%, 100% { transform: scale(0.88); opacity: 0.6; } 50% { transform: scale(1.1); opacity: 1; } }
-      
-      .bub1 { animation: pBubbleA 4.2s ease-in infinite; }
-      .bub2 { animation: pBubbleB 5.0s ease-in infinite 1.2s; }
-      .bub3 { animation: pBubbleA 3.8s ease-in infinite 2.1s; }
-      .bub4 { animation: pBubbleB 4.6s ease-in infinite 0.7s; }
-      .bub5 { animation: pBubbleA 4.0s ease-in infinite 1.6s; }
-      .bub6 { animation: pBubbleB 4.8s ease-in infinite 2.6s; }
-      .twk1 { animation: sTwinkle 2.6s ease-in-out infinite; }
-      .twk2 { animation: sTwinkle 3.2s ease-in-out infinite 0.7s; }
-      .twk3 { animation: sTwinkle 2.4s ease-in-out infinite 1.3s; }
-      .twk4 { animation: sTwinkle 3.0s ease-in-out infinite 1.9s; }
-      .twk5 { animation: sTwinkle 2.8s ease-in-out infinite 0.4s; }
-      @keyframes pBubbleA {
-        0% { transform: translate(0px, 16px); opacity: 0; }
-        25% { transform: translate(-3px, 0px); opacity: 0.92; }
-        60% { transform: translate(3px, -26px); opacity: 0.75; }
-        100% { transform: translate(-2px, -54px); opacity: 0; }
-      }
-      @keyframes pBubbleB {
-        0% { transform: translate(0px, 16px); opacity: 0; }
-        25% { transform: translate(3px, 0px); opacity: 0.92; }
-        60% { transform: translate(-3px, -26px); opacity: 0.75; }
-        100% { transform: translate(2px, -54px); opacity: 0; }
-      }
-      @keyframes sTwinkle { 0%, 100% { opacity: 0.35; } 50% { opacity: 1; } }
-      .cruise { animation: whaleCruise 18s linear infinite; }
-      .swimWave { animation: sWave 3.2s ease-in-out infinite; transform-origin: 0px 0px; }
       .trail1 { animation: trailBubA 3.0s ease-in infinite; }
       .trail2 { animation: trailBubB 3.6s ease-in infinite 0.9s; }
       .trail3 { animation: trailBubA 2.8s ease-in infinite 1.7s; }
@@ -89,6 +20,11 @@
       .ambB4 { animation: pBubbleB 5.2s ease-in infinite 0.6s; }
       .ambB5 { animation: pBubbleA 4.6s ease-in infinite 1.8s; }
       .ambB6 { animation: pBubbleB 5.0s ease-in infinite 2.9s; }
+      .twk1 { animation: sTwinkle 2.6s ease-in-out infinite; }
+      .twk2 { animation: sTwinkle 3.2s ease-in-out infinite 0.7s; }
+      .twk3 { animation: sTwinkle 2.4s ease-in-out infinite 1.3s; }
+      .twk4 { animation: sTwinkle 3.0s ease-in-out infinite 1.9s; }
+      .twk5 { animation: sTwinkle 2.8s ease-in-out infinite 0.4s; }
       .jFloat1 { animation: jBob 3.8s ease-in-out infinite; }
       .jFloat2 { animation: jBob 4.4s ease-in-out infinite -1.4s; }
       .turtleSwim { animation: swimL 22s linear infinite -6s; }
@@ -97,14 +33,42 @@
       .minnowSwim { animation: swimL 13s linear infinite -4s; }
       .swaySlowA { animation: kSway 4.2s ease-in-out infinite; transform-origin: 12px 44px; }
       .swaySlowB { animation: kSway 4.8s ease-in-out infinite -1.5s; transform-origin: 10px 42px; }
-      @keyframes whaleCruise { 0% { transform: translateX(930px); } 100% { transform: translateX(-230px); } }
+      @keyframes whaleCruise { 0% { transform: translateX(930px); } 100% { transform: translateX(-220px); } }
       @keyframes sWave {
-        0%, 100% { transform: translateY(6px) rotate(-4.5deg); }
-        28% { transform: translateY(-9px) rotate(0deg); }
-        66% { transform: translateY(8px) rotate(4.5deg); }
+        0%, 100% { transform: translateY(6px) rotate(-4deg); }
+        28% { transform: translateY(-8px) rotate(0deg); }
+        66% { transform: translateY(7px) rotate(4deg); }
+      }
+      @keyframes cFin { 0%, 100% { transform: rotate(-7deg); } 50% { transform: rotate(9deg); } }
+      @keyframes cTail { 0%, 100% { transform: rotate(-11deg); } 50% { transform: rotate(13deg); } }
+      @keyframes spJet {
+        0% { transform: translateY(4px) scaleY(0.15); opacity: 0; }
+        16% { transform: translateY(0px) scaleY(1); opacity: 0.95; }
+        40% { transform: translateY(-5px) scaleY(1.06); opacity: 0.78; }
+        60%, 100% { transform: translateY(-9px) scaleY(0.7); opacity: 0; }
+      }
+      @keyframes spArcL {
+        0%, 8% { transform: translate(2px, 14px) scale(0.35); opacity: 0; }
+        30% { transform: translate(0px, 0px) scale(1); opacity: 0.95; }
+        58% { transform: translate(-5px, 7px) scale(1.08); opacity: 0.55; }
+        82%, 100% { transform: translate(-8px, 15px) scale(0.9); opacity: 0; }
+      }
+      @keyframes spArcR {
+        0%, 8% { transform: translate(-2px, 14px) scale(0.35); opacity: 0; }
+        30% { transform: translate(0px, 0px) scale(1); opacity: 0.95; }
+        58% { transform: translate(5px, 7px) scale(1.08); opacity: 0.55; }
+        82%, 100% { transform: translate(8px, 15px) scale(0.9); opacity: 0; }
+      }
+      @keyframes spMist {
+        0%, 20% { transform: translateY(6px); opacity: 0; }
+        46% { transform: translateY(-2px); opacity: 0.92; }
+        88%, 100% { transform: translateY(-12px); opacity: 0; }
       }
       @keyframes trailBubA { 0% { transform: translate(0px, 8px); opacity: 0; } 30% { transform: translate(-2px, -4px); opacity: 0.92; } 100% { transform: translate(3px, -36px); opacity: 0; } }
       @keyframes trailBubB { 0% { transform: translate(0px, 8px); opacity: 0; } 30% { transform: translate(3px, -4px); opacity: 0.92; } 100% { transform: translate(-2px, -36px); opacity: 0; } }
+      @keyframes pBubbleA { 0% { transform: translate(0px, 16px); opacity: 0; } 25% { transform: translate(-3px, 0px); opacity: 0.92; } 60% { transform: translate(3px, -26px); opacity: 0.75; } 100% { transform: translate(-2px, -54px); opacity: 0; } }
+      @keyframes pBubbleB { 0% { transform: translate(0px, 16px); opacity: 0; } 25% { transform: translate(3px, 0px); opacity: 0.92; } 60% { transform: translate(-3px, -26px); opacity: 0.75; } 100% { transform: translate(2px, -54px); opacity: 0; } }
+      @keyframes sTwinkle { 0%, 100% { opacity: 0.35; } 50% { opacity: 1; } }
       @keyframes jBob { 0%, 100% { transform: translateY(0px); } 50% { transform: translateY(-9px); } }
       @keyframes swimL { 0% { transform: translateX(940px); } 100% { transform: translateX(-90px); } }
       @keyframes swimR { 0% { transform: translateX(-70px); } 100% { transform: translateX(940px); } }
@@ -258,57 +222,41 @@
     </g></g>
   </g>
 
-  <!-- Cruising Articulated Starry Pixel Humpback Whale -->
+  <!-- Cruising Cute Chubby Pastel Pixel Whale -->
   <g class="cruise">
-    <g transform="translate(72, 100)">
+    <g transform="translate(70, 101)">
       <g class="swimWave">
-      <g transform="translate(-54, -30)">
-        <g class="starCorePulse"><path class="pY" d="M-3 -3h3v3h-3z"/><path class="pC" d="M0 -3h3v3h-3zM-3 0h3v3h-3zM3 0h3v3h-3zM0 3h3v3h-3z"/><path class="pK" d="M3 -3h3v3h-3zM-6 0h3v3h-3zM6 0h3v3h-3zM-3 3h3v3h-3zM3 3h3v3h-3z"/><path class="pW" d="M0 0h3v3h-3z"/></g>
-        <g class="starRaysPulse"><path class="pY" d="M0 -15h3v3h-3zM12 -9h3v3h-3zM-9 -6h3v3h-3zM6 -3h3v3h-3zM-12 0h3v3h-3zM12 0h3v3h-3zM6 3h3v3h-3zM9 6h3v3h-3zM0 12h3v3h-3z"/><path class="pK" d="M0 -12h3v9h-3zM15 -12h3v3h-3zM9 -6h3v3h-3zM-6 -3h3v3h-3zM-9 0h3v3h-3zM9 0h3v3h-3zM-6 3h3v3h-3zM-9 6h3v3h-3zM0 6h3v6h-3z"/><path class="pG" d="M-12 -9h3v3h-3zM-15 0h3v3h-3zM15 0h3v3h-3zM-12 9h3v3h-3zM12 9h3v3h-3z"/></g>
-      </g>
-      <g class="ribbonWaveBack"><path class="pG" d="M78 -48h3v3h-3zM69 -45h3v3h-3zM93 -45h3v3h-3zM63 -42h3v3h-3zM87 -42h6v3h-6zM99 -39h3v3h-3zM3 -15h3v3h-3zM18 -12h3v3h-3z"/><path class="pY" d="M81 -48h3v3h-3zM87 -48h6v3h-6zM72 -45h6v3h-6zM96 -45h3v6h-3zM105 -45h3v3h-3zM66 -42h3v3h-3zM60 -39h6v3h-6zM93 -39h3v3h-3zM102 -39h3v3h-3zM63 -36h3v3h-3zM6 -15h3v3h-3zM12 -15h6v3h-6zM0 -12h6v3h-6zM21 -12h3v6h-3z"/><path class="pK" d="M84 -48h3v3h-3zM78 -45h3v3h-3zM69 -42h3v3h-3zM93 -42h3v3h-3zM102 -42h3v3h-3zM96 -39h3v3h-3zM9 -15h3v3h-3zM24 -9h3v3h-3z"/><path class="pA" d="M81 -45h6v3h-6zM72 -42h6v3h-6zM66 -39h6v6h-6zM6 -12h6v6h-6z"/><path class="pU" d="M87 -45h6v3h-6zM78 -42h3v3h-3zM72 -39h3v6h-3zM12 -12h6v3h-6zM3 -9h3v3h-3z"/></g>
-      <g><path class="pO" d="M-33 -21h9v3h-9zM-36 -18h3v6h-3zM-21 -18h6v3h-6zM-15 -15h9v3h-9zM-39 -12h3v9h-3zM-6 -12h9v3h-9zM3 -9h9v3h-9zM12 -6h18v3h-18zM-36 -3h3v6h-3zM27 -3h3v3h-3zM-33 3h3v3h-3zM-30 6h3v3h-3zM-27 9h6v3h-6zM-12 9h3v3h-3zM-18 12h9v3h-9zM-15 15h3v3h-3zM9 15h21v3h-21zM-18 18h6v12h-6zM3 18h3v6h-3zM0 24h6v3h-6zM-6 27h6v3h-6zM-15 30h6v3h-6z"/><path class="pH" d="M-33 -18h9v3h-9zM-27 -15h9v3h-9zM-18 -12h9v3h-9zM-12 -9h9v3h-9zM0 -6h6v3h-6zM-9 6h3v9h-3zM-12 15h3v3h-3z"/><path class="pL" d="M-24 -18h3v3h-3zM-18 -15h3v3h-3zM-9 -12h3v3h-3zM-3 -9h6v3h-6zM6 -6h6v3h-6zM12 -3h15v3h-15zM-6 6h3v9h-3zM-9 15h3v3h-3zM-12 18h3v3h-3zM-9 24h3v3h-3z"/><path class="pP" d="M-33 -15h6v3h-6zM-36 -12h3v6h-3zM-27 -12h9v3h-9zM-30 -9h3v3h-3zM-24 -9h6v3h-6zM-36 -6h6v3h-6zM-27 -6h3v3h-3zM-21 -6h6v3h-6zM-33 -3h3v3h-3zM-27 -3h6v3h-6zM-18 -3h6v3h-6zM-33 0h6v3h-6zM-24 0h3v3h-3zM-18 0h9v3h-9zM-30 3h6v3h-6zM-21 3h3v3h-3zM-15 3h6v6h-6zM-27 6h9v3h-9zM-21 9h3v3h-3zM-15 9h3v3h-3z"/><path class="pS" d="M-33 -12h6v3h-6zM-33 -9h3v3h-3zM-27 -9h3v3h-3zM-30 -6h3v6h-3zM-24 -6h3v3h-3zM-21 -3h3v6h-3zM-27 0h3v3h-3zM-24 3h3v3h-3zM-18 3h3v9h-3z"/><path class="pB" d="M-18 -9h6v3h-6zM-15 -6h3v3h-3zM-9 -6h9v3h-9zM-12 -3h24v3h-24zM-9 0h39v3h-39zM-6 3h36v3h-36zM-3 6h33v6h-33zM-3 12h15v3h-15zM-6 15h12v3h-12zM-9 18h9v3h-9zM-12 21h12v3h-12zM-12 24h3v6h-3zM-6 24h3v3h-3z"/><path class="pE" d="M-12 -6h3v3h-3z"/><path class="pD" d="M-9 3h3v3h-3zM12 12h18v3h-18zM6 15h3v3h-3zM0 18h3v6h-3zM-3 24h3v3h-3z"/></g>
-      <g transform="translate(-15, -18)">
-        <g class="spoutJet"><path class="pL" d="M-3 -33h3v3h-3zM3 -33h3v3h-3zM-3 -24h3v3h-3zM3 -24h3v3h-3zM-3 -15h3v6h-3zM3 -15h3v6h-3zM-3 -6h3v3h-3zM3 -6h3v3h-3z"/><path class="pW" d="M0 -33h3v9h-3zM0 -21h3v6h-3zM0 -12h3v3h-3zM0 -3h3v3h-3z"/><path class="pP" d="M-3 -30h3v3h-3zM3 -30h3v3h-3z"/><path class="pH" d="M-3 -27h3v3h-3zM3 -27h3v3h-3zM0 -24h3v3h-3zM-3 -18h3v3h-3zM3 -18h3v3h-3zM0 -15h3v3h-3zM0 -9h3v6h-3zM0 0h3v3h-3z"/></g>
-        <g class="spoutArcL"><path class="pL" d="M-12 -39h9v3h-9zM-18 -36h6v3h-6zM-21 -33h3v3h-3zM-24 -30h3v3h-3z"/><path class="pH" d="M-12 -36h6v3h-6zM-18 -33h3v3h-3zM-6 -33h3v3h-3zM-21 -30h3v3h-3zM-21 -24h3v3h-3z"/><path class="pW" d="M-6 -36h6v3h-6zM-15 -33h3v3h-3z"/><path class="pA" d="M-24 -27h3v3h-3z"/></g>
-        <g class="spoutArcR"><path class="pL" d="M6 -39h9v3h-9zM15 -36h6v3h-6zM21 -33h3v3h-3zM24 -30h3v3h-3z"/><path class="pW" d="M3 -36h6v3h-6zM15 -33h3v3h-3z"/><path class="pH" d="M9 -36h6v3h-6zM6 -33h3v3h-3zM18 -33h3v3h-3zM21 -30h3v3h-3zM21 -24h3v3h-3z"/><path class="pA" d="M24 -27h3v3h-3z"/></g>
-        <g class="spoutMist"><path class="pW" d="M-9 -42h3v3h-3zM9 -42h3v3h-3zM0 -36h3v3h-3z"/><path class="pH" d="M-18 -39h3v3h-3zM18 -39h3v3h-3zM-12 -30h3v3h-3zM12 -30h3v3h-3z"/><path class="pL" d="M-24 -33h3v3h-3zM24 -33h3v3h-3z"/><path class="pA" d="M-18 -24h3v3h-3zM18 -24h3v3h-3z"/></g>
-      </g>
-      <g transform="translate(6, 6)">
-        <g class="pecFinRow"><path class="pH" d="M-3 0h3v12h-3z"/><path class="pL" d="M0 0h3v12h-3z"/><path class="pB" d="M3 0h12v3h-12zM3 3h15v9h-15zM0 12h18v3h-18zM3 15h15v9h-15zM6 24h15v3h-15zM9 27h15v3h-15zM12 30h15v3h-15zM15 33h12v3h-12zM18 36h9v3h-9zM24 39h3v3h-3z"/><path class="pO" d="M-6 3h3v9h-3zM21 3h3v15h-3zM-6 12h6v3h-6zM-3 15h6v3h-6zM0 18h3v6h-3zM21 18h6v3h-6zM21 21h3v3h-3zM3 24h3v3h-3zM24 24h3v3h-3zM6 27h3v3h-3zM27 27h3v3h-3zM9 30h3v3h-3zM30 30h3v12h-3zM12 33h3v3h-3zM15 36h3v3h-3zM18 39h6v3h-6zM24 42h6v3h-6z"/><path class="pD" d="M18 3h3v21h-3zM21 24h3v3h-3zM24 27h3v3h-3zM27 30h3v12h-3z"/></g>
-      </g>
-      <g transform="translate(24, 0)">
-        <g class="midRearFlex">
-          <path class="pO" d="M-6 -6h12v3h-12zM0 -3h18v3h-18zM24 6h3v3h-3zM21 9h3v3h-3zM9 12h9v3h-9z"/><path class="pL" d="M-6 -3h6v3h-6z"/><path class="pB" d="M-6 0h33v6h-33zM-6 6h27v3h-27zM-6 9h24v3h-24z"/><path class="pD" d="M21 6h3v3h-3zM18 9h3v3h-3zM-6 12h15v3h-15z"/>
-          <g transform="translate(21, -6)">
-            <g class="tailStockFlex">
-              <path class="pO" d="M12 -12h6v3h-6zM9 -9h3v3h-3zM18 -9h3v3h-3zM6 -6h3v3h-3zM21 -6h3v6h-3zM3 -3h3v3h-3zM0 0h6v3h-6zM18 0h3v3h-3zM-3 3h6v3h-6zM15 3h3v3h-3zM12 6h3v3h-3zM9 9h3v3h-3zM3 12h6v3h-6z"/><path class="pB" d="M12 -9h6v3h-6zM9 -6h9v3h-9zM6 -3h12v3h-12zM6 0h9v3h-9zM3 3h9v3h-9zM-3 6h12v3h-12zM-3 9h9v3h-9zM-3 12h3v3h-3z"/><path class="pD" d="M18 -6h3v6h-3zM15 0h3v3h-3zM12 3h3v3h-3zM9 6h3v3h-3zM6 9h3v3h-3zM0 12h3v3h-3z"/>
-              <g transform="translate(15, -9)">
-                <g class="tailFlukeWhip"><path class="pO" d="M-15 -21h6v3h-6zM33 -21h6v3h-6zM-15 -18h3v9h-3zM-6 -18h3v3h-3zM30 -18h3v3h-3zM39 -18h3v3h-3zM-3 -15h3v3h-3zM24 -15h3v3h-3zM36 -15h3v3h-3zM0 -12h3v3h-3zM18 -12h3v3h-3zM33 -12h3v3h-3zM-12 -9h3v6h-3zM3 -9h3v3h-3zM15 -9h3v3h-3zM30 -9h3v3h-3zM6 -6h3v3h-3zM12 -6h3v3h-3zM27 -6h3v3h-3zM-9 -3h3v6h-3zM24 -3h3v3h-3zM21 0h3v3h-3zM15 3h3v3h-3z"/><path class="pH" d="M-12 -18h3v9h-3zM33 -18h3v3h-3zM27 -15h3v3h-3zM21 -12h3v3h-3zM18 -9h3v3h-3zM15 -6h3v3h-3z"/><path class="pL" d="M-9 -18h3v3h-3zM36 -18h3v3h-3zM-6 -15h3v3h-3z"/><path class="pB" d="M-9 -15h3v3h-3zM30 -15h6v3h-6zM-9 -12h9v3h-9zM24 -12h9v3h-9zM-9 -9h12v3h-12zM21 -9h6v3h-6zM-9 -6h15v3h-15zM18 -6h6v3h-6zM-6 -3h27v3h-27zM-6 0h24v3h-24zM-6 3h18v3h-18z"/><path class="pD" d="M27 -9h3v3h-3zM24 -6h3v3h-3zM21 -3h3v3h-3zM18 0h3v3h-3zM12 3h3v3h-3z"/></g>
-              </g>
-            </g>
-          </g>
+        <g><path class="pO" d="M-35 -30h55v5h-55zM-45 -25h10v5h-10zM20 -25h10v5h-10zM-55 -20h10v5h-10zM30 -20h10v5h-10zM-60 -15h5v5h-5zM40 -15h5v5h-5zM-65 -10h5v30h-5zM45 -10h5v10h-5zM45 0h15v5h-15zM60 5h15v5h-15zM70 10h5v5h-5zM60 15h15v5h-15zM-60 20h5v5h-5zM55 20h5v5h-5zM-55 25h10v5h-10zM45 25h10v5h-10zM-45 30h90v5h-90z"/><path class="pH" d="M-35 -25h55v5h-55zM-45 -20h15v5h-15zM-10 -20h40v5h-40z"/><path class="pP" d="M-30 -20h20v5h-20z"/><path class="pS" d="M-55 -15h95v5h-95zM-60 -10h105v5h-105z"/><path class="pL" d="M-60 -5h105v5h-105zM-60 0h20v5h-20zM-35 0h80v5h-80zM-60 5h35v5h-35zM-15 5h75v5h-75zM-55 10h125v5h-125z"/><path class="pN" d="M-40 0h5v5h-5zM-60 10h5v5h-5zM-60 15h10v5h-10z"/><path class="p8" d="M-25 5h10v5h-10z"/><path class="pY" d="M-50 15h110v5h-110zM-55 20h110v5h-110z"/><path class="pK" d="M-45 25h90v5h-90z"/><rect x="-40" y="0" width="2" height="2" fill="#FFFFFF"/></g>
+        <g transform="translate(-5, -30)">
+          <g class="spoutJet"><path class="pL" d="M-3 -33h3v3h-3zM3 -33h3v3h-3zM-3 -24h3v3h-3zM3 -24h3v3h-3zM-3 -15h3v6h-3zM3 -15h3v6h-3zM-3 -6h3v3h-3zM3 -6h3v3h-3z"/><path class="pW" d="M0 -33h3v9h-3zM0 -21h3v6h-3zM0 -12h3v3h-3zM0 -3h3v3h-3z"/><path class="pP" d="M-3 -30h3v3h-3zM3 -30h3v3h-3z"/><path class="pH" d="M-3 -27h3v3h-3zM3 -27h3v3h-3zM0 -24h3v3h-3zM-3 -18h3v3h-3zM3 -18h3v3h-3zM0 -15h3v3h-3zM0 -9h3v6h-3zM0 0h3v3h-3z"/></g>
+          <g class="spoutArcL"><path class="pL" d="M-12 -39h9v3h-9zM-18 -36h6v3h-6zM-21 -33h3v3h-3zM-24 -30h3v3h-3z"/><path class="pH" d="M-12 -36h6v3h-6zM-18 -33h3v3h-3zM-6 -33h3v3h-3zM-21 -30h3v3h-3zM-21 -24h3v3h-3z"/><path class="pW" d="M-6 -36h6v3h-6zM-15 -33h3v3h-3z"/><path class="pA" d="M-24 -27h3v3h-3z"/></g>
+          <g class="spoutArcR"><path class="pL" d="M6 -39h9v3h-9zM15 -36h6v3h-6zM21 -33h3v3h-3zM24 -30h3v3h-3z"/><path class="pW" d="M3 -36h6v3h-6zM15 -33h3v3h-3z"/><path class="pH" d="M9 -36h6v3h-6zM6 -33h3v3h-3zM18 -33h3v3h-3zM21 -30h3v3h-3zM21 -24h3v3h-3z"/><path class="pA" d="M24 -27h3v3h-3z"/></g>
+          <g class="spoutMist"><path class="pW" d="M-9 -42h3v3h-3zM9 -42h3v3h-3zM0 -36h3v3h-3z"/><path class="pH" d="M-18 -39h3v3h-3zM18 -39h3v3h-3zM-12 -30h3v3h-3zM12 -30h3v3h-3z"/><path class="pL" d="M-24 -33h3v3h-3zM24 -33h3v3h-3z"/><path class="pA" d="M-18 -24h3v3h-3zM18 -24h3v3h-3z"/></g>
+        </g>
+        <g transform="translate(0, 10)">
+          <g class="chubbyFin"><path class="pB" d="M-5 0h15v5h-15z"/><path class="pS" d="M0 5h15v5h-15z"/><path class="pO" d="M15 5h5v5h-5zM5 10h15v5h-15z"/></g>
+        </g>
+        <g transform="translate(55, 10)">
+          <g class="chubbyTail"><path class="pO" d="M20 -25h10v5h-10zM15 -20h5v5h-5zM30 -20h5v5h-5zM10 -15h5v5h-5zM35 -15h5v5h-5zM0 -10h10v5h-10zM30 -10h5v5h-5zM25 -5h5v10h-5zM20 5h5v5h-5zM10 10h5v5h-5zM25 10h5v5h-5zM15 15h5v5h-5zM30 15h5v5h-5zM20 20h10v5h-10z"/><path class="pH" d="M20 -20h10v5h-10zM15 -15h20v5h-20z"/><path class="pS" d="M10 -10h20v5h-20zM10 -5h15v5h-15zM20 0h5v5h-5z"/><path class="pL" d="M0 -5h10v5h-10zM0 0h20v10h-20zM15 10h10v5h-10zM20 15h10v5h-10z"/></g>
         </g>
       </g>
-      <g class="ribbonWaveFront"><path class="pG" d="M-45 -21h3v3h-3zM-48 -15h3v3h-3zM-48 -9h3v3h-3zM-45 -3h3v3h-3zM81 -3h3v3h-3zM18 0h3v3h-3zM-39 3h3v3h-3zM75 3h3v3h-3zM24 6h3v3h-3zM72 6h3v3h-3zM-33 9h3v3h-3zM-30 12h3v3h-3zM30 12h3v3h-3zM63 12h3v3h-3zM-24 15h3v3h-3zM-15 15h3v3h-3zM33 15h3v3h-3zM42 18h3v3h-3zM60 18h3v3h-3z"/><path class="pY" d="M-42 -21h3v3h-3zM-45 -18h3v6h-3zM-48 -12h3v3h-3zM-45 -9h3v6h-3zM-42 -3h3v6h-3zM21 0h3v6h-3zM78 0h3v6h-3zM-36 3h3v6h-3zM27 6h3v6h-3zM75 6h3v3h-3zM-30 9h3v3h-3zM-24 9h6v3h-6zM69 9h3v3h-3zM-27 12h6v3h-6zM33 12h3v3h-3zM66 12h3v3h-3zM-21 15h6v3h-6zM36 15h6v3h-6zM57 15h6v3h-6zM45 18h15v3h-15z"/><path class="pK" d="M-42 -18h3v3h-3zM81 0h3v3h-3zM24 3h3v3h-3zM-27 9h3v3h-3zM30 9h3v3h-3zM-21 12h6v3h-6zM36 12h3v3h-3zM42 15h3v3h-3zM63 15h3v3h-3zM33 21h3v3h-3z"/><path class="pA" d="M-42 -15h3v9h-3zM-39 -6h3v3h-3zM-39 -3h6v3h-6zM-36 0h6v3h-6zM-33 3h6v3h-6zM81 3h3v3h-3zM-30 6h6v3h-6zM78 6h6v3h-6zM33 9h6v3h-6zM75 9h3v3h-3zM39 12h6v3h-6zM69 12h6v3h-6zM45 15h6v3h-6zM66 15h3v3h-3z"/><path class="pU" d="M-45 -12h3v3h-3zM-42 -6h3v3h-3zM-39 0h3v3h-3zM-33 6h3v3h-3zM72 9h3v3h-3z"/></g>
-      </g>
     </g>
-    <g transform="translate(182, 70)"><g class="trail1">
+    <g transform="translate(168, 86)"><g class="trail1">
       <path class="pR" d="M4 0h6v2h-6zM2 2h2v2h-2zM10 2h2v2h-2zM0 4h2v6h-2zM12 4h2v6h-2zM2 10h2v2h-2zM10 10h2v2h-2zM4 12h6v2h-6z"/>
       <path class="pJ" d="M4 2h2v2h-2zM2 4h2v2h-2z"/>
       <path class="pW" d="M6 2h2v2h-2z"/>
       <path class="pI" d="M8 2h2v2h-2zM4 4h8v2h-8zM2 6h10v4h-10zM4 10h6v2h-6z"/>
     </g></g>
-    <g transform="translate(204, 86)"><g class="trail2">
+    <g transform="translate(190, 102)"><g class="trail2">
       <path class="pM" d="M2 0h6v2h-6zM0 2h2v6h-2zM8 2h2v6h-2zM2 8h6v2h-6z"/>
       <path class="pJ" d="M2 2h2v2h-2z"/>
       <path class="pI" d="M4 2h4v2h-4zM2 4h6v4h-6z"/>
     </g></g>
-    <g transform="translate(196, 54)"><g class="trail3">
+    <g transform="translate(182, 70)"><g class="trail3">
       <path class="pR" d="M2 0h2v2h-2zM0 2h2v2h-2zM4 2h2v2h-2zM2 4h2v2h-2z"/>
       <path class="pJ" d="M2 2h2v2h-2z"/>
     </g></g>
-    <g transform="translate(218, 74)"><g class="trail4">
+    <g transform="translate(204, 90)"><g class="trail4">
       <path class="pM" d="M2 0h2v2h-2zM0 2h2v2h-2zM4 2h2v2h-2zM2 4h2v2h-2z"/>
       <path class="pJ" d="M2 2h2v2h-2z"/>
     </g></g>

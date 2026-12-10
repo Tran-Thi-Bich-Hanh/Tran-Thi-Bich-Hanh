@@ -3,46 +3,22 @@
     <style>
       .sans { font-family: 'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', sans-serif; }
       .mono { font-family: 'JetBrains Mono', 'Fira Code', Consolas, monospace; }
-      .p0{fill:#38BDF8}.p1{fill:#10B981}.p2{fill:#34D399}.p3{fill:#A7F3D0}.p4{fill:#EA580C}.p5{fill:#FB923C}.p6{fill:#FFF7ED}.p7{fill:#EC4899}.p8{fill:#F9A8D4}.p9{fill:#FCE7F3}.pO{fill:#2563EB}.pD{fill:#3B82F6}.pB{fill:#60A5FA}.pL{fill:#7DD3FC}.pH{fill:#BAE6FD}.pP{fill:#E0F2FE}.pS{fill:#93C5FD}.pW{fill:#FFFFFF}.pE{fill:#1E3A8A}.pG{fill:#F59E0B}.pY{fill:#FACC15}.pK{fill:#FDE047}.pC{fill:#FEF9C3}.pA{fill:#38BDF8}.pU{fill:#2563EB}.pR{fill:#BAE6FD}.pM{fill:#C4B5FD}.pI{fill:#7DD3FC;fill-opacity:0.22}.pJ{fill:#FFFFFF;fill-opacity:0.95}.pQ{fill:#67E8F9}.pX{fill:#ECFEFF}.pV{fill:#F59E0B}.pT{fill:#FDBA74}.pZ{fill:#FDE6C4}.pN{fill:#1E293B}.pF{fill:#F9A8D4;fill-opacity:0.35}.pq{fill:#67E8F9;fill-opacity:0.35}
-      
-      .bub1 { animation: pBubbleA 4.2s ease-in infinite; }
-      .bub2 { animation: pBubbleB 5.0s ease-in infinite 1.2s; }
-      .bub3 { animation: pBubbleA 3.8s ease-in infinite 2.1s; }
-      .bub4 { animation: pBubbleB 4.6s ease-in infinite 0.7s; }
-      .bub5 { animation: pBubbleA 4.0s ease-in infinite 1.6s; }
-      .bub6 { animation: pBubbleB 4.8s ease-in infinite 2.6s; }
-      .twk1 { animation: sTwinkle 2.6s ease-in-out infinite; }
-      .twk2 { animation: sTwinkle 3.2s ease-in-out infinite 0.7s; }
-      .twk3 { animation: sTwinkle 2.4s ease-in-out infinite 1.3s; }
-      .twk4 { animation: sTwinkle 3.0s ease-in-out infinite 1.9s; }
-      .twk5 { animation: sTwinkle 2.8s ease-in-out infinite 0.4s; }
-      @keyframes pBubbleA {
-        0% { transform: translate(0px, 16px); opacity: 0; }
-        25% { transform: translate(-3px, 0px); opacity: 0.92; }
-        60% { transform: translate(3px, -26px); opacity: 0.75; }
-        100% { transform: translate(-2px, -54px); opacity: 0; }
-      }
-      @keyframes pBubbleB {
-        0% { transform: translate(0px, 16px); opacity: 0; }
-        25% { transform: translate(3px, 0px); opacity: 0.92; }
-        60% { transform: translate(-3px, -26px); opacity: 0.75; }
-        100% { transform: translate(2px, -54px); opacity: 0; }
-      }
-      @keyframes sTwinkle { 0%, 100% { opacity: 0.35; } 50% { opacity: 1; } }
+      .p8{fill:#F9A8D4}.pO{fill:#2563EB}.pD{fill:#3B82F6}.pB{fill:#60A5FA}.pL{fill:#7DD3FC}.pH{fill:#BAE6FD}.pP{fill:#E0F2FE}.pS{fill:#93C5FD}.pW{fill:#FFFFFF}.pE{fill:#1E3A8A}.pG{fill:#F59E0B}.pY{fill:#FACC15}.pK{fill:#FDE047}.pC{fill:#FEF9C3}.pA{fill:#38BDF8}.pU{fill:#2563EB}.pR{fill:#7DD3FC}.pM{fill:#C4B5FD}.pI{fill:#7DD3FC;fill-opacity:0.22}.pJ{fill:#FFFFFF;fill-opacity:0.95}.pN{fill:#1E293B}
       .sonarA { animation: pSonar 2.8s ease-out infinite; transform-origin: 0px 0px; }
       .sonarB { animation: pSonar 2.8s ease-out infinite 1.4s; transform-origin: 0px 0px; }
-      .miniGlide { animation: mGlide 3.2s ease-in-out infinite; transform-origin: 0px 0px; }
-      .miniFinRow { animation: mFin 3.2s ease-in-out infinite -0.4s; transform-origin: 0px 0px; }
-      .miniTailWave { animation: mTail 3.2s ease-in-out infinite -0.8s; transform-origin: 0px 0px; }
-      .miniSpoutJet { animation: spJet 3.2s ease-out infinite; transform-origin: 0px 0px; }
-      .miniSpoutArc { animation: spArc 3.2s ease-out infinite; transform-origin: 0px 0px; }
-      .miniStarGlow { animation: sTwinkle 2.6s ease-in-out infinite; }
+      .mantaGlide { animation: mGlide 3.4s ease-in-out infinite; transform-origin: 0px 0px; }
+      .mantaTail { animation: mTail 3.4s ease-in-out infinite -0.7s; transform-origin: 0px 0px; }
+      .bub1 { animation: pBubbleA 4.2s ease-in infinite; }
+      .bub2 { animation: pBubbleB 4.8s ease-in infinite 1.1s; }
+      .bub3 { animation: pBubbleA 3.8s ease-in infinite 2.0s; }
+      .twk1 { animation: sTwinkle 2.6s ease-in-out infinite; }
+      .twk2 { animation: sTwinkle 3.0s ease-in-out infinite 1.1s; }
       @keyframes pSonar { 0% { transform: scale(0.45); opacity: 0.95; } 100% { transform: scale(1.65); opacity: 0; } }
-      @keyframes mGlide { 0%, 100% { transform: translateY(2px) rotate(-3deg); } 35% { transform: translateY(-3px) rotate(0deg); } 70% { transform: translateY(1px) rotate(3deg); } }
-      @keyframes mFin { 0%, 100% { transform: rotate(-6deg); } 50% { transform: rotate(8deg); } }
-      @keyframes mTail { 0%, 100% { transform: rotate(-10deg); } 50% { transform: rotate(12deg); } }
-      @keyframes spJet { 0% { transform: translateY(3px) scaleY(0.2); opacity: 0; } 20% { transform: translateY(0px) scaleY(1); opacity: 0.95; } 55%, 100% { transform: translateY(-5px) scaleY(0.7); opacity: 0; } }
-      @keyframes spArc { 0%, 12% { transform: translateY(6px) scale(0.4); opacity: 0; } 36% { transform: translateY(-2px) scale(1); opacity: 0.92; } 78%, 100% { transform: translateY(4px) scale(1.1); opacity: 0; } }
+      @keyframes mGlide { 0%, 100% { transform: translateY(3px) rotate(-2.5deg); } 50% { transform: translateY(-4px) rotate(2.5deg); } }
+      @keyframes mTail { 0%, 100% { transform: rotate(-6deg); } 50% { transform: rotate(8deg); } }
+      @keyframes pBubbleA { 0% { transform: translate(0px, 10px); opacity: 0; } 28% { transform: translate(-2px, -2px); opacity: 0.92; } 100% { transform: translate(2px, -34px); opacity: 0; } }
+      @keyframes pBubbleB { 0% { transform: translate(0px, 10px); opacity: 0; } 28% { transform: translate(2px, -2px); opacity: 0.92; } 100% { transform: translate(-2px, -34px); opacity: 0; } }
+      @keyframes sTwinkle { 0%, 100% { opacity: 0.35; } 50% { opacity: 1; } }
       @media (prefers-reduced-motion: reduce) { * { animation: none !important; } }
     </style>
   </defs>
@@ -75,27 +51,19 @@
     <rect x="628" y="50" width="6" height="3"/>
   </g>
 
-  <!-- Sonar Ping (Centered at 682, 44 using strict nested wrappers) -->
+  <!-- Sonar Ping -->
   <g transform="translate(682, 44)">
     <rect x="-3" y="-3" width="6" height="6" fill="#67E8F9"/>
     <g class="sonarA"><rect x="-16" y="-16" width="32" height="32" fill="none" stroke="#67E8F9" stroke-width="2.5"/></g>
     <g class="sonarB"><rect x="-16" y="-16" width="32" height="32" fill="none" stroke="#C4B5FD" stroke-width="2.5"/></g>
   </g>
 
-  <!-- Articulated Mini Starry Pixel Humpback Whale + Water Spout -->
-  <g transform="translate(777, 48)">
-    <g class="miniGlide">
-      <g class="miniStarGlow"><path class="pY" d="M-27 -21h3v3h-3zM-27 -15h3v3h-3z"/><path class="pK" d="M-30 -18h3v3h-3zM-24 -18h3v3h-3z"/><path class="pC" d="M-27 -18h3v3h-3z"/></g>
-      <g><path class="pO" d="M-15 -9h9v3h-9zM-18 -6h3v6h-3zM-3 -6h9v3h-9zM9 -3h12v3h-12zM-21 0h3v3h-3zM-18 3h3v3h-3zM-15 6h6v3h-6z"/><path class="pH" d="M-15 -6h9v3h-9zM3 -3h3v3h-3zM-9 6h3v3h-3z"/><path class="pL" d="M-6 -6h3v3h-3zM6 -3h3v3h-3zM-6 6h3v3h-3z"/><path class="pP" d="M-15 -3h6v3h-6zM-18 0h3v3h-3zM-12 0h3v3h-3zM-15 3h3v3h-3zM-9 3h3v3h-3z"/><path class="pS" d="M-9 -3h3v3h-3zM-15 0h3v3h-3zM-12 3h3v3h-3z"/><path class="pB" d="M-6 -3h9v3h-9zM-9 0h3v3h-3zM-3 0h24v3h-24zM-6 3h27v3h-27zM-3 6h6v3h-6z"/><path class="pE" d="M-6 0h3v3h-3z"/><path class="pD" d="M3 6h18v3h-18z"/></g>
-      <g transform="translate(-9, -9)">
-        <g class="miniSpoutJet"><path class="pL" d="M-2 -8h2v2h-2zM2 -8h2v2h-2z"/><path class="pW" d="M0 -8h2v6h-2z"/><path class="pH" d="M-2 -6h2v2h-2zM2 -6h2v2h-2zM0 -2h2v2h-2z"/></g>
-        <g class="miniSpoutArc"><path class="pL" d="M-4 -4h2v2h-2zM4 -4h2v2h-2z"/><path class="pH" d="M-2 -4h2v2h-2zM2 -4h2v2h-2z"/><path class="pA" d="M-6 -2h2v2h-2zM6 -2h2v2h-2z"/></g>
-      </g>
-      <g transform="translate(-3, 6)">
-        <g class="miniFinRow"><path class="pH" d="M-3 -3h3v9h-3z"/><path class="pL" d="M0 -3h3v9h-3z"/><path class="pB" d="M3 -3h3v3h-3zM3 0h6v3h-6zM3 3h9v3h-9zM0 6h12v3h-12zM3 9h9v3h-9zM9 12h3v3h-3z"/><path class="pO" d="M-6 0h3v6h-3zM15 3h3v12h-3zM-3 6h3v3h-3zM0 9h3v3h-3zM3 12h6v3h-6zM9 15h6v3h-6z"/><path class="pD" d="M9 0h3v3h-3zM12 3h3v12h-3z"/></g>
-      </g>
-      <g transform="translate(15, -3)">
-        <g class="miniTailWave"><path class="pO" d="M3 -18h6v3h-6zM24 -18h6v3h-6zM0 -15h3v9h-3zM9 -15h3v3h-3zM18 -15h3v3h-3zM27 -15h3v9h-3zM12 -12h6v3h-6zM3 -6h3v6h-3zM24 -6h3v3h-3zM21 -3h3v9h-3zM0 0h6v3h-6zM18 6h3v3h-3zM12 9h6v3h-6z"/><path class="pH" d="M3 -15h3v3h-3zM21 -15h3v3h-3zM18 -12h3v3h-3z"/><path class="pB" d="M6 -15h3v3h-3zM24 -15h3v3h-3zM3 -12h9v3h-9zM21 -12h3v3h-3zM3 -9h21v3h-21zM6 -6h15v3h-15zM6 -3h12v6h-12zM0 3h18v3h-18zM0 6h15v3h-15z"/><path class="pD" d="M24 -12h3v6h-3zM21 -6h3v3h-3zM18 -3h3v9h-3zM15 6h3v3h-3zM0 9h12v3h-12z"/></g>
+  <!-- Cute Pastel Pixel Manta Ray -->
+  <g transform="translate(778, 46)">
+    <g class="mantaGlide">
+      <g><path class="pO" d="M-6 -18h6v3h-6zM-9 -15h3v3h-3zM0 -15h3v3h-3zM-12 -12h3v12h-3zM3 -12h3v3h-3zM-27 -9h6v3h-6zM6 -9h3v3h-3zM-30 -6h3v3h-3zM-21 -6h6v3h-6zM9 -6h3v3h-3zM-33 -3h3v9h-3zM12 -3h3v3h-3zM-30 6h6v3h-6zM-27 9h9v3h-9zM15 9h3v3h-3zM-21 12h9v3h-9zM12 12h3v6h-3zM-12 15h6v3h-6zM-9 18h6v3h-6zM9 18h3v3h-3zM-6 21h15v3h-15z"/><path class="pH" d="M-6 -15h3v3h-3zM-9 -12h3v3h-3zM-27 -6h3v3h-3z"/><path class="pL" d="M-3 -15h3v6h-3zM-6 -9h9v3h-9zM-6 -6h12v3h-12zM-27 -3h6v3h-6zM-9 -3h18v3h-18zM-15 0h24v3h-24zM-12 3h21v6h-21z"/><path class="pB" d="M-6 -12h3v3h-3zM0 -12h3v3h-3zM-9 -9h3v6h-3zM3 -9h3v3h-3zM-24 -6h3v3h-3zM6 -6h3v3h-3zM-21 -3h9v3h-9zM9 -3h3v3h-3zM9 0h9v9h-9zM-12 9h27v3h-27zM-12 12h6v3h-6zM-6 15h6v3h-6zM-3 18h9v3h-9z"/><path class="pN" d="M-30 -3h3v3h-3zM-24 3h3v3h-3z"/><path class="p8" d="M-30 0h3v3h-3z"/><path class="pP" d="M-27 0h12v3h-12zM-30 3h6v3h-6zM-21 3h9v3h-9zM-24 6h12v3h-12zM-18 9h6v3h-6z"/><path class="pD" d="M-6 12h18v3h-18zM0 15h12v3h-12zM6 18h3v3h-3z"/></g>
+      <g transform="translate(18, 3)">
+        <g class="mantaTail"><path class="pB" d="M-3 -3h6v3h-6zM-3 0h12v3h-12zM-3 3h6v3h-6z"/><path class="pO" d="M3 -3h3v3h-3zM9 0h9v3h-9zM3 3h3v3h-3zM12 3h12v3h-12zM18 6h6v3h-6z"/></g>
       </g>
     </g>
   </g>
