@@ -1,0 +1,105 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 72" width="100%" shape-rendering="crispEdges" role="img" aria-label="Depth 1,000m - Sunken Treasures: Featured Projects">
+  <defs>
+    <style>
+      .sans { font-family: 'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', sans-serif; }
+      .mono { font-family: 'JetBrains Mono', 'Fira Code', Consolas, monospace; }
+      .turtleGlide { animation: tGlide 5.2s ease-in-out infinite; }
+      .twinkleA { animation: twk 2.0s steps(2, end) infinite; }
+      .twinkleB { animation: twk 2.6s steps(2, end) infinite 0.9s; }
+      .bub { animation: pRise 4.2s ease-in infinite; }
+      @keyframes tGlide {
+        0%, 100% { transform: translate(0px, 0px); }
+        50% { transform: translate(12px, -5px); }
+      }
+      @keyframes twk {
+        0%, 100% { opacity: 0.35; }
+        50% { opacity: 1; }
+      }
+      @keyframes pRise {
+        0% { transform: translateY(8px); opacity: 0; }
+        30% { opacity: 0.9; }
+        100% { transform: translateY(-34px); opacity: 0; }
+      }
+    </style>
+  </defs>
+
+  <!-- Left Depth Tag & Section Header -->
+  <rect x="8" y="18" width="94" height="32" fill="none" stroke="#7DD3FC" stroke-width="2"/>
+  <text x="55" y="38.5" text-anchor="middle" class="mono" font-size="12.5" font-weight="700" fill="#7DD3FC">▼ 1,000m</text>
+
+  <text x="118" y="28" class="mono" font-size="11" font-weight="700" fill="#7DD3FC" letter-spacing="1.4">SUNKEN TREASURES</text>
+  <text x="118" y="50" class="sans" font-size="21" font-weight="800" fill="#F0F9FF">Featured Projects</text>
+
+  <!-- Pixel Dotted Divider -->
+  <g fill="#334155">
+    <rect x="330" y="42" width="6" height="3"/>
+    <rect x="344" y="42" width="6" height="3"/>
+    <rect x="358" y="42" width="6" height="3"/>
+    <rect x="372" y="42" width="6" height="3"/>
+    <rect x="386" y="42" width="6" height="3"/>
+    <rect x="400" y="42" width="6" height="3"/>
+    <rect x="414" y="42" width="6" height="3"/>
+    <rect x="428" y="42" width="6" height="3"/>
+    <rect x="442" y="42" width="6" height="3"/>
+    <rect x="456" y="42" width="6" height="3"/>
+    <rect x="470" y="42" width="6" height="3"/>
+    <rect x="484" y="42" width="6" height="3"/>
+    <rect x="498" y="42" width="6" height="3"/>
+    <rect x="512" y="42" width="6" height="3"/>
+    <rect x="526" y="42" width="6" height="3"/>
+    <rect x="540" y="42" width="6" height="3"/>
+    <rect x="554" y="42" width="6" height="3"/>
+    <rect x="568" y="42" width="6" height="3"/>
+    <rect x="582" y="42" width="6" height="3"/>
+    <rect x="596" y="42" width="6" height="3"/>
+    <rect x="610" y="42" width="6" height="3"/>
+    <rect x="624" y="42" width="6" height="3"/>
+  </g>
+
+  <!-- Twinkling 5-Pixel Plus Sparkles -->
+  <g class="twinkleA" transform="translate(662, 16)">
+    <rect x="4" y="0" width="4" height="12" fill="#FDE68A"/>
+    <rect x="0" y="4" width="12" height="4" fill="#FDE68A"/>
+  </g>
+  <g class="twinkleB" transform="translate(848, 12)">
+    <rect x="3" y="0" width="3" height="9" fill="#FDE68A"/>
+    <rect x="0" y="3" width="9" height="3" fill="#FDE68A"/>
+  </g>
+
+  <!-- Animated Pastel Pixel Sea Turtle -->
+  <g class="turtleGlide" transform="translate(692, 18)">
+    <!-- Shell -->
+    <rect x="12" y="4" width="24" height="4" fill="#34D399"/>
+    <rect x="8" y="8" width="32" height="12" fill="#6EE7B7"/>
+    <rect x="14" y="10" width="20" height="8" fill="#A7F3D0"/>
+    <!-- Flippers -->
+    <rect x="28" y="0" width="8" height="4" fill="#6EE7B7"/>
+    <rect x="28" y="20" width="8" height="4" fill="#6EE7B7"/>
+    <rect x="4" y="16" width="6" height="4" fill="#34D399"/>
+    <!-- Head -->
+    <rect x="40" y="10" width="12" height="8" fill="#A7F3D0"/>
+    <rect x="47" y="12" width="2" height="2" fill="#1E293B"/>
+  </g>
+
+  <!-- Cute Pixel Treasure Chest -->
+  <g transform="translate(794, 24)">
+    <!-- Lid & Gold Rim -->
+    <rect x="4" y="4" width="36" height="10" fill="#FDBA74"/>
+    <rect x="8" y="0" width="28" height="4" fill="#FDBA74"/>
+    <!-- Gold Coins Peeking -->
+    <rect x="8" y="12" width="28" height="4" fill="#FDE68A"/>
+    <rect x="12" y="10" width="8" height="4" fill="#FEF08A"/>
+    <rect x="24" y="10" width="8" height="4" fill="#FEF08A"/>
+    <!-- Base -->
+    <rect x="4" y="16" width="36" height="18" fill="#FB923C"/>
+    <rect x="4" y="16" width="4" height="18" fill="#FDE68A"/>
+    <rect x="36" y="16" width="4" height="18" fill="#FDE68A"/>
+    <rect x="19" y="16" width="6" height="8" fill="#FDE68A"/>
+    <rect x="21" y="19" width="2" height="3" fill="#1E293B"/>
+  </g>
+
+  <g class="bub" transform="translate(772, 46)">
+    <rect x="0" y="0" width="6" height="6" fill="#BAE6FD"/>
+    <rect x="1" y="1" width="2" height="2" fill="#FFFFFF"/>
+  </g>
+</svg>

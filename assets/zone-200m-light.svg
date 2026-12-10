@@ -1,0 +1,102 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 72" width="100%" shape-rendering="crispEdges" role="img" aria-label="Depth 200m - Coral Reef: About the Explorer">
+  <defs>
+    <style>
+      .sans { font-family: 'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', sans-serif; }
+      .mono { font-family: 'JetBrains Mono', 'Fira Code', Consolas, monospace; }
+      .swayA { animation: pSway 3.6s ease-in-out infinite; transform-origin: 760px 68px; }
+      .swayB { animation: pSway 4.2s ease-in-out infinite 0.6s; transform-origin: 830px 68px; }
+      .clown { animation: pDart 4.8s ease-in-out infinite; }
+      .bub { animation: pRise 3.8s ease-in infinite; }
+      @keyframes pSway {
+        0%, 100% { transform: translateX(0px); }
+        50% { transform: translateX(3px); }
+      }
+      @keyframes pDart {
+        0%, 100% { transform: translateX(0px) translateY(0px); }
+        50% { transform: translateX(16px) translateY(-3px); }
+      }
+      @keyframes pRise {
+        0% { transform: translateY(8px); opacity: 0; }
+        30% { opacity: 0.9; }
+        100% { transform: translateY(-32px); opacity: 0; }
+      }
+    </style>
+  </defs>
+
+  <!-- Left Depth Tag & Section Header -->
+  <rect x="8" y="18" width="84" height="32" fill="none" stroke="#0D9488" stroke-width="2"/>
+  <text x="50" y="38.5" text-anchor="middle" class="mono" font-size="12.5" font-weight="700" fill="#0D9488">▼ 200m</text>
+
+  <text x="108" y="28" class="mono" font-size="11" font-weight="700" fill="#0D9488" letter-spacing="1.4">CORAL REEF ZONE</text>
+  <text x="108" y="50" class="sans" font-size="21" font-weight="800" fill="#16324F">About the Explorer</text>
+
+  <!-- Pixel Dotted Divider -->
+  <g fill="#CBD5E1">
+    <rect x="330" y="42" width="6" height="3"/>
+    <rect x="344" y="42" width="6" height="3"/>
+    <rect x="358" y="42" width="6" height="3"/>
+    <rect x="372" y="42" width="6" height="3"/>
+    <rect x="386" y="42" width="6" height="3"/>
+    <rect x="400" y="42" width="6" height="3"/>
+    <rect x="414" y="42" width="6" height="3"/>
+    <rect x="428" y="42" width="6" height="3"/>
+    <rect x="442" y="42" width="6" height="3"/>
+    <rect x="456" y="42" width="6" height="3"/>
+    <rect x="470" y="42" width="6" height="3"/>
+    <rect x="484" y="42" width="6" height="3"/>
+    <rect x="498" y="42" width="6" height="3"/>
+    <rect x="512" y="42" width="6" height="3"/>
+    <rect x="526" y="42" width="6" height="3"/>
+    <rect x="540" y="42" width="6" height="3"/>
+    <rect x="554" y="42" width="6" height="3"/>
+    <rect x="568" y="42" width="6" height="3"/>
+    <rect x="582" y="42" width="6" height="3"/>
+    <rect x="596" y="42" width="6" height="3"/>
+    <rect x="610" y="42" width="6" height="3"/>
+    <rect x="624" y="42" width="6" height="3"/>
+  </g>
+
+  <!-- Right Pastel Pixel Reef -->
+  <!-- Pixel Clownfish -->
+  <g class="clown" transform="translate(658, 22)">
+    <rect x="8" y="4" width="16" height="10" fill="#FB923C"/>
+    <rect x="13" y="4" width="4" height="10" fill="#FFF7ED"/>
+    <rect x="24" y="6" width="4" height="6" fill="#FB923C"/>
+    <rect x="3" y="5" width="5" height="3" fill="#FDBA74"/>
+    <rect x="3" y="10" width="5" height="3" fill="#FDBA74"/>
+    <rect x="21" y="7" width="2" height="2" fill="#1E293B"/>
+  </g>
+
+  <!-- Swaying Pixel Coral & Kelp -->
+  <g class="swayA" transform="translate(730, 14)">
+    <!-- Kelp -->
+    <rect x="0" y="24" width="5" height="28" fill="#6EE7B7"/>
+    <rect x="5" y="14" width="5" height="16" fill="#6EE7B7"/>
+    <rect x="0" y="6" width="5" height="10" fill="#A7F3D0"/>
+    <!-- Pink Coral -->
+    <rect x="28" y="28" width="8" height="24" fill="#FDA4AF"/>
+    <rect x="20" y="16" width="8" height="16" fill="#FDA4AF"/>
+    <rect x="36" y="12" width="8" height="20" fill="#FBCFE8"/>
+    <rect x="20" y="12" width="6" height="4" fill="#FBCFE8"/>
+  </g>
+
+  <g class="swayB" transform="translate(804, 16)">
+    <!-- Peach Coral -->
+    <rect x="12" y="24" width="8" height="26" fill="#FDBA74"/>
+    <rect x="4" y="12" width="8" height="16" fill="#FDBA74"/>
+    <rect x="20" y="14" width="8" height="14" fill="#FED7AA"/>
+    <!-- Mint Kelp -->
+    <rect x="42" y="20" width="5" height="30" fill="#5EEAD4"/>
+    <rect x="47" y="10" width="5" height="16" fill="#99F6E4"/>
+  </g>
+
+  <!-- Pixel Bubbles -->
+  <g class="bub" transform="translate(706, 46)">
+    <rect x="0" y="0" width="6" height="6" fill="#BAE6FD"/>
+    <rect x="1" y="1" width="2" height="2" fill="#FFFFFF"/>
+  </g>
+  <g class="bub" transform="translate(788, 50)">
+    <rect x="0" y="0" width="5" height="5" fill="#99F6E4"/>
+    <rect x="1" y="1" width="2" height="2" fill="#FFFFFF"/>
+  </g>
+</svg>

@@ -1,0 +1,246 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 265" width="100%" shape-rendering="crispEdges" role="img" aria-label="Tran Thi Bich Hanh - Software Engineer Pixel Ocean Banner">
+  <defs>
+    <style>
+      .sans { font-family: 'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', sans-serif; }
+      .mono { font-family: 'JetBrains Mono', 'Fira Code', Consolas, monospace; }
+      .whaleBob { animation: wBob 3.6s ease-in-out infinite; }
+      .tailA { animation: tailToggleA 1.1s steps(1, end) infinite; }
+      .tailB { animation: tailToggleB 1.1s steps(1, end) infinite; }
+      .spout1 { animation: spoutArc 2.4s ease-out infinite; }
+      .spout2 { animation: spoutArc 2.4s ease-out infinite 0.5s; }
+      .bub1 { animation: pBubble 4.2s ease-in infinite; }
+      .bub2 { animation: pBubble 5.0s ease-in infinite 1.2s; }
+      .bub3 { animation: pBubble 3.8s ease-in infinite 2.1s; }
+      .bub4 { animation: pBubble 4.6s ease-in infinite 0.7s; }
+      .fishA { animation: pFishA 9s linear infinite; }
+      .fishB { animation: pFishB 11s linear infinite; }
+      .waveSlide { animation: wSlide 5s ease-in-out infinite alternate; }
+      .cueBob { animation: cBob 2.2s ease-in-out infinite; }
+      @keyframes wBob {
+        0%, 100% { transform: translateY(0px); }
+        50% { transform: translateY(-8px); }
+      }
+      @keyframes tailToggleA {
+        0%, 49% { opacity: 1; }
+        50%, 100% { opacity: 0; }
+      }
+      @keyframes tailToggleB {
+        0%, 49% { opacity: 0; }
+        50%, 100% { opacity: 1; }
+      }
+      @keyframes spoutArc {
+        0% { transform: translateY(6px); opacity: 0; }
+        25% { opacity: 0.95; }
+        100% { transform: translateY(-22px); opacity: 0; }
+      }
+      @keyframes pBubble {
+        0% { transform: translateY(16px); opacity: 0; }
+        25% { opacity: 0.9; }
+        100% { transform: translateY(-58px); opacity: 0; }
+      }
+      @keyframes pFishA {
+        0% { transform: translateX(-25px); opacity: 0; }
+        12% { opacity: 1; }
+        88% { opacity: 1; }
+        100% { transform: translateX(260px); opacity: 0; }
+      }
+      @keyframes pFishB {
+        0% { transform: translateX(250px); opacity: 0; }
+        12% { opacity: 1; }
+        88% { opacity: 1; }
+        100% { transform: translateX(-30px); opacity: 0; }
+      }
+      @keyframes wSlide {
+        0% { transform: translateX(0px); }
+        100% { transform: translateX(-36px); }
+      }
+      @keyframes cBob {
+        0%, 100% { transform: translateY(0px); opacity: 0.85; }
+        50% { transform: translateY(3px); opacity: 1; }
+      }
+    </style>
+  </defs>
+
+  <!-- Left Adaptive Typography (No Opaque Card) -->
+  <g transform="translate(24, 30)">
+    <!-- Pixel-Bordered Depth Badge -->
+    <rect x="0" y="2" width="176" height="24" fill="none" stroke="#0284C7" stroke-width="2"/>
+    <rect x="8" y="10" width="8" height="8" fill="#7DD3FC"/>
+    <rect x="10" y="12" width="4" height="4" fill="#38BDF8"/>
+    <text x="24" y="18" class="mono" font-size="11.5" font-weight="700" fill="#0284C7" letter-spacing="0.8">▼ 0m · SURFACE</text>
+
+    <!-- Main Name -->
+    <text x="0" y="72" class="sans" font-size="40" font-weight="800" fill="#16324F" letter-spacing="-0.5">Tran Thi Bich Hanh</text>
+
+    <!-- Role & University -->
+    <text x="2" y="104" class="sans" font-size="16.5" font-weight="700" fill="#0284C7">
+      Software Engineer  ·  IT Student @ VNU-HCM University of Science
+    </text>
+
+    <!-- Tagline -->
+    <text x="2" y="134" class="sans" font-size="14.5" font-weight="500" fill="#335C81">
+      Diving deep into clean code, thoughtful UI &amp; scalable web apps
+    </text>
+
+    <!-- Location & Focus Micro-line -->
+    <text x="2" y="164" class="mono" font-size="12" font-weight="600" fill="#0D9488">
+      Ho Chi Minh City, Vietnam  ·  Full-Stack &amp; Frontend
+    </text>
+
+    <!-- Scroll Cue -->
+    <g class="cueBob" transform="translate(2, 198)">
+      <text x="0" y="0" class="mono" font-size="11.5" font-weight="600" fill="#335C81">↓ Scroll to dive deeper</text>
+    </g>
+  </g>
+
+  <!-- Right Side: Star Animated Pastel Pixel Whale (6px pixel grid) -->
+  <g transform="translate(565, 28)">
+    <!-- Tiny Escort Pixel Fish -->
+    <g class="fishA" transform="translate(20, 14)">
+      <rect x="6" y="4" width="12" height="8" fill="#FDE68A"/>
+      <rect x="18" y="6" width="4" height="4" fill="#FDE68A"/>
+      <rect x="2" y="4" width="4" height="4" fill="#FDA4AF"/>
+      <rect x="2" y="8" width="4" height="4" fill="#FDA4AF"/>
+      <rect x="14" y="6" width="3" height="3" fill="#1E293B"/>
+    </g>
+
+    <g class="fishB" transform="translate(10, 165)">
+      <rect x="6" y="4" width="12" height="8" fill="#FDA4AF"/>
+      <rect x="2" y="6" width="4" height="4" fill="#FDA4AF"/>
+      <rect x="18" y="4" width="4" height="4" fill="#FDE68A"/>
+      <rect x="18" y="8" width="4" height="4" fill="#FDE68A"/>
+      <rect x="8" y="6" width="3" height="3" fill="#1E293B"/>
+    </g>
+
+    <!-- Rising Pixel Bubbles -->
+    <g>
+      <g class="bub1" transform="translate(22, 108)">
+        <rect x="0" y="0" width="10" height="10" fill="#BAE6FD"/>
+        <rect x="2" y="2" width="6" height="6" fill="#E0F2FE"/>
+        <rect x="2" y="2" width="2" height="2" fill="#FFFFFF"/>
+      </g>
+      <g class="bub2" transform="translate(268, 86)">
+        <rect x="0" y="0" width="8" height="8" fill="#99F6E4"/>
+        <rect x="2" y="2" width="4" height="4" fill="#FFFFFF"/>
+      </g>
+      <g class="bub3" transform="translate(288, 126)">
+        <rect x="0" y="0" width="12" height="12" fill="#BAE6FD"/>
+        <rect x="2" y="2" width="8" height="8" fill="#E0F2FE"/>
+        <rect x="2" y="2" width="3" height="3" fill="#FFFFFF"/>
+      </g>
+      <g class="bub4" transform="translate(52, 152)">
+        <rect x="0" y="0" width="8" height="8" fill="#FBCFE8"/>
+        <rect x="2" y="2" width="3" height="3" fill="#FFFFFF"/>
+      </g>
+    </g>
+
+    <!-- Animated Pixel Whale -->
+    <g class="whaleBob" transform="translate(54, 42)">
+      <!-- Animated Pixel Water Spout -->
+      <g class="spout1">
+        <rect x="84" y="0" width="6" height="12" fill="#7DD3FC"/>
+        <rect x="78" y="-6" width="6" height="6" fill="#BAE6FD"/>
+        <rect x="90" y="-6" width="6" height="6" fill="#BAE6FD"/>
+        <rect x="72" y="-12" width="6" height="6" fill="#99F6E4"/>
+        <rect x="96" y="-12" width="6" height="6" fill="#99F6E4"/>
+      </g>
+      <g class="spout2">
+        <rect x="84" y="-6" width="6" height="10" fill="#BAE6FD"/>
+        <rect x="66" y="-16" width="6" height="6" fill="#7DD3FC"/>
+        <rect x="102" y="-16" width="6" height="6" fill="#7DD3FC"/>
+      </g>
+
+      <!-- Soft Outline / Top Contour -->
+      <rect x="54" y="18" width="66" height="6" fill="#5B9BD5"/>
+      <rect x="42" y="24" width="12" height="6" fill="#5B9BD5"/>
+      <rect x="120" y="24" width="18" height="6" fill="#5B9BD5"/>
+      <rect x="30" y="30" width="12" height="6" fill="#5B9BD5"/>
+      <rect x="138" y="30" width="12" height="6" fill="#5B9BD5"/>
+      <rect x="24" y="36" width="6" height="42" fill="#5B9BD5"/>
+      <rect x="150" y="36" width="6" height="18" fill="#5B9BD5"/>
+      <rect x="156" y="54" width="12" height="6" fill="#5B9BD5"/>
+      <rect x="168" y="60" width="18" height="6" fill="#5B9BD5"/>
+
+      <!-- Whale Body Highlight & Pastel Blue -->
+      <rect x="54" y="24" width="66" height="6" fill="#BAE6FD"/>
+      <rect x="42" y="30" width="96" height="6" fill="#BAE6FD"/>
+      <rect x="30" y="36" width="120" height="12" fill="#93C5FD"/>
+      <rect x="30" y="48" width="120" height="18" fill="#7DD3FC"/>
+      <rect x="150" y="54" width="6" height="18" fill="#7DD3FC"/>
+      <rect x="156" y="60" width="12" height="18" fill="#7DD3FC"/>
+      <rect x="168" y="66" width="18" height="12" fill="#7DD3FC"/>
+      <rect x="30" y="66" width="126" height="12" fill="#7DD3FC"/>
+
+      <!-- Top Shimmer Dots -->
+      <rect x="60" y="30" width="18" height="6" fill="#E0F2FE"/>
+      <rect x="84" y="30" width="6" height="6" fill="#E0F2FE"/>
+
+      <!-- Cream Pastel Belly -->
+      <rect x="36" y="78" width="114" height="12" fill="#FEF3C7"/>
+      <rect x="48" y="90" width="90" height="6" fill="#FDE68A"/>
+      <rect x="30" y="78" width="6" height="6" fill="#5B9BD5"/>
+      <rect x="36" y="84" width="12" height="6" fill="#5B9BD5"/>
+      <rect x="48" y="96" width="90" height="6" fill="#5B9BD5"/>
+      <rect x="138" y="90" width="12" height="6" fill="#5B9BD5"/>
+      <rect x="150" y="78" width="36" height="6" fill="#5B9BD5"/>
+
+      <!-- Side Fin -->
+      <rect x="90" y="72" width="18" height="6" fill="#60A5FA"/>
+      <rect x="96" y="78" width="18" height="12" fill="#93C5FD"/>
+      <rect x="102" y="90" width="12" height="6" fill="#5B9BD5"/>
+
+      <!-- Eye, Glint, Rosy Cheek & Smile -->
+      <rect x="54" y="54" width="6" height="6" fill="#1E293B"/>
+      <rect x="54" y="54" width="2" height="2" fill="#FFFFFF"/>
+      <rect x="66" y="60" width="12" height="6" fill="#F9A8D4"/>
+      <rect x="36" y="66" width="6" height="6" fill="#1E293B"/>
+      <rect x="42" y="72" width="12" height="6" fill="#1E293B"/>
+
+      <!-- Animated 2-Frame Pixel Tail -->
+      <g class="tailA">
+        <rect x="186" y="54" width="12" height="12" fill="#93C5FD"/>
+        <rect x="192" y="42" width="18" height="12" fill="#BAE6FD"/>
+        <rect x="198" y="36" width="12" height="6" fill="#5B9BD5"/>
+        <rect x="192" y="72" width="18" height="12" fill="#7DD3FC"/>
+        <rect x="198" y="84" width="12" height="6" fill="#5B9BD5"/>
+      </g>
+      <g class="tailB">
+        <rect x="186" y="60" width="12" height="12" fill="#93C5FD"/>
+        <rect x="198" y="48" width="18" height="12" fill="#BAE6FD"/>
+        <rect x="204" y="42" width="12" height="6" fill="#5B9BD5"/>
+        <rect x="198" y="72" width="18" height="12" fill="#7DD3FC"/>
+        <rect x="204" y="84" width="12" height="6" fill="#5B9BD5"/>
+      </g>
+    </g>
+  </g>
+
+  <!-- Thin Stepped Pixel Wave Accent Line Along Bottom (No Solid Fill) -->
+  <g class="waveSlide" transform="translate(0, 240)">
+    <rect x="0" y="8" width="36" height="4" fill="#7DD3FC"/>
+    <rect x="36" y="4" width="36" height="4" fill="#99F6E4"/>
+    <rect x="72" y="0" width="36" height="4" fill="#BAE6FD"/>
+    <rect x="108" y="4" width="36" height="4" fill="#99F6E4"/>
+    <rect x="144" y="8" width="36" height="4" fill="#7DD3FC"/>
+    <rect x="180" y="4" width="36" height="4" fill="#99F6E4"/>
+    <rect x="216" y="0" width="36" height="4" fill="#BAE6FD"/>
+    <rect x="252" y="4" width="36" height="4" fill="#99F6E4"/>
+    <rect x="288" y="8" width="36" height="4" fill="#7DD3FC"/>
+    <rect x="324" y="4" width="36" height="4" fill="#99F6E4"/>
+    <rect x="360" y="0" width="36" height="4" fill="#BAE6FD"/>
+    <rect x="396" y="4" width="36" height="4" fill="#99F6E4"/>
+    <rect x="432" y="8" width="36" height="4" fill="#7DD3FC"/>
+    <rect x="468" y="4" width="36" height="4" fill="#99F6E4"/>
+    <rect x="504" y="0" width="36" height="4" fill="#BAE6FD"/>
+    <rect x="540" y="4" width="36" height="4" fill="#99F6E4"/>
+    <rect x="576" y="8" width="36" height="4" fill="#7DD3FC"/>
+    <rect x="612" y="4" width="36" height="4" fill="#99F6E4"/>
+    <rect x="648" y="0" width="36" height="4" fill="#BAE6FD"/>
+    <rect x="684" y="4" width="36" height="4" fill="#99F6E4"/>
+    <rect x="720" y="8" width="36" height="4" fill="#7DD3FC"/>
+    <rect x="756" y="4" width="36" height="4" fill="#99F6E4"/>
+    <rect x="792" y="0" width="36" height="4" fill="#BAE6FD"/>
+    <rect x="828" y="4" width="36" height="4" fill="#99F6E4"/>
+    <rect x="864" y="8" width="36" height="4" fill="#7DD3FC"/>
+    <rect x="900" y="4" width="36" height="4" fill="#99F6E4"/>
+  </g>
+</svg>
