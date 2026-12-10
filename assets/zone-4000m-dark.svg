@@ -1,90 +1,124 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 72" width="100%" shape-rendering="crispEdges" role="img" aria-label="Depth 4,000m - Twilight Reef: Deep Sea Toolkit">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 96" width="100%" shape-rendering="crispEdges" role="img" aria-label="Depth 4,000m - Deep Lagoon: Ocean Sonar and Metrics">
   <defs>
     <style>
       .sans { font-family: 'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', sans-serif; }
       .mono { font-family: 'JetBrains Mono', 'Fira Code', Consolas, monospace; }
-      .jBob1 { animation: jFloat 3.4s ease-in-out infinite; }
-      .jBob2 { animation: jFloat 4.1s ease-in-out infinite 0.9s; }
-      .bub { animation: pRise 4.2s ease-in infinite; }
-      @keyframes jFloat {
-        0%, 100% { transform: translateY(0px); }
-        50% { transform: translateY(-6px); }
+      .p0{fill:#38BDF8}.p1{fill:#10B981}.p2{fill:#34D399}.p3{fill:#A7F3D0}.p4{fill:#EA580C}.p5{fill:#FB923C}.p6{fill:#FFF7ED}.p7{fill:#EC4899}.p8{fill:#F9A8D4}.p9{fill:#FCE7F3}.pO{fill:#2563EB}.pD{fill:#3B82F6}.pB{fill:#60A5FA}.pL{fill:#7DD3FC}.pH{fill:#BAE6FD}.pP{fill:#E0F2FE}.pS{fill:#93C5FD}.pW{fill:#FFFFFF}.pE{fill:#1E3A8A}.pG{fill:#F59E0B}.pY{fill:#FACC15}.pK{fill:#FDE047}.pC{fill:#FEF9C3}.pA{fill:#38BDF8}.pU{fill:#2563EB}.pR{fill:#BAE6FD}.pM{fill:#C4B5FD}.pI{fill:#7DD3FC;fill-opacity:0.22}.pJ{fill:#FFFFFF;fill-opacity:0.95}.pQ{fill:#67E8F9}.pX{fill:#ECFEFF}.pV{fill:#F59E0B}.pT{fill:#FDBA74}.pZ{fill:#FDE6C4}.pN{fill:#1E293B}.pF{fill:#F9A8D4;fill-opacity:0.35}.pq{fill:#67E8F9;fill-opacity:0.35}
+      
+      .bub1 { animation: pBubbleA 4.2s ease-in infinite; }
+      .bub2 { animation: pBubbleB 5.0s ease-in infinite 1.2s; }
+      .bub3 { animation: pBubbleA 3.8s ease-in infinite 2.1s; }
+      .bub4 { animation: pBubbleB 4.6s ease-in infinite 0.7s; }
+      .bub5 { animation: pBubbleA 4.0s ease-in infinite 1.6s; }
+      .bub6 { animation: pBubbleB 4.8s ease-in infinite 2.6s; }
+      .twk1 { animation: sTwinkle 2.6s ease-in-out infinite; }
+      .twk2 { animation: sTwinkle 3.2s ease-in-out infinite 0.7s; }
+      .twk3 { animation: sTwinkle 2.4s ease-in-out infinite 1.3s; }
+      .twk4 { animation: sTwinkle 3.0s ease-in-out infinite 1.9s; }
+      .twk5 { animation: sTwinkle 2.8s ease-in-out infinite 0.4s; }
+      @keyframes pBubbleA {
+        0% { transform: translate(0px, 16px); opacity: 0; }
+        25% { transform: translate(-3px, 0px); opacity: 0.92; }
+        60% { transform: translate(3px, -26px); opacity: 0.75; }
+        100% { transform: translate(-2px, -54px); opacity: 0; }
       }
-      @keyframes pRise {
-        0% { transform: translateY(8px); opacity: 0; }
-        30% { opacity: 0.9; }
-        100% { transform: translateY(-34px); opacity: 0; }
+      @keyframes pBubbleB {
+        0% { transform: translate(0px, 16px); opacity: 0; }
+        25% { transform: translate(3px, 0px); opacity: 0.92; }
+        60% { transform: translate(-3px, -26px); opacity: 0.75; }
+        100% { transform: translate(2px, -54px); opacity: 0; }
       }
+      @keyframes sTwinkle { 0%, 100% { opacity: 0.35; } 50% { opacity: 1; } }
+      .sonarA { animation: pSonar 2.8s ease-out infinite; transform-origin: 0px 0px; }
+      .sonarB { animation: pSonar 2.8s ease-out infinite 1.4s; transform-origin: 0px 0px; }
+      .miniGlide { animation: mGlide 3.2s ease-in-out infinite; transform-origin: 0px 0px; }
+      .miniFinRow { animation: mFin 3.2s ease-in-out infinite -0.4s; transform-origin: 0px 0px; }
+      .miniTailWave { animation: mTail 3.2s ease-in-out infinite -0.8s; transform-origin: 0px 0px; }
+      .miniSpoutJet { animation: spJet 3.2s ease-out infinite; transform-origin: 0px 0px; }
+      .miniSpoutArc { animation: spArc 3.2s ease-out infinite; transform-origin: 0px 0px; }
+      .miniStarGlow { animation: sTwinkle 2.6s ease-in-out infinite; }
+      @keyframes pSonar { 0% { transform: scale(0.45); opacity: 0.95; } 100% { transform: scale(1.65); opacity: 0; } }
+      @keyframes mGlide { 0%, 100% { transform: translateY(2px) rotate(-3deg); } 35% { transform: translateY(-3px) rotate(0deg); } 70% { transform: translateY(1px) rotate(3deg); } }
+      @keyframes mFin { 0%, 100% { transform: rotate(-6deg); } 50% { transform: rotate(8deg); } }
+      @keyframes mTail { 0%, 100% { transform: rotate(-10deg); } 50% { transform: rotate(12deg); } }
+      @keyframes spJet { 0% { transform: translateY(3px) scaleY(0.2); opacity: 0; } 20% { transform: translateY(0px) scaleY(1); opacity: 0.95; } 55%, 100% { transform: translateY(-5px) scaleY(0.7); opacity: 0; } }
+      @keyframes spArc { 0%, 12% { transform: translateY(6px) scale(0.4); opacity: 0; } 36% { transform: translateY(-2px) scale(1); opacity: 0.92; } 78%, 100% { transform: translateY(4px) scale(1.1); opacity: 0; } }
+      @media (prefers-reduced-motion: reduce) { * { animation: none !important; } }
     </style>
   </defs>
 
-  <!-- Left Depth Tag & Section Header -->
-  <rect x="8" y="18" width="94" height="32" fill="none" stroke="#D8B4FE" stroke-width="2"/>
-  <text x="55" y="38.5" text-anchor="middle" class="mono" font-size="12.5" font-weight="700" fill="#D8B4FE">▼ 4,000m</text>
+  <rect x="8" y="24" width="102" height="34" fill="none" stroke="#A5B4FC" stroke-width="2"/>
+  <text x="59" y="45.5" text-anchor="middle" class="mono" font-size="12.5" font-weight="700" fill="#A5B4FC">▼ 4,000m</text>
 
-  <text x="118" y="28" class="mono" font-size="11" font-weight="700" fill="#D8B4FE" letter-spacing="1.4">TWILIGHT REEF</text>
-  <text x="118" y="50" class="sans" font-size="21" font-weight="800" fill="#F0F9FF">Deep Sea Toolkit</text>
+  <text x="126" y="34" class="mono" font-size="11" font-weight="700" fill="#A5B4FC" letter-spacing="1.4">DEEP LAGOON</text>
+  <text x="126" y="58" class="sans" font-size="21" font-weight="800" fill="#F0F9FF">Ocean Sonar &amp; Metrics</text>
 
-  <!-- Pixel Dotted Divider -->
   <g fill="#334155">
-    <rect x="330" y="42" width="6" height="3"/>
-    <rect x="344" y="42" width="6" height="3"/>
-    <rect x="358" y="42" width="6" height="3"/>
-    <rect x="372" y="42" width="6" height="3"/>
-    <rect x="386" y="42" width="6" height="3"/>
-    <rect x="400" y="42" width="6" height="3"/>
-    <rect x="414" y="42" width="6" height="3"/>
-    <rect x="428" y="42" width="6" height="3"/>
-    <rect x="442" y="42" width="6" height="3"/>
-    <rect x="456" y="42" width="6" height="3"/>
-    <rect x="470" y="42" width="6" height="3"/>
-    <rect x="484" y="42" width="6" height="3"/>
-    <rect x="498" y="42" width="6" height="3"/>
-    <rect x="512" y="42" width="6" height="3"/>
-    <rect x="526" y="42" width="6" height="3"/>
-    <rect x="540" y="42" width="6" height="3"/>
-    <rect x="554" y="42" width="6" height="3"/>
-    <rect x="568" y="42" width="6" height="3"/>
-    <rect x="582" y="42" width="6" height="3"/>
-    <rect x="596" y="42" width="6" height="3"/>
-    <rect x="610" y="42" width="6" height="3"/>
-    <rect x="624" y="42" width="6" height="3"/>
+    <rect x="376" y="50" width="6" height="3"/>
+    <rect x="390" y="50" width="6" height="3"/>
+    <rect x="404" y="50" width="6" height="3"/>
+    <rect x="418" y="50" width="6" height="3"/>
+    <rect x="432" y="50" width="6" height="3"/>
+    <rect x="446" y="50" width="6" height="3"/>
+    <rect x="460" y="50" width="6" height="3"/>
+    <rect x="474" y="50" width="6" height="3"/>
+    <rect x="488" y="50" width="6" height="3"/>
+    <rect x="502" y="50" width="6" height="3"/>
+    <rect x="516" y="50" width="6" height="3"/>
+    <rect x="530" y="50" width="6" height="3"/>
+    <rect x="544" y="50" width="6" height="3"/>
+    <rect x="558" y="50" width="6" height="3"/>
+    <rect x="572" y="50" width="6" height="3"/>
+    <rect x="586" y="50" width="6" height="3"/>
+    <rect x="600" y="50" width="6" height="3"/>
+    <rect x="614" y="50" width="6" height="3"/>
+    <rect x="628" y="50" width="6" height="3"/>
   </g>
 
-  <!-- Pastel Pink Pixel Jellyfish -->
-  <g class="jBob1" transform="translate(706, 14)">
-    <rect x="8" y="0" width="20" height="4" fill="#F472B6"/>
-    <rect x="4" y="4" width="28" height="12" fill="#F9A8D4"/>
-    <rect x="8" y="6" width="8" height="4" fill="#FCE7F3"/>
-    <rect x="10" y="10" width="3" height="3" fill="#1E293B"/>
-    <rect x="23" y="10" width="3" height="3" fill="#1E293B"/>
-    <!-- Pixel Tentacles -->
-    <rect x="6" y="16" width="4" height="16" fill="#F9A8D4"/>
-    <rect x="16" y="16" width="4" height="20" fill="#67E8F9"/>
-    <rect x="26" y="16" width="4" height="16" fill="#F9A8D4"/>
-    <rect x="10" y="32" width="4" height="8" fill="#FBCFE8"/>
-    <rect x="22" y="32" width="4" height="8" fill="#FBCFE8"/>
+  <!-- Sonar Ping (Centered at 682, 44 using strict nested wrappers) -->
+  <g transform="translate(682, 44)">
+    <rect x="-3" y="-3" width="6" height="6" fill="#67E8F9"/>
+    <g class="sonarA"><rect x="-16" y="-16" width="32" height="32" fill="none" stroke="#67E8F9" stroke-width="2.5"/></g>
+    <g class="sonarB"><rect x="-16" y="-16" width="32" height="32" fill="none" stroke="#C4B5FD" stroke-width="2.5"/></g>
   </g>
 
-  <!-- Pastel Aqua Pixel Jellyfish -->
-  <g class="jBob2" transform="translate(788, 18)">
-    <rect x="6" y="0" width="16" height="4" fill="#38BDF8"/>
-    <rect x="2" y="4" width="24" height="10" fill="#67E8F9"/>
-    <rect x="6" y="6" width="6" height="3" fill="#ECFEFF"/>
-    <rect x="7" y="9" width="2" height="2" fill="#1E293B"/>
-    <rect x="19" y="9" width="2" height="2" fill="#1E293B"/>
-    <!-- Pixel Tentacles -->
-    <rect x="4" y="14" width="4" height="14" fill="#67E8F9"/>
-    <rect x="12" y="14" width="4" height="18" fill="#F9A8D4"/>
-    <rect x="20" y="14" width="4" height="14" fill="#67E8F9"/>
+  <!-- Articulated Mini Starry Pixel Humpback Whale + Water Spout -->
+  <g transform="translate(777, 48)">
+    <g class="miniGlide">
+      <g class="miniStarGlow"><path class="pY" d="M-27 -21h3v3h-3zM-27 -15h3v3h-3z"/><path class="pK" d="M-30 -18h3v3h-3zM-24 -18h3v3h-3z"/><path class="pC" d="M-27 -18h3v3h-3z"/></g>
+      <g><path class="pO" d="M-15 -9h9v3h-9zM-18 -6h3v6h-3zM-3 -6h9v3h-9zM9 -3h12v3h-12zM-21 0h3v3h-3zM-18 3h3v3h-3zM-15 6h6v3h-6z"/><path class="pH" d="M-15 -6h9v3h-9zM3 -3h3v3h-3zM-9 6h3v3h-3z"/><path class="pL" d="M-6 -6h3v3h-3zM6 -3h3v3h-3zM-6 6h3v3h-3z"/><path class="pP" d="M-15 -3h6v3h-6zM-18 0h3v3h-3zM-12 0h3v3h-3zM-15 3h3v3h-3zM-9 3h3v3h-3z"/><path class="pS" d="M-9 -3h3v3h-3zM-15 0h3v3h-3zM-12 3h3v3h-3z"/><path class="pB" d="M-6 -3h9v3h-9zM-9 0h3v3h-3zM-3 0h24v3h-24zM-6 3h27v3h-27zM-3 6h6v3h-6z"/><path class="pE" d="M-6 0h3v3h-3z"/><path class="pD" d="M3 6h18v3h-18z"/></g>
+      <g transform="translate(-9, -9)">
+        <g class="miniSpoutJet"><path class="pL" d="M-2 -8h2v2h-2zM2 -8h2v2h-2z"/><path class="pW" d="M0 -8h2v6h-2z"/><path class="pH" d="M-2 -6h2v2h-2zM2 -6h2v2h-2zM0 -2h2v2h-2z"/></g>
+        <g class="miniSpoutArc"><path class="pL" d="M-4 -4h2v2h-2zM4 -4h2v2h-2z"/><path class="pH" d="M-2 -4h2v2h-2zM2 -4h2v2h-2z"/><path class="pA" d="M-6 -2h2v2h-2zM6 -2h2v2h-2z"/></g>
+      </g>
+      <g transform="translate(-3, 6)">
+        <g class="miniFinRow"><path class="pH" d="M-3 -3h3v9h-3z"/><path class="pL" d="M0 -3h3v9h-3z"/><path class="pB" d="M3 -3h3v3h-3zM3 0h6v3h-6zM3 3h9v3h-9zM0 6h12v3h-12zM3 9h9v3h-9zM9 12h3v3h-3z"/><path class="pO" d="M-6 0h3v6h-3zM15 3h3v12h-3zM-3 6h3v3h-3zM0 9h3v3h-3zM3 12h6v3h-6zM9 15h6v3h-6z"/><path class="pD" d="M9 0h3v3h-3zM12 3h3v12h-3z"/></g>
+      </g>
+      <g transform="translate(15, -3)">
+        <g class="miniTailWave"><path class="pO" d="M3 -18h6v3h-6zM24 -18h6v3h-6zM0 -15h3v9h-3zM9 -15h3v3h-3zM18 -15h3v3h-3zM27 -15h3v9h-3zM12 -12h6v3h-6zM3 -6h3v6h-3zM24 -6h3v3h-3zM21 -3h3v9h-3zM0 0h6v3h-6zM18 6h3v3h-3zM12 9h6v3h-6z"/><path class="pH" d="M3 -15h3v3h-3zM21 -15h3v3h-3zM18 -12h3v3h-3z"/><path class="pB" d="M6 -15h3v3h-3zM24 -15h3v3h-3zM3 -12h9v3h-9zM21 -12h3v3h-3zM3 -9h21v3h-21zM6 -6h15v3h-15zM6 -3h12v6h-12zM0 3h18v3h-18zM0 6h15v3h-15z"/><path class="pD" d="M24 -12h3v6h-3zM21 -6h3v3h-3zM18 -3h3v9h-3zM15 6h3v3h-3zM0 9h12v3h-12z"/></g>
+      </g>
+    </g>
   </g>
 
-  <g class="bub" transform="translate(674, 48)">
-    <rect x="0" y="0" width="6" height="6" fill="#C4B5FD"/>
-    <rect x="1" y="1" width="2" height="2" fill="#FFFFFF"/>
-  </g>
-  <g class="bub" transform="translate(844, 42)">
-    <rect x="0" y="0" width="5" height="5" fill="#67E8F9"/>
-    <rect x="1" y="1" width="2" height="2" fill="#FFFFFF"/>
-  </g>
+  <g transform="translate(836, 54)"><g class="bub1">
+      <path class="pR" d="M2 0h6v2h-6zM0 2h2v6h-2zM8 2h2v6h-2zM2 8h6v2h-6z"/>
+      <path class="pJ" d="M2 2h2v2h-2z"/>
+      <path class="pI" d="M4 2h4v2h-4zM2 4h6v4h-6z"/>
+    </g></g>
+  <g transform="translate(854, 62)"><g class="bub2">
+      <path class="pM" d="M2 0h2v2h-2zM0 2h2v2h-2zM4 2h2v2h-2zM2 4h2v2h-2z"/>
+      <path class="pJ" d="M2 2h2v2h-2z"/>
+    </g></g>
+  <g transform="translate(868, 48)"><g class="bub3">
+      <path class="pR" d="M2 0h2v2h-2zM0 2h2v2h-2zM4 2h2v2h-2zM2 4h2v2h-2z"/>
+      <path class="pJ" d="M2 2h2v2h-2z"/>
+    </g></g>
+  <g transform="translate(734, 18)"><g class="twk1">
+      <path class="pC" d="M2 0h2v2h-2zM0 2h2v2h-2zM4 2h2v2h-2zM2 4h2v2h-2z"/>
+      <path class="pW" d="M2 2h2v2h-2z"/>
+    </g></g>
+  <g transform="translate(876, 20)"><g class="twk2">
+      <path class="pC" d="M2 0h2v2h-2zM0 2h2v2h-2zM4 2h2v2h-2zM2 4h2v2h-2z"/>
+      <path class="pW" d="M2 2h2v2h-2z"/>
+    </g></g>
 </svg>

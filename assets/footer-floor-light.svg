@@ -1,101 +1,131 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 145" width="100%" shape-rendering="crispEdges" role="img" aria-label="11,000m Pearl Cove - Ocean Floor Footer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 182" width="100%" shape-rendering="crispEdges" role="img" aria-label="11,000m Pearl Cove - Ocean Floor Footer">
   <defs>
     <style>
       .sans { font-family: 'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', sans-serif; }
       .mono { font-family: 'JetBrains Mono', 'Fira Code', Consolas, monospace; }
-      .grassA { animation: gSway 3.6s ease-in-out infinite; }
-      .grassB { animation: gSway 4.2s ease-in-out infinite 0.7s; }
-      .pearlTwk { animation: pTwk 2.2s steps(2, end) infinite; }
-      .bub1 { animation: pRise 4.4s ease-in infinite; }
-      .bub2 { animation: pRise 5.2s ease-in infinite 1.4s; }
-      @keyframes gSway {
-        0%, 100% { transform: translateX(0px); }
-        50% { transform: translateX(3px); }
+      .p0{fill:#0284C7}.p1{fill:#059669}.p2{fill:#10B981}.p3{fill:#6EE7B7}.p4{fill:#C2410C}.p5{fill:#F97316}.p6{fill:#FFF7ED}.p7{fill:#DB2777}.p8{fill:#F472B6}.p9{fill:#FCE7F3}.pO{fill:#1D4ED8}.pD{fill:#2563EB}.pB{fill:#60A5FA}.pL{fill:#38BDF8}.pH{fill:#BAE6FD}.pP{fill:#EFF6FF}.pS{fill:#60A5FA}.pW{fill:#FFFFFF}.pE{fill:#1E3A8A}.pG{fill:#D97706}.pY{fill:#F59E0B}.pK{fill:#FBBF24}.pC{fill:#FEF08A}.pA{fill:#0284C7}.pU{fill:#1D4ED8}.pR{fill:#0284C7}.pM{fill:#6366F1}.pI{fill:#BAE6FD;fill-opacity:0.36}.pJ{fill:#FFFFFF;fill-opacity:0.95}.pQ{fill:#38BDF8}.pX{fill:#E0F2FE}.pV{fill:#D97706}.pT{fill:#FB923C}.pZ{fill:#E2C092}.pN{fill:#0F172A}.pF{fill:#F472B6;fill-opacity:0.28}.pq{fill:#38BDF8;fill-opacity:0.28}
+      
+      .bub1 { animation: pBubbleA 4.2s ease-in infinite; }
+      .bub2 { animation: pBubbleB 5.0s ease-in infinite 1.2s; }
+      .bub3 { animation: pBubbleA 3.8s ease-in infinite 2.1s; }
+      .bub4 { animation: pBubbleB 4.6s ease-in infinite 0.7s; }
+      .bub5 { animation: pBubbleA 4.0s ease-in infinite 1.6s; }
+      .bub6 { animation: pBubbleB 4.8s ease-in infinite 2.6s; }
+      .twk1 { animation: sTwinkle 2.6s ease-in-out infinite; }
+      .twk2 { animation: sTwinkle 3.2s ease-in-out infinite 0.7s; }
+      .twk3 { animation: sTwinkle 2.4s ease-in-out infinite 1.3s; }
+      .twk4 { animation: sTwinkle 3.0s ease-in-out infinite 1.9s; }
+      .twk5 { animation: sTwinkle 2.8s ease-in-out infinite 0.4s; }
+      @keyframes pBubbleA {
+        0% { transform: translate(0px, 16px); opacity: 0; }
+        25% { transform: translate(-3px, 0px); opacity: 0.92; }
+        60% { transform: translate(3px, -26px); opacity: 0.75; }
+        100% { transform: translate(-2px, -54px); opacity: 0; }
       }
-      @keyframes pTwk {
-        0%, 100% { opacity: 0.45; }
-        50% { opacity: 1; }
+      @keyframes pBubbleB {
+        0% { transform: translate(0px, 16px); opacity: 0; }
+        25% { transform: translate(3px, 0px); opacity: 0.92; }
+        60% { transform: translate(-3px, -26px); opacity: 0.75; }
+        100% { transform: translate(2px, -54px); opacity: 0; }
       }
-      @keyframes pRise {
-        0% { transform: translateY(10px); opacity: 0; }
-        25% { opacity: 0.9; }
-        100% { transform: translateY(-56px); opacity: 0; }
-      }
+      @keyframes sTwinkle { 0%, 100% { opacity: 0.35; } 50% { opacity: 1; } }
+      .grassA { animation: gSway 3.8s ease-in-out infinite; transform-origin: 12px 44px; }
+      .grassB { animation: gSway 4.4s ease-in-out infinite -1.0s; transform-origin: 12px 44px; }
+      .pearlGlow { animation: pTwk 2.4s ease-in-out infinite; }
+      @keyframes gSway { 0%, 100% { transform: rotate(-2deg); } 50% { transform: rotate(2.5deg); } }
+      @keyframes pTwk { 0%, 100% { opacity: 0.4; } 50% { opacity: 1; } }
+      @media (prefers-reduced-motion: reduce) { * { animation: none !important; } }
     </style>
   </defs>
 
-  <!-- Centered Adaptive Closing Text (Transparent Background) -->
-  <g transform="translate(450, 26)" text-anchor="middle">
-    <rect x="-102" y="-14" width="204" height="22" fill="none" stroke="#4F46E5" stroke-width="1.8"/>
-    <text x="0" y="1" class="mono" font-size="11" font-weight="700" fill="#4F46E5" letter-spacing="1.2">11,000m  ·  PEARL COVE</text>
+  <!-- Centered Closing Text -->
+  <g transform="translate(450, 34)" text-anchor="middle">
+    <rect x="-102" y="-14" width="204" height="22" fill="none" stroke="#4338CA" stroke-width="1.8"/>
+    <text x="0" y="1" class="mono" font-size="11" font-weight="700" fill="#4338CA" letter-spacing="1.2">11,000m  ·  PEARL COVE</text>
 
-    <text x="0" y="34" class="sans" font-size="20" font-weight="800" fill="#16324F">
+    <text x="0" y="36" class="sans" font-size="20" font-weight="800" fill="#16324F">
       Thanks for diving all the way to the ocean floor!
     </text>
-    <text x="0" y="58" class="sans" font-size="14" font-weight="500" fill="#335C81">
-      Let's build something meaningful together  ·  Ho Chi Minh City, Vietnam
+    <text x="0" y="62" class="sans" font-size="14" font-weight="500" fill="#1E3A5F">
+      Let&apos;s build something meaningful together  ·  Ho Chi Minh City, Vietnam
     </text>
   </g>
 
-  <!-- Left Pixel Seagrass & Starfish -->
-  <g class="grassA" transform="translate(44, 72)">
-    <rect x="0" y="20" width="6" height="38" fill="#6EE7B7"/>
-    <rect x="6" y="8" width="6" height="22" fill="#A7F3D0"/>
-    <rect x="18" y="26" width="6" height="32" fill="#5EEAD4"/>
-    <rect x="12" y="14" width="6" height="16" fill="#6EE7B7"/>
-  </g>
+  <!-- Left Pixel Kelp, Coral & Starfish -->
+  <g transform="translate(38, 114)"><g class="grassA">
+      <path class="p3" d="M6 0h3v6h-3zM9 12h3v3h-3zM9 24h3v3h-3zM18 24h3v6h-3zM21 36h3v3h-3z"/>
+      <path class="p2" d="M3 3h3v3h-3zM6 6h3v3h-3zM9 9h3v3h-3zM6 12h3v9h-3zM9 21h3v3h-3zM6 24h3v9h-3zM15 27h3v3h-3zM18 30h3v3h-3zM9 33h3v6h-3zM21 33h3v3h-3zM18 36h3v3h-3zM6 39h3v3h-3zM21 39h3v3h-3z"/>
+      <path class="p1" d="M3 6h3v3h-3zM6 9h3v3h-3zM3 15h3v6h-3zM6 21h3v3h-3zM3 27h3v6h-3zM15 30h3v3h-3zM6 33h3v6h-3zM18 33h3v3h-3zM3 39h3v3h-3zM18 39h3v3h-3zM3 42h6v3h-6zM18 42h6v3h-6z"/>
+      <path class="p8" d="M36 12h3v3h-3zM39 15h3v9h-3zM48 15h3v3h-3zM30 18h3v3h-3zM45 18h3v3h-3zM27 21h3v3h-3zM30 24h3v3h-3zM42 24h3v3h-3zM33 27h3v3h-3zM36 30h6v3h-6z"/>
+      <path class="p9" d="M39 12h3v3h-3zM45 15h3v3h-3zM27 18h3v3h-3z"/>
+      <path class="p7" d="M36 15h3v9h-3zM48 18h3v3h-3zM30 21h3v3h-3zM42 21h6v3h-6zM33 24h9v3h-9zM30 27h3v3h-3zM36 27h6v3h-6zM33 30h3v3h-3zM33 33h6v12h-6z"/>
+    </g></g>
+  <g transform="translate(128, 138)">
+      <path class="p7" d="M10 0h2v2h-2zM8 2h2v2h-2zM12 2h2v2h-2zM2 4h6v2h-6zM14 4h6v2h-6zM4 6h2v2h-2zM16 6h2v2h-2zM6 8h2v2h-2zM14 8h2v2h-2zM4 10h2v2h-2zM8 10h2v2h-2zM12 10h2v2h-2zM16 10h2v2h-2zM2 12h4v2h-4zM16 12h4v2h-4z"/>
+      <path class="p8" d="M10 2h2v2h-2zM8 4h2v2h-2zM12 4h2v2h-2zM6 6h4v2h-4zM12 6h4v2h-4zM8 8h6v2h-6zM6 10h2v2h-2zM14 10h2v2h-2z"/>
+      <path class="p9" d="M10 4h2v4h-2z"/>
+    </g>
 
-  <!-- Pixel Coral Starfish -->
-  <g transform="translate(116, 104)">
-    <rect x="8" y="0" width="6" height="6" fill="#FDA4AF"/>
-    <rect x="0" y="6" width="22" height="6" fill="#FDA4AF"/>
-    <rect x="6" y="12" width="10" height="6" fill="#FB7185"/>
-    <rect x="2" y="18" width="6" height="6" fill="#FDA4AF"/>
-    <rect x="14" y="18" width="6" height="6" fill="#FDA4AF"/>
-    <rect x="9" y="8" width="4" height="4" fill="#FFF1F2"/>
-  </g>
+  <!-- Right Pixel Pearl Seashell & Kelp -->
+  <g transform="translate(728, 134)">
+      <path class="p7" d="M8 0h20v2h-20zM4 2h4v2h-4zM28 2h4v2h-4zM2 4h2v4h-2zM32 4h2v4h-2zM4 8h4v2h-4zM28 8h4v2h-4zM6 10h4v2h-4zM26 10h4v2h-4zM8 12h2v2h-2zM26 12h2v2h-2zM4 14h8v2h-8zM24 14h8v2h-8zM2 16h2v2h-2zM32 16h2v2h-2zM4 18h4v2h-4zM28 18h4v2h-4zM8 20h20v2h-20z"/>
+      <path class="p8" d="M8 2h4v2h-4zM16 2h4v2h-4zM24 2h4v2h-4zM4 4h2v2h-2zM10 4h4v2h-4zM18 4h4v2h-4zM26 4h6v2h-6zM4 6h10v2h-10zM22 6h10v2h-10zM8 8h2v2h-2zM26 8h2v2h-2zM4 16h28v2h-28zM8 18h20v2h-20z"/>
+      <path class="p9" d="M12 2h4v2h-4zM20 2h4v2h-4zM6 4h4v2h-4zM14 4h4v2h-4zM22 4h4v2h-4z"/>
+      <path class="pZ" d="M14 6h8v2h-8zM10 8h4v2h-4zM22 8h4v2h-4zM10 10h2v4h-2zM24 10h2v4h-2zM12 14h12v2h-12z"/>
+      <path class="pW" d="M14 8h8v2h-8zM12 10h12v2h-12zM12 12h4v2h-4zM20 12h4v2h-4z"/>
+      <path class="pK" d="M16 12h4v2h-4z"/>
+    </g>
+  <g transform="translate(743, 126)"><g class="pearlGlow">
+      <path class="pC" d="M2 0h2v2h-2zM0 2h2v2h-2zM4 2h2v2h-2zM2 4h2v2h-2z"/>
+      <path class="pW" d="M2 2h2v2h-2z"/>
+    </g></g>
+  <g transform="translate(814, 120)"><g class="grassB">
+      <path class="p3" d="M36 0h3v6h-3zM33 12h3v3h-3zM30 24h3v3h-3z"/>
+      <path class="p2" d="M33 3h3v3h-3zM36 6h3v3h-3zM33 9h3v3h-3zM30 12h3v3h-3zM33 15h3v6h-3zM30 21h3v3h-3zM27 24h3v3h-3zM30 27h3v6h-3z"/>
+      <path class="p1" d="M33 6h3v3h-3zM30 9h3v3h-3zM30 15h3v6h-3zM27 21h3v3h-3zM27 27h3v6h-3zM27 33h6v3h-6z"/>
+      <path class="pV" d="M6 9h3v12h-3zM21 12h3v3h-3zM18 15h3v3h-3zM15 18h3v6h-3zM9 21h3v3h-3zM9 24h9v3h-9zM12 27h6v9h-6z"/>
+      <path class="pT" d="M9 9h3v9h-3zM3 12h3v6h-3zM18 12h3v3h-3zM15 15h3v3h-3zM21 15h3v3h-3zM9 18h6v3h-6zM18 18h3v9h-3zM12 21h3v3h-3z"/>
+    </g></g>
 
-  <!-- Right Pixel Seashell with Twinkling Pearl & Seagrass -->
-  <g transform="translate(744, 98)">
-    <!-- Open Shell -->
-    <rect x="6" y="0" width="24" height="4" fill="#F472B6"/>
-    <rect x="2" y="4" width="32" height="12" fill="#FBCFE8"/>
-    <!-- Pearl -->
-    <rect x="13" y="10" width="10" height="10" fill="#FEF3C7"/>
-    <rect x="15" y="12" width="6" height="6" fill="#FFFFFF"/>
-    <rect class="pearlTwk" x="17" y="4" width="3" height="6" fill="#FEF08A"/>
-    <!-- Bottom Shell -->
-    <rect x="0" y="20" width="36" height="8" fill="#F472B6"/>
-    <rect x="4" y="28" width="28" height="4" fill="#F9A8D4"/>
-  </g>
+  <!-- Rising Hollow Pixel Bubbles & Sparkles -->
+  <g transform="translate(102, 118)"><g class="bub1">
+      <path class="pR" d="M2 0h6v2h-6zM0 2h2v6h-2zM8 2h2v6h-2zM2 8h6v2h-6z"/>
+      <path class="pJ" d="M2 2h2v2h-2z"/>
+      <path class="pI" d="M4 2h4v2h-4zM2 4h6v4h-6z"/>
+    </g></g>
+  <g transform="translate(152, 126)"><g class="bub2">
+      <path class="pM" d="M2 0h2v2h-2zM0 2h2v2h-2zM4 2h2v2h-2zM2 4h2v2h-2z"/>
+      <path class="pJ" d="M2 2h2v2h-2z"/>
+    </g></g>
+  <g transform="translate(784, 114)"><g class="bub3">
+      <path class="pM" d="M2 0h6v2h-6zM0 2h2v6h-2zM8 2h2v6h-2zM2 8h6v2h-6z"/>
+      <path class="pJ" d="M2 2h2v2h-2z"/>
+      <path class="pI" d="M4 2h4v2h-4zM2 4h6v4h-6z"/>
+    </g></g>
+  <g transform="translate(856, 108)"><g class="bub4">
+      <path class="pR" d="M2 0h2v2h-2zM0 2h2v2h-2zM4 2h2v2h-2zM2 4h2v2h-2z"/>
+      <path class="pJ" d="M2 2h2v2h-2z"/>
+    </g></g>
+  <g transform="translate(46, 86)"><g class="twk1">
+      <path class="pH" d="M4 0h2v2h-2zM0 4h2v2h-2zM8 4h2v2h-2zM4 8h2v2h-2z"/>
+      <path class="pW" d="M4 2h2v2h-2zM2 4h2v2h-2zM6 4h2v2h-2zM4 6h2v2h-2z"/>
+      <path class="pC" d="M4 4h2v2h-2z"/>
+    </g></g>
+  <g transform="translate(864, 78)"><g class="twk2">
+      <path class="pC" d="M2 0h2v2h-2zM0 2h2v2h-2zM4 2h2v2h-2zM2 4h2v2h-2z"/>
+      <path class="pW" d="M2 2h2v2h-2z"/>
+    </g></g>
 
-  <g class="grassB" transform="translate(824, 72)">
-    <rect x="0" y="18" width="6" height="40" fill="#5EEAD4"/>
-    <rect x="6" y="6" width="6" height="22" fill="#99F6E4"/>
-    <rect x="18" y="24" width="6" height="34" fill="#6EE7B7"/>
-  </g>
-
-  <!-- Rising Pixel Bubbles -->
-  <g class="bub1" transform="translate(94, 96)">
-    <rect x="0" y="0" width="6" height="6" fill="#BAE6FD"/>
-    <rect x="1" y="1" width="2" height="2" fill="#FFFFFF"/>
-  </g>
-  <g class="bub2" transform="translate(794, 88)">
-    <rect x="0" y="0" width="6" height="6" fill="#FBCFE8"/>
-    <rect x="1" y="1" width="2" height="2" fill="#FFFFFF"/>
-  </g>
-
-  <!-- Delicate Stepped Pixel Sand Floor Along Bottom -->
-  <g transform="translate(0, 127)">
-    <rect x="0" y="6" width="180" height="12" fill="#FDE6C4"/>
-    <rect x="180" y="2" width="140" height="16" fill="#FDE6C4"/>
-    <rect x="320" y="6" width="240" height="12" fill="#FDE6C4"/>
-    <rect x="560" y="2" width="160" height="16" fill="#FDE6C4"/>
-    <rect x="720" y="6" width="180" height="12" fill="#FDE6C4"/>
-    <rect x="40" y="12" width="820" height="6" fill="#F6D2A8"/>
-    <!-- Tiny Sand Speckles -->
-    <rect x="210" y="8" width="6" height="3" fill="#F6D2A8"/>
-    <rect x="440" y="10" width="6" height="3" fill="#F6D2A8"/>
-    <rect x="640" y="8" width="6" height="3" fill="#F6D2A8"/>
+  <!-- Stepped Pixel Sand Floor (Clean bottom margin inside 182) -->
+  <g transform="translate(0, 156)">
+    <rect x="0" y="6" width="180" height="12" fill="#F6D8AE"/>
+    <rect x="180" y="2" width="140" height="16" fill="#F6D8AE"/>
+    <rect x="320" y="6" width="240" height="12" fill="#F6D8AE"/>
+    <rect x="560" y="2" width="160" height="16" fill="#F6D8AE"/>
+    <rect x="720" y="6" width="180" height="12" fill="#F6D8AE"/>
+    <rect x="40" y="12" width="820" height="6" fill="#E9BE88"/>
+    <rect x="210" y="8" width="6" height="3" fill="#E9BE88"/>
+    <rect x="440" y="10" width="6" height="3" fill="#E9BE88"/>
+    <rect x="640" y="8" width="6" height="3" fill="#E9BE88"/>
   </g>
 </svg>

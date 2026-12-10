@@ -1,105 +1,103 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 72" width="100%" shape-rendering="crispEdges" role="img" aria-label="Depth 1,000m - Sunken Treasures: Featured Projects">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 96" width="100%" shape-rendering="crispEdges" role="img" aria-label="Depth 1,000m - Twilight Reef: Deep Sea Toolkit">
   <defs>
     <style>
       .sans { font-family: 'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', sans-serif; }
       .mono { font-family: 'JetBrains Mono', 'Fira Code', Consolas, monospace; }
-      .turtleGlide { animation: tGlide 5.2s ease-in-out infinite; }
-      .twinkleA { animation: twk 2.0s steps(2, end) infinite; }
-      .twinkleB { animation: twk 2.6s steps(2, end) infinite 0.9s; }
-      .bub { animation: pRise 4.2s ease-in infinite; }
-      @keyframes tGlide {
-        0%, 100% { transform: translate(0px, 0px); }
-        50% { transform: translate(12px, -5px); }
+      .p0{fill:#0284C7}.p1{fill:#059669}.p2{fill:#10B981}.p3{fill:#6EE7B7}.p4{fill:#C2410C}.p5{fill:#F97316}.p6{fill:#FFF7ED}.p7{fill:#DB2777}.p8{fill:#F472B6}.p9{fill:#FCE7F3}.pO{fill:#1D4ED8}.pD{fill:#2563EB}.pB{fill:#60A5FA}.pL{fill:#38BDF8}.pH{fill:#BAE6FD}.pP{fill:#EFF6FF}.pS{fill:#60A5FA}.pW{fill:#FFFFFF}.pE{fill:#1E3A8A}.pG{fill:#D97706}.pY{fill:#F59E0B}.pK{fill:#FBBF24}.pC{fill:#FEF08A}.pA{fill:#0284C7}.pU{fill:#1D4ED8}.pR{fill:#0284C7}.pM{fill:#6366F1}.pI{fill:#BAE6FD;fill-opacity:0.36}.pJ{fill:#FFFFFF;fill-opacity:0.95}.pQ{fill:#38BDF8}.pX{fill:#E0F2FE}.pV{fill:#D97706}.pT{fill:#FB923C}.pZ{fill:#E2C092}.pN{fill:#0F172A}.pF{fill:#F472B6;fill-opacity:0.28}.pq{fill:#38BDF8;fill-opacity:0.28}
+      
+      .bub1 { animation: pBubbleA 4.2s ease-in infinite; }
+      .bub2 { animation: pBubbleB 5.0s ease-in infinite 1.2s; }
+      .bub3 { animation: pBubbleA 3.8s ease-in infinite 2.1s; }
+      .bub4 { animation: pBubbleB 4.6s ease-in infinite 0.7s; }
+      .bub5 { animation: pBubbleA 4.0s ease-in infinite 1.6s; }
+      .bub6 { animation: pBubbleB 4.8s ease-in infinite 2.6s; }
+      .twk1 { animation: sTwinkle 2.6s ease-in-out infinite; }
+      .twk2 { animation: sTwinkle 3.2s ease-in-out infinite 0.7s; }
+      .twk3 { animation: sTwinkle 2.4s ease-in-out infinite 1.3s; }
+      .twk4 { animation: sTwinkle 3.0s ease-in-out infinite 1.9s; }
+      .twk5 { animation: sTwinkle 2.8s ease-in-out infinite 0.4s; }
+      @keyframes pBubbleA {
+        0% { transform: translate(0px, 16px); opacity: 0; }
+        25% { transform: translate(-3px, 0px); opacity: 0.92; }
+        60% { transform: translate(3px, -26px); opacity: 0.75; }
+        100% { transform: translate(-2px, -54px); opacity: 0; }
       }
-      @keyframes twk {
-        0%, 100% { opacity: 0.35; }
-        50% { opacity: 1; }
+      @keyframes pBubbleB {
+        0% { transform: translate(0px, 16px); opacity: 0; }
+        25% { transform: translate(3px, 0px); opacity: 0.92; }
+        60% { transform: translate(-3px, -26px); opacity: 0.75; }
+        100% { transform: translate(2px, -54px); opacity: 0; }
       }
-      @keyframes pRise {
-        0% { transform: translateY(8px); opacity: 0; }
-        30% { opacity: 0.9; }
-        100% { transform: translateY(-34px); opacity: 0; }
-      }
+      @keyframes sTwinkle { 0%, 100% { opacity: 0.35; } 50% { opacity: 1; } }
+      .jBob1 { animation: jFloat 3.4s ease-in-out infinite; }
+      .jBob2 { animation: jFloat 4.1s ease-in-out infinite 0.9s; }
+      @keyframes jFloat { 0%, 100% { transform: translateY(0px); } 50% { transform: translateY(-6px); } }
+      @media (prefers-reduced-motion: reduce) { * { animation: none !important; } }
     </style>
   </defs>
 
-  <!-- Left Depth Tag & Section Header -->
-  <rect x="8" y="18" width="94" height="32" fill="none" stroke="#0284C7" stroke-width="2"/>
-  <text x="55" y="38.5" text-anchor="middle" class="mono" font-size="12.5" font-weight="700" fill="#0284C7">▼ 1,000m</text>
+  <rect x="8" y="24" width="102" height="34" fill="none" stroke="#6D28D9" stroke-width="2"/>
+  <text x="59" y="45.5" text-anchor="middle" class="mono" font-size="12.5" font-weight="700" fill="#6D28D9">▼ 1,000m</text>
 
-  <text x="118" y="28" class="mono" font-size="11" font-weight="700" fill="#0284C7" letter-spacing="1.4">SUNKEN TREASURES</text>
-  <text x="118" y="50" class="sans" font-size="21" font-weight="800" fill="#16324F">Featured Projects</text>
+  <text x="126" y="34" class="mono" font-size="11" font-weight="700" fill="#6D28D9" letter-spacing="1.4">TWILIGHT REEF</text>
+  <text x="126" y="58" class="sans" font-size="21" font-weight="800" fill="#16324F">Deep Sea Toolkit</text>
 
-  <!-- Pixel Dotted Divider -->
   <g fill="#CBD5E1">
-    <rect x="330" y="42" width="6" height="3"/>
-    <rect x="344" y="42" width="6" height="3"/>
-    <rect x="358" y="42" width="6" height="3"/>
-    <rect x="372" y="42" width="6" height="3"/>
-    <rect x="386" y="42" width="6" height="3"/>
-    <rect x="400" y="42" width="6" height="3"/>
-    <rect x="414" y="42" width="6" height="3"/>
-    <rect x="428" y="42" width="6" height="3"/>
-    <rect x="442" y="42" width="6" height="3"/>
-    <rect x="456" y="42" width="6" height="3"/>
-    <rect x="470" y="42" width="6" height="3"/>
-    <rect x="484" y="42" width="6" height="3"/>
-    <rect x="498" y="42" width="6" height="3"/>
-    <rect x="512" y="42" width="6" height="3"/>
-    <rect x="526" y="42" width="6" height="3"/>
-    <rect x="540" y="42" width="6" height="3"/>
-    <rect x="554" y="42" width="6" height="3"/>
-    <rect x="568" y="42" width="6" height="3"/>
-    <rect x="582" y="42" width="6" height="3"/>
-    <rect x="596" y="42" width="6" height="3"/>
-    <rect x="610" y="42" width="6" height="3"/>
-    <rect x="624" y="42" width="6" height="3"/>
+    <rect x="344" y="50" width="6" height="3"/>
+    <rect x="358" y="50" width="6" height="3"/>
+    <rect x="372" y="50" width="6" height="3"/>
+    <rect x="386" y="50" width="6" height="3"/>
+    <rect x="400" y="50" width="6" height="3"/>
+    <rect x="414" y="50" width="6" height="3"/>
+    <rect x="428" y="50" width="6" height="3"/>
+    <rect x="442" y="50" width="6" height="3"/>
+    <rect x="456" y="50" width="6" height="3"/>
+    <rect x="470" y="50" width="6" height="3"/>
+    <rect x="484" y="50" width="6" height="3"/>
+    <rect x="498" y="50" width="6" height="3"/>
+    <rect x="512" y="50" width="6" height="3"/>
+    <rect x="526" y="50" width="6" height="3"/>
+    <rect x="540" y="50" width="6" height="3"/>
+    <rect x="554" y="50" width="6" height="3"/>
+    <rect x="568" y="50" width="6" height="3"/>
+    <rect x="582" y="50" width="6" height="3"/>
+    <rect x="596" y="50" width="6" height="3"/>
+    <rect x="610" y="50" width="6" height="3"/>
+    <rect x="624" y="50" width="6" height="3"/>
   </g>
 
-  <!-- Twinkling 5-Pixel Plus Sparkles -->
-  <g class="twinkleA" transform="translate(662, 16)">
-    <rect x="4" y="0" width="4" height="12" fill="#FDE68A"/>
-    <rect x="0" y="4" width="12" height="4" fill="#FDE68A"/>
-  </g>
-  <g class="twinkleB" transform="translate(848, 12)">
-    <rect x="3" y="0" width="3" height="9" fill="#FDE68A"/>
-    <rect x="0" y="3" width="9" height="3" fill="#FDE68A"/>
-  </g>
-
-  <!-- Animated Pastel Pixel Sea Turtle -->
-  <g class="turtleGlide" transform="translate(692, 18)">
-    <!-- Shell -->
-    <rect x="12" y="4" width="24" height="4" fill="#34D399"/>
-    <rect x="8" y="8" width="32" height="12" fill="#6EE7B7"/>
-    <rect x="14" y="10" width="20" height="8" fill="#A7F3D0"/>
-    <!-- Flippers -->
-    <rect x="28" y="0" width="8" height="4" fill="#6EE7B7"/>
-    <rect x="28" y="20" width="8" height="4" fill="#6EE7B7"/>
-    <rect x="4" y="16" width="6" height="4" fill="#34D399"/>
-    <!-- Head -->
-    <rect x="40" y="10" width="12" height="8" fill="#A7F3D0"/>
-    <rect x="47" y="12" width="2" height="2" fill="#1E293B"/>
-  </g>
-
-  <!-- Cute Pixel Treasure Chest -->
-  <g transform="translate(794, 24)">
-    <!-- Lid & Gold Rim -->
-    <rect x="4" y="4" width="36" height="10" fill="#FDBA74"/>
-    <rect x="8" y="0" width="28" height="4" fill="#FDBA74"/>
-    <!-- Gold Coins Peeking -->
-    <rect x="8" y="12" width="28" height="4" fill="#FDE68A"/>
-    <rect x="12" y="10" width="8" height="4" fill="#FEF08A"/>
-    <rect x="24" y="10" width="8" height="4" fill="#FEF08A"/>
-    <!-- Base -->
-    <rect x="4" y="16" width="36" height="18" fill="#FB923C"/>
-    <rect x="4" y="16" width="4" height="18" fill="#FDE68A"/>
-    <rect x="36" y="16" width="4" height="18" fill="#FDE68A"/>
-    <rect x="19" y="16" width="6" height="8" fill="#FDE68A"/>
-    <rect x="21" y="19" width="2" height="3" fill="#1E293B"/>
-  </g>
-
-  <g class="bub" transform="translate(772, 46)">
-    <rect x="0" y="0" width="6" height="6" fill="#BAE6FD"/>
-    <rect x="1" y="1" width="2" height="2" fill="#FFFFFF"/>
-  </g>
+  <g transform="translate(708, 22)"><g class="jBob1">
+      <path class="p7" d="M12 0h18v3h-18zM6 3h6v3h-6zM30 3h6v3h-6zM3 6h3v3h-3zM36 6h3v3h-3zM0 9h3v9h-3zM39 9h3v9h-3zM3 18h3v3h-3zM9 18h3v3h-3zM18 18h3v6h-3zM27 18h3v3h-3zM36 18h3v3h-3zM6 21h3v3h-3zM33 21h3v3h-3z"/>
+      <path class="p8" d="M12 3h6v3h-6zM24 3h6v3h-6zM6 6h3v3h-3zM15 6h21v3h-21zM3 9h3v3h-3zM9 9h6v3h-6zM27 9h12v3h-12zM3 12h9v6h-9zM36 12h3v6h-3zM6 18h3v3h-3zM12 18h6v3h-6zM21 18h6v3h-6zM30 18h6v3h-6zM12 21h3v6h-3zM27 21h3v9h-3zM9 27h3v3h-3zM30 30h3v6h-3zM21 39h3v6h-3z"/>
+      <path class="p9" d="M18 3h6v3h-6zM9 6h6v3h-6zM6 9h3v3h-3zM33 24h3v3h-3zM36 27h3v6h-3zM9 30h3v3h-3zM12 33h3v6h-3zM30 36h3v6h-3z"/>
+      <path class="pF" d="M15 9h12v3h-12zM12 12h6v3h-6zM21 12h6v3h-6zM30 12h6v3h-6zM12 15h24v3h-24z"/>
+      <path class="pN" d="M18 12h3v3h-3zM27 12h3v3h-3z"/>
+      <path class="p0" d="M18 24h3v6h-3z"/>
+      <path class="pQ" d="M18 30h3v6h-3zM21 36h3v3h-3z"/>
+    </g></g>
+  <g transform="translate(792, 26)"><g class="jBob2">
+      <path class="p0" d="M9 0h18v3h-18zM3 3h6v3h-6zM27 3h6v3h-6zM0 6h3v9h-3zM33 6h3v9h-3zM3 15h3v3h-3zM9 15h3v3h-3zM15 15h3v3h-3zM24 15h3v3h-3zM30 15h3v3h-3zM6 18h3v3h-3zM18 18h3v3h-3z"/>
+      <path class="pQ" d="M9 3h6v6h-6zM21 3h6v3h-6zM3 6h3v3h-3zM24 6h9v3h-9zM3 9h6v6h-6zM6 15h3v3h-3zM12 15h3v6h-3zM18 15h6v3h-6zM27 15h3v6h-3zM6 21h3v6h-3zM18 21h3v3h-3zM9 27h3v3h-3zM30 30h3v3h-3z"/>
+      <path class="pX" d="M15 3h6v3h-6zM6 6h3v3h-3zM18 24h3v6h-3zM9 30h3v3h-3z"/>
+      <path class="pq" d="M15 6h9v3h-9zM9 9h6v3h-6zM18 9h6v3h-6zM27 9h6v3h-6zM9 12h24v3h-24z"/>
+      <path class="pN" d="M15 9h3v3h-3zM24 9h3v3h-3z"/>
+      <path class="p8" d="M12 21h3v6h-3zM27 21h3v6h-3zM30 27h3v3h-3zM18 30h3v6h-3z"/>
+    </g></g>
+  <g transform="translate(676, 56)"><g class="bub1">
+      <path class="pM" d="M2 0h6v2h-6zM0 2h2v6h-2zM8 2h2v6h-2zM2 8h6v2h-6z"/>
+      <path class="pJ" d="M2 2h2v2h-2z"/>
+      <path class="pI" d="M4 2h4v2h-4zM2 4h6v4h-6z"/>
+    </g></g>
+  <g transform="translate(856, 52)"><g class="bub2">
+      <path class="pR" d="M2 0h2v2h-2zM0 2h2v2h-2zM4 2h2v2h-2zM2 4h2v2h-2z"/>
+      <path class="pJ" d="M2 2h2v2h-2z"/>
+    </g></g>
+  <g transform="translate(692, 16)"><g class="twk1">
+      <path class="pC" d="M2 0h2v2h-2zM0 2h2v2h-2zM4 2h2v2h-2zM2 4h2v2h-2z"/>
+      <path class="pW" d="M2 2h2v2h-2z"/>
+    </g></g>
+  <g transform="translate(870, 18)"><g class="twk2">
+      <path class="pC" d="M2 0h2v2h-2zM0 2h2v2h-2zM4 2h2v2h-2zM2 4h2v2h-2z"/>
+      <path class="pW" d="M2 2h2v2h-2z"/>
+    </g></g>
 </svg>

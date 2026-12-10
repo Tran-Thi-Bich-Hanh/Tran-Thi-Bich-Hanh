@@ -1,9 +1,9 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 265" width="100%" shape-rendering="crispEdges" role="img" aria-label="Tran Thi Bich Hanh - Software Engineer Pixel Ocean Banner">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 290" width="100%" shape-rendering="crispEdges" role="img" aria-label="Tran Thi Bich Hanh - Software Engineer Pixel Ocean Banner">
   <defs>
     <style>
       .sans { font-family: 'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', sans-serif; }
       .mono { font-family: 'JetBrains Mono', 'Fira Code', Consolas, monospace; }
-      .pO{fill:#2563EB}.pD{fill:#3B82F6}.pB{fill:#60A5FA}.pL{fill:#7DD3FC}.pH{fill:#BAE6FD}.pP{fill:#E0F2FE}.pS{fill:#93C5FD}.pW{fill:#FFFFFF}.pE{fill:#1E3A8A}.pG{fill:#F59E0B}.pY{fill:#FACC15}.pK{fill:#FDE047}.pC{fill:#FEF9C3}.pA{fill:#38BDF8}.pU{fill:#2563EB}.pR{fill:#BAE6FD}.pM{fill:#C4B5FD}.pI{fill:#7DD3FC;fill-opacity:0.22}.pJ{fill:#FFFFFF;fill-opacity:0.95}
+      .p0{fill:#38BDF8}.p1{fill:#10B981}.p2{fill:#34D399}.p3{fill:#A7F3D0}.p4{fill:#EA580C}.p5{fill:#FB923C}.p6{fill:#FFF7ED}.p7{fill:#EC4899}.p8{fill:#F9A8D4}.p9{fill:#FCE7F3}.pO{fill:#2563EB}.pD{fill:#3B82F6}.pB{fill:#60A5FA}.pL{fill:#7DD3FC}.pH{fill:#BAE6FD}.pP{fill:#E0F2FE}.pS{fill:#93C5FD}.pW{fill:#FFFFFF}.pE{fill:#1E3A8A}.pG{fill:#F59E0B}.pY{fill:#FACC15}.pK{fill:#FDE047}.pC{fill:#FEF9C3}.pA{fill:#38BDF8}.pU{fill:#2563EB}.pR{fill:#BAE6FD}.pM{fill:#C4B5FD}.pI{fill:#7DD3FC;fill-opacity:0.22}.pJ{fill:#FFFFFF;fill-opacity:0.95}.pQ{fill:#67E8F9}.pX{fill:#ECFEFF}.pV{fill:#F59E0B}.pT{fill:#FDBA74}.pZ{fill:#FDE6C4}.pN{fill:#1E293B}.pF{fill:#F9A8D4;fill-opacity:0.35}.pq{fill:#67E8F9;fill-opacity:0.35}
       
       .whaleGlide { animation: wGlide 3.2s ease-in-out infinite; transform-origin: 0px 0px; }
       .pecFinRow { animation: pFin 3.2s ease-in-out infinite -0.4s; transform-origin: 0px 0px; }
@@ -23,22 +23,10 @@
         30% { transform: translateY(-5px) rotate(0deg); }
         65% { transform: translateY(2px) rotate(3.5deg); }
       }
-      @keyframes pFin {
-        0%, 100% { transform: rotate(-6deg); }
-        50% { transform: rotate(9deg); }
-      }
-      @keyframes mFlex {
-        0%, 100% { transform: rotate(-4deg); }
-        50% { transform: rotate(5deg); }
-      }
-      @keyframes sFlex {
-        0%, 100% { transform: rotate(-7.5deg); }
-        50% { transform: rotate(9.5deg); }
-      }
-      @keyframes fWhip {
-        0%, 100% { transform: rotate(-12deg); }
-        50% { transform: rotate(15deg); }
-      }
+      @keyframes pFin { 0%, 100% { transform: rotate(-6deg); } 50% { transform: rotate(9deg); } }
+      @keyframes mFlex { 0%, 100% { transform: rotate(-4deg); } 50% { transform: rotate(5deg); } }
+      @keyframes sFlex { 0%, 100% { transform: rotate(-7.5deg); } 50% { transform: rotate(9.5deg); } }
+      @keyframes fWhip { 0%, 100% { transform: rotate(-12deg); } 50% { transform: rotate(15deg); } }
       @keyframes spJet {
         0% { transform: translateY(4px) scaleY(0.15); opacity: 0; }
         16% { transform: translateY(0px) scaleY(1); opacity: 0.95; }
@@ -62,22 +50,11 @@
         46% { transform: translateY(-2px); opacity: 0.92; }
         88%, 100% { transform: translateY(-14px); opacity: 0; }
       }
-      @keyframes rWaveA {
-        0%, 100% { transform: translateY(-2px); opacity: 0.85; }
-        50% { transform: translateY(2px); opacity: 1; }
-      }
-      @keyframes rWaveB {
-        0%, 100% { transform: translateY(2px); opacity: 0.88; }
-        50% { transform: translateY(-2px); opacity: 1; }
-      }
-      @keyframes stCore {
-        0%, 100% { transform: scale(0.92); opacity: 0.88; }
-        50% { transform: scale(1.08); opacity: 1; }
-      }
-      @keyframes stRays {
-        0%, 100% { transform: scale(0.88); opacity: 0.6; }
-        50% { transform: scale(1.1); opacity: 1; }
-      }
+      @keyframes rWaveA { 0%, 100% { transform: translateY(-2px); opacity: 0.85; } 50% { transform: translateY(2px); opacity: 1; } }
+      @keyframes rWaveB { 0%, 100% { transform: translateY(2px); opacity: 0.88; } 50% { transform: translateY(-2px); opacity: 1; } }
+      @keyframes stCore { 0%, 100% { transform: scale(0.92); opacity: 0.88; } 50% { transform: scale(1.08); opacity: 1; } }
+      @keyframes stRays { 0%, 100% { transform: scale(0.88); opacity: 0.6; } 50% { transform: scale(1.1); opacity: 1; } }
+      
       .bub1 { animation: pBubbleA 4.2s ease-in infinite; }
       .bub2 { animation: pBubbleB 5.0s ease-in infinite 1.2s; }
       .bub3 { animation: pBubbleA 3.8s ease-in infinite 2.1s; }
@@ -89,8 +66,6 @@
       .twk3 { animation: sTwinkle 2.4s ease-in-out infinite 1.3s; }
       .twk4 { animation: sTwinkle 3.0s ease-in-out infinite 1.9s; }
       .twk5 { animation: sTwinkle 2.8s ease-in-out infinite 0.4s; }
-      .waveSlide { animation: wSlide 5s ease-in-out infinite alternate; }
-      .cueBob { animation: cBob 2.2s ease-in-out infinite; }
       @keyframes pBubbleA {
         0% { transform: translate(0px, 16px); opacity: 0; }
         25% { transform: translate(-3px, 0px); opacity: 0.92; }
@@ -103,256 +78,161 @@
         60% { transform: translate(-3px, -26px); opacity: 0.75; }
         100% { transform: translate(2px, -54px); opacity: 0; }
       }
-      @keyframes sTwinkle {
-        0%, 100% { opacity: 0.35; }
-        50% { opacity: 1; }
-      }
-      @keyframes wSlide {
-        0% { transform: translateX(0px); }
-        100% { transform: translateX(-36px); }
-      }
-      @keyframes cBob {
-        0%, 100% { transform: translateY(0px); opacity: 0.85; }
-        50% { transform: translateY(3px); opacity: 1; }
-      }
+      @keyframes sTwinkle { 0%, 100% { opacity: 0.35; } 50% { opacity: 1; } }
+      .waveSlide { animation: wSlide 5s ease-in-out infinite alternate; }
+      .cueBob { animation: cBob 2.2s ease-in-out infinite; }
+      @keyframes wSlide { 0% { transform: translateX(0px); } 100% { transform: translateX(-36px); } }
+      @keyframes cBob { 0%, 100% { transform: translateY(0px); opacity: 0.85; } 50% { transform: translateY(3px); opacity: 1; } }
+      @media (prefers-reduced-motion: reduce) { * { animation: none !important; } }
     </style>
   </defs>
 
-  <!-- Left Adaptive Typography (No Opaque Card) -->
+  <!-- Left Adaptive Typography -->
   <g transform="translate(24, 30)">
-    <!-- Pixel-Bordered Depth Badge -->
     <rect x="0" y="2" width="176" height="24" fill="none" stroke="#7DD3FC" stroke-width="2"/>
     <rect x="8" y="10" width="8" height="8" fill="#7DD3FC"/>
     <rect x="10" y="12" width="4" height="4" fill="#38BDF8"/>
     <text x="24" y="18" class="mono" font-size="11.5" font-weight="700" fill="#7DD3FC" letter-spacing="0.8">▼ 0m · SURFACE</text>
 
-    <!-- Main Name -->
-    <text x="0" y="72" class="sans" font-size="40" font-weight="800" fill="#F0F9FF" letter-spacing="-0.5">Tran Thi Bich Hanh</text>
-
-    <!-- Role & University -->
-    <text x="2" y="104" class="sans" font-size="16.5" font-weight="700" fill="#7DD3FC">
+    <text x="0" y="74" class="sans" font-size="40" font-weight="800" fill="#F0F9FF" letter-spacing="-0.5">Tran Thi Bich Hanh</text>
+    <text x="2" y="108" class="sans" font-size="16.5" font-weight="700" fill="#7DD3FC">
       Software Engineer  ·  IT Student @ VNU-HCM University of Science
     </text>
-
-    <!-- Tagline -->
-    <text x="2" y="134" class="sans" font-size="14.5" font-weight="500" fill="#CBD5E1">
+    <text x="2" y="138" class="sans" font-size="14.5" font-weight="500" fill="#CBD5E1">
       Diving deep into clean code, thoughtful UI &amp; scalable web apps
     </text>
-
-    <!-- Location & Focus Micro-line -->
-    <text x="2" y="164" class="mono" font-size="12" font-weight="600" fill="#5EEAD4">
+    <text x="2" y="168" class="mono" font-size="12" font-weight="600" fill="#5EEAD4">
       Ho Chi Minh City, Vietnam  ·  Full-Stack &amp; Frontend
     </text>
 
-    <!-- Scroll Cue -->
-    <g class="cueBob" transform="translate(2, 198)">
-      <text x="0" y="0" class="mono" font-size="11.5" font-weight="600" fill="#CBD5E1">↓ Scroll to dive deeper</text>
+    <!-- Scroll Cue (Outer static translate, inner CSS animation!) -->
+    <g transform="translate(2, 206)">
+      <g class="cueBob">
+        <text x="0" y="0" class="mono" font-size="11.5" font-weight="600" fill="#CBD5E1">↓ Scroll to dive deeper</text>
+      </g>
     </g>
   </g>
 
   <!-- Right Side: Articulated Starry Pixel Humpback Whale, Spout, Bubbles & Sparkles -->
   <g>
-    <!-- Twinkling Pixel Stars & Sparkles -->
-    <g transform="translate(540, 26)"><g class="twk1">
+    <g transform="translate(540, 28)"><g class="twk1">
       <path class="pK" d="M4 0h2v2h-2zM2 2h2v2h-2zM6 2h2v2h-2zM0 4h4v2h-4zM6 4h4v2h-4zM2 6h2v2h-2zM6 6h2v2h-2zM4 8h2v2h-2z"/>
       <path class="pC" d="M4 2h2v2h-2zM4 6h2v2h-2z"/>
       <path class="pW" d="M4 4h2v2h-2z"/>
     </g></g>
-    <g transform="translate(696, 18)"><g class="twk2">
+    <g transform="translate(696, 20)"><g class="twk2">
       <path class="pH" d="M4 0h2v2h-2zM0 4h2v2h-2zM8 4h2v2h-2zM4 8h2v2h-2z"/>
       <path class="pW" d="M4 2h2v2h-2zM2 4h2v2h-2zM6 4h2v2h-2zM4 6h2v2h-2z"/>
       <path class="pC" d="M4 4h2v2h-2z"/>
     </g></g>
-    <g transform="translate(872, 22)"><g class="twk3">
+    <g transform="translate(872, 24)"><g class="twk3">
       <path class="pK" d="M4 0h2v2h-2zM2 2h2v2h-2zM6 2h2v2h-2zM0 4h4v2h-4zM6 4h4v2h-4zM2 6h2v2h-2zM6 6h2v2h-2zM4 8h2v2h-2z"/>
       <path class="pC" d="M4 2h2v2h-2zM4 6h2v2h-2z"/>
       <path class="pW" d="M4 4h2v2h-2z"/>
     </g></g>
-    <g transform="translate(622, 212)"><g class="twk4">
+    <g transform="translate(622, 224)"><g class="twk4">
       <path class="pC" d="M2 0h2v2h-2zM0 2h2v2h-2zM4 2h2v2h-2zM2 4h2v2h-2z"/>
       <path class="pW" d="M2 2h2v2h-2z"/>
     </g></g>
-    <g transform="translate(818, 202)"><g class="twk5">
+    <g transform="translate(818, 212)"><g class="twk5">
       <path class="pH" d="M4 0h2v2h-2zM0 4h2v2h-2zM8 4h2v2h-2zM4 8h2v2h-2z"/>
       <path class="pW" d="M4 2h2v2h-2zM2 4h2v2h-2zM6 4h2v2h-2zM4 6h2v2h-2z"/>
       <path class="pC" d="M4 4h2v2h-2z"/>
     </g></g>
-
-    <!-- Rising Swaying Hollow Pixel Bubbles -->
-    <g transform="translate(544, 154)"><g class="bub1">
+    <g transform="translate(544, 164)"><g class="bub1">
       <path class="pR" d="M4 0h6v2h-6zM2 2h2v2h-2zM10 2h2v2h-2zM0 4h2v6h-2zM12 4h2v6h-2zM2 10h2v2h-2zM10 10h2v2h-2zM4 12h6v2h-6z"/>
       <path class="pJ" d="M4 2h2v2h-2zM2 4h2v2h-2z"/>
       <path class="pW" d="M6 2h2v2h-2z"/>
       <path class="pI" d="M8 2h2v2h-2zM4 4h8v2h-8zM2 6h10v4h-10zM4 10h6v2h-6z"/>
     </g></g>
-    <g transform="translate(856, 114)"><g class="bub2">
+    <g transform="translate(856, 124)"><g class="bub2">
       <path class="pM" d="M2 0h6v2h-6zM0 2h2v6h-2zM8 2h2v6h-2zM2 8h6v2h-6z"/>
       <path class="pJ" d="M2 2h2v2h-2z"/>
       <path class="pI" d="M4 2h4v2h-4zM2 4h6v4h-6z"/>
     </g></g>
-    <g transform="translate(872, 152)"><g class="bub3">
+    <g transform="translate(872, 162)"><g class="bub3">
       <path class="pM" d="M4 0h6v2h-6zM2 2h2v2h-2zM10 2h2v2h-2zM0 4h2v6h-2zM12 4h2v6h-2zM2 10h2v2h-2zM10 10h2v2h-2zM4 12h6v2h-6z"/>
       <path class="pJ" d="M4 2h2v2h-2zM2 4h2v2h-2z"/>
       <path class="pW" d="M6 2h2v2h-2z"/>
       <path class="pI" d="M8 2h2v2h-2zM4 4h8v2h-8zM2 6h10v4h-10zM4 10h6v2h-6z"/>
     </g></g>
-    <g transform="translate(566, 200)"><g class="bub4">
+    <g transform="translate(566, 212)"><g class="bub4">
       <path class="pR" d="M2 0h6v2h-6zM0 2h2v6h-2zM8 2h2v6h-2zM2 8h6v2h-6z"/>
       <path class="pJ" d="M2 2h2v2h-2z"/>
       <path class="pI" d="M4 2h4v2h-4zM2 4h6v4h-6z"/>
     </g></g>
-    <g transform="translate(608, 46)"><g class="bub5">
+    <g transform="translate(608, 52)"><g class="bub5">
       <path class="pR" d="M2 0h2v2h-2zM0 2h2v2h-2zM4 2h2v2h-2zM2 4h2v2h-2z"/>
       <path class="pJ" d="M2 2h2v2h-2z"/>
     </g></g>
-    <g transform="translate(838, 52)"><g class="bub6">
+    <g transform="translate(838, 58)"><g class="bub6">
       <path class="pM" d="M2 0h2v2h-2zM0 2h2v2h-2zM4 2h2v2h-2zM2 4h2v2h-2z"/>
       <path class="pJ" d="M2 2h2v2h-2z"/>
     </g></g>
-
-    <!-- Fluid Articulated Pixel Humpback Whale (64x36 @ 4px grid) -->
-    <g transform="translate(681, 130)">
+    <g transform="translate(681, 138)">
       <g class="whaleGlide">
-      <!-- Glowing Starburst Ahead of Snout -->
       <g transform="translate(-72, -40)">
-        <g class="starCorePulse">
-          <path class="pY" d="M-4 -4h4v4h-4z"/>
-          <path class="pC" d="M0 -4h4v4h-4zM-4 0h4v4h-4zM4 0h4v4h-4zM0 4h4v4h-4z"/>
-          <path class="pK" d="M4 -4h4v4h-4zM-8 0h4v4h-4zM8 0h4v4h-4zM-4 4h4v4h-4zM4 4h4v4h-4z"/>
-          <path class="pW" d="M0 0h4v4h-4z"/>
-        </g>
-        <g class="starRaysPulse">
-          <path class="pY" d="M0 -20h4v4h-4zM16 -12h4v4h-4zM-12 -8h4v4h-4zM8 -4h4v4h-4zM-16 0h4v4h-4zM16 0h4v4h-4zM8 4h4v4h-4zM12 8h4v4h-4zM0 16h4v4h-4z"/>
-          <path class="pK" d="M0 -16h4v12h-4zM20 -16h4v4h-4zM12 -8h4v4h-4zM-8 -4h4v4h-4zM-12 0h4v4h-4zM12 0h4v4h-4zM-8 4h4v4h-4zM-12 8h4v4h-4zM0 8h4v8h-4z"/>
-          <path class="pG" d="M-16 -12h4v4h-4zM-20 0h4v4h-4zM20 0h4v4h-4zM-16 12h4v4h-4zM16 12h4v4h-4z"/>
-        </g>
+        <g class="starCorePulse"><path class="pY" d="M-4 -4h4v4h-4z"/><path class="pC" d="M0 -4h4v4h-4zM-4 0h4v4h-4zM4 0h4v4h-4zM0 4h4v4h-4z"/><path class="pK" d="M4 -4h4v4h-4zM-8 0h4v4h-4zM8 0h4v4h-4zM-4 4h4v4h-4zM4 4h4v4h-4z"/><path class="pW" d="M0 0h4v4h-4z"/></g>
+        <g class="starRaysPulse"><path class="pY" d="M0 -20h4v4h-4zM16 -12h4v4h-4zM-12 -8h4v4h-4zM8 -4h4v4h-4zM-16 0h4v4h-4zM16 0h4v4h-4zM8 4h4v4h-4zM12 8h4v4h-4zM0 16h4v4h-4z"/><path class="pK" d="M0 -16h4v12h-4zM20 -16h4v4h-4zM12 -8h4v4h-4zM-8 -4h4v4h-4zM-12 0h4v4h-4zM12 0h4v4h-4zM-8 4h4v4h-4zM-12 8h4v4h-4zM0 8h4v8h-4z"/><path class="pG" d="M-16 -12h4v4h-4zM-20 0h4v4h-4zM20 0h4v4h-4zM-16 12h4v4h-4zM16 12h4v4h-4z"/></g>
       </g>
-
-      <!-- Background Stardust Ribbon -->
-      <g class="ribbonWaveBack">
-        <path class="pG" d="M104 -64h4v4h-4zM92 -60h4v4h-4zM124 -60h4v4h-4zM84 -56h4v4h-4zM116 -56h8v4h-8zM132 -52h4v4h-4zM4 -20h4v4h-4zM24 -16h4v4h-4z"/>
-        <path class="pY" d="M108 -64h4v4h-4zM116 -64h8v4h-8zM96 -60h8v4h-8zM128 -60h4v8h-4zM140 -60h4v4h-4zM88 -56h4v4h-4zM80 -52h8v4h-8zM124 -52h4v4h-4zM136 -52h4v4h-4zM84 -48h4v4h-4zM8 -20h4v4h-4zM16 -20h8v4h-8zM0 -16h8v4h-8zM28 -16h4v8h-4z"/>
-        <path class="pK" d="M112 -64h4v4h-4zM104 -60h4v4h-4zM92 -56h4v4h-4zM124 -56h4v4h-4zM136 -56h4v4h-4zM128 -52h4v4h-4zM12 -20h4v4h-4zM32 -12h4v4h-4z"/>
-        <path class="pA" d="M108 -60h8v4h-8zM96 -56h8v4h-8zM88 -52h8v8h-8zM8 -16h8v8h-8z"/>
-        <path class="pU" d="M116 -60h8v4h-8zM104 -56h4v4h-4zM96 -52h4v8h-4zM16 -16h8v4h-8zM4 -12h4v4h-4z"/>
-      </g>
-
-      <!-- Segment 1: Head & Front Torso -->
-      <g>
-        <path class="pO" d="M-44 -28h12v4h-12zM-48 -24h4v8h-4zM-28 -24h8v4h-8zM-20 -20h12v4h-12zM-52 -16h4v12h-4zM-8 -16h12v4h-12zM4 -12h12v4h-12zM16 -8h24v4h-24zM-48 -4h4v8h-4zM36 -4h4v4h-4zM-44 4h4v4h-4zM-40 8h4v4h-4zM-36 12h8v4h-8zM-16 12h4v4h-4zM-24 16h12v4h-12zM-20 20h4v4h-4zM12 20h28v4h-28zM-24 24h8v16h-8zM4 24h4v8h-4zM0 32h8v4h-8zM-8 36h8v4h-8zM-20 40h8v4h-8z"/>
-        <path class="pH" d="M-44 -24h12v4h-12zM-36 -20h12v4h-12zM-24 -16h12v4h-12zM-16 -12h12v4h-12zM0 -8h8v4h-8zM-12 8h4v12h-4zM-16 20h4v4h-4z"/>
-        <path class="pL" d="M-32 -24h4v4h-4zM-24 -20h4v4h-4zM-12 -16h4v4h-4zM-4 -12h8v4h-8zM8 -8h8v4h-8zM16 -4h20v4h-20zM-8 8h4v12h-4zM-12 20h4v4h-4zM-16 24h4v4h-4zM-12 32h4v4h-4z"/>
-        <path class="pP" d="M-44 -20h8v4h-8zM-48 -16h4v8h-4zM-36 -16h12v4h-12zM-40 -12h4v4h-4zM-32 -12h8v4h-8zM-48 -8h8v4h-8zM-36 -8h4v4h-4zM-28 -8h8v4h-8zM-44 -4h4v4h-4zM-36 -4h8v4h-8zM-24 -4h8v4h-8zM-44 0h8v4h-8zM-32 0h4v4h-4zM-24 0h12v4h-12zM-40 4h8v4h-8zM-28 4h4v4h-4zM-20 4h8v8h-8zM-36 8h12v4h-12zM-28 12h4v4h-4zM-20 12h4v4h-4z"/>
-        <path class="pS" d="M-44 -16h8v4h-8zM-44 -12h4v4h-4zM-36 -12h4v4h-4zM-40 -8h4v8h-4zM-32 -8h4v4h-4zM-28 -4h4v8h-4zM-36 0h4v4h-4zM-32 4h4v4h-4zM-24 4h4v12h-4z"/>
-        <path class="pB" d="M-24 -12h8v4h-8zM-20 -8h4v4h-4zM-12 -8h12v4h-12zM-16 -4h32v4h-32zM-12 0h52v4h-52zM-8 4h48v4h-48zM-4 8h44v8h-44zM-4 16h20v4h-20zM-8 20h16v4h-16zM-12 24h12v4h-12zM-16 28h16v4h-16zM-16 32h4v8h-4zM-8 32h4v4h-4z"/>
-        <path class="pE" d="M-16 -8h4v4h-4z"/>
-        <path class="pD" d="M-12 4h4v4h-4zM16 16h24v4h-24zM8 20h4v4h-4zM0 24h4v8h-4zM-4 32h4v4h-4z"/>
-      </g>
-
-      <!-- Multi-Stage Blowhole Water Spout -->
+      <g class="ribbonWaveBack"><path class="pG" d="M104 -64h4v4h-4zM92 -60h4v4h-4zM124 -60h4v4h-4zM84 -56h4v4h-4zM116 -56h8v4h-8zM132 -52h4v4h-4zM4 -20h4v4h-4zM24 -16h4v4h-4z"/><path class="pY" d="M108 -64h4v4h-4zM116 -64h8v4h-8zM96 -60h8v4h-8zM128 -60h4v8h-4zM140 -60h4v4h-4zM88 -56h4v4h-4zM80 -52h8v4h-8zM124 -52h4v4h-4zM136 -52h4v4h-4zM84 -48h4v4h-4zM8 -20h4v4h-4zM16 -20h8v4h-8zM0 -16h8v4h-8zM28 -16h4v8h-4z"/><path class="pK" d="M112 -64h4v4h-4zM104 -60h4v4h-4zM92 -56h4v4h-4zM124 -56h4v4h-4zM136 -56h4v4h-4zM128 -52h4v4h-4zM12 -20h4v4h-4zM32 -12h4v4h-4z"/><path class="pA" d="M108 -60h8v4h-8zM96 -56h8v4h-8zM88 -52h8v8h-8zM8 -16h8v8h-8z"/><path class="pU" d="M116 -60h8v4h-8zM104 -56h4v4h-4zM96 -52h4v8h-4zM16 -16h8v4h-8zM4 -12h4v4h-4z"/></g>
+      <g><path class="pO" d="M-44 -28h12v4h-12zM-48 -24h4v8h-4zM-28 -24h8v4h-8zM-20 -20h12v4h-12zM-52 -16h4v12h-4zM-8 -16h12v4h-12zM4 -12h12v4h-12zM16 -8h24v4h-24zM-48 -4h4v8h-4zM36 -4h4v4h-4zM-44 4h4v4h-4zM-40 8h4v4h-4zM-36 12h8v4h-8zM-16 12h4v4h-4zM-24 16h12v4h-12zM-20 20h4v4h-4zM12 20h28v4h-28zM-24 24h8v16h-8zM4 24h4v8h-4zM0 32h8v4h-8zM-8 36h8v4h-8zM-20 40h8v4h-8z"/><path class="pH" d="M-44 -24h12v4h-12zM-36 -20h12v4h-12zM-24 -16h12v4h-12zM-16 -12h12v4h-12zM0 -8h8v4h-8zM-12 8h4v12h-4zM-16 20h4v4h-4z"/><path class="pL" d="M-32 -24h4v4h-4zM-24 -20h4v4h-4zM-12 -16h4v4h-4zM-4 -12h8v4h-8zM8 -8h8v4h-8zM16 -4h20v4h-20zM-8 8h4v12h-4zM-12 20h4v4h-4zM-16 24h4v4h-4zM-12 32h4v4h-4z"/><path class="pP" d="M-44 -20h8v4h-8zM-48 -16h4v8h-4zM-36 -16h12v4h-12zM-40 -12h4v4h-4zM-32 -12h8v4h-8zM-48 -8h8v4h-8zM-36 -8h4v4h-4zM-28 -8h8v4h-8zM-44 -4h4v4h-4zM-36 -4h8v4h-8zM-24 -4h8v4h-8zM-44 0h8v4h-8zM-32 0h4v4h-4zM-24 0h12v4h-12zM-40 4h8v4h-8zM-28 4h4v4h-4zM-20 4h8v8h-8zM-36 8h12v4h-12zM-28 12h4v4h-4zM-20 12h4v4h-4z"/><path class="pS" d="M-44 -16h8v4h-8zM-44 -12h4v4h-4zM-36 -12h4v4h-4zM-40 -8h4v8h-4zM-32 -8h4v4h-4zM-28 -4h4v8h-4zM-36 0h4v4h-4zM-32 4h4v4h-4zM-24 4h4v12h-4z"/><path class="pB" d="M-24 -12h8v4h-8zM-20 -8h4v4h-4zM-12 -8h12v4h-12zM-16 -4h32v4h-32zM-12 0h52v4h-52zM-8 4h48v4h-48zM-4 8h44v8h-44zM-4 16h20v4h-20zM-8 20h16v4h-16zM-12 24h12v4h-12zM-16 28h16v4h-16zM-16 32h4v8h-4zM-8 32h4v4h-4z"/><path class="pE" d="M-16 -8h4v4h-4z"/><path class="pD" d="M-12 4h4v4h-4zM16 16h24v4h-24zM8 20h4v4h-4zM0 24h4v8h-4zM-4 32h4v4h-4z"/></g>
       <g transform="translate(-20, -24)">
-        <g class="spoutJet">
-          <path class="pL" d="M-4 -44h4v4h-4zM4 -44h4v4h-4zM-4 -32h4v4h-4zM4 -32h4v4h-4zM-4 -20h4v8h-4zM4 -20h4v8h-4zM-4 -8h4v4h-4zM4 -8h4v4h-4z"/>
-          <path class="pW" d="M0 -44h4v12h-4zM0 -28h4v8h-4zM0 -16h4v4h-4zM0 -4h4v4h-4z"/>
-          <path class="pP" d="M-4 -40h4v4h-4zM4 -40h4v4h-4z"/>
-          <path class="pH" d="M-4 -36h4v4h-4zM4 -36h4v4h-4zM0 -32h4v4h-4zM-4 -24h4v4h-4zM4 -24h4v4h-4zM0 -20h4v4h-4zM0 -12h4v8h-4zM0 0h4v4h-4z"/>
-        </g>
-        <g class="spoutArcL">
-          <path class="pL" d="M-16 -52h12v4h-12zM-24 -48h8v4h-8zM-28 -44h4v4h-4zM-32 -40h4v4h-4z"/>
-          <path class="pH" d="M-16 -48h8v4h-8zM-24 -44h4v4h-4zM-8 -44h4v4h-4zM-28 -40h4v4h-4zM-28 -32h4v4h-4z"/>
-          <path class="pW" d="M-8 -48h8v4h-8zM-20 -44h4v4h-4z"/>
-          <path class="pA" d="M-32 -36h4v4h-4z"/>
-        </g>
-        <g class="spoutArcR">
-          <path class="pL" d="M8 -52h12v4h-12zM20 -48h8v4h-8zM28 -44h4v4h-4zM32 -40h4v4h-4z"/>
-          <path class="pW" d="M4 -48h8v4h-8zM20 -44h4v4h-4z"/>
-          <path class="pH" d="M12 -48h8v4h-8zM8 -44h4v4h-4zM24 -44h4v4h-4zM28 -40h4v4h-4zM28 -32h4v4h-4z"/>
-          <path class="pA" d="M32 -36h4v4h-4z"/>
-        </g>
-        <g class="spoutMist">
-          <path class="pW" d="M-12 -56h4v4h-4zM12 -56h4v4h-4zM0 -48h4v4h-4z"/>
-          <path class="pH" d="M-24 -52h4v4h-4zM24 -52h4v4h-4zM-16 -40h4v4h-4zM16 -40h4v4h-4z"/>
-          <path class="pL" d="M-32 -44h4v4h-4zM32 -44h4v4h-4z"/>
-          <path class="pA" d="M-24 -32h4v4h-4zM24 -32h4v4h-4z"/>
-        </g>
+        <g class="spoutJet"><path class="pL" d="M-4 -44h4v4h-4zM4 -44h4v4h-4zM-4 -32h4v4h-4zM4 -32h4v4h-4zM-4 -20h4v8h-4zM4 -20h4v8h-4zM-4 -8h4v4h-4zM4 -8h4v4h-4z"/><path class="pW" d="M0 -44h4v12h-4zM0 -28h4v8h-4zM0 -16h4v4h-4zM0 -4h4v4h-4z"/><path class="pP" d="M-4 -40h4v4h-4zM4 -40h4v4h-4z"/><path class="pH" d="M-4 -36h4v4h-4zM4 -36h4v4h-4zM0 -32h4v4h-4zM-4 -24h4v4h-4zM4 -24h4v4h-4zM0 -20h4v4h-4zM0 -12h4v8h-4zM0 0h4v4h-4z"/></g>
+        <g class="spoutArcL"><path class="pL" d="M-16 -52h12v4h-12zM-24 -48h8v4h-8zM-28 -44h4v4h-4zM-32 -40h4v4h-4z"/><path class="pH" d="M-16 -48h8v4h-8zM-24 -44h4v4h-4zM-8 -44h4v4h-4zM-28 -40h4v4h-4zM-28 -32h4v4h-4z"/><path class="pW" d="M-8 -48h8v4h-8zM-20 -44h4v4h-4z"/><path class="pA" d="M-32 -36h4v4h-4z"/></g>
+        <g class="spoutArcR"><path class="pL" d="M8 -52h12v4h-12zM20 -48h8v4h-8zM28 -44h4v4h-4zM32 -40h4v4h-4z"/><path class="pW" d="M4 -48h8v4h-8zM20 -44h4v4h-4z"/><path class="pH" d="M12 -48h8v4h-8zM8 -44h4v4h-4zM24 -44h4v4h-4zM28 -40h4v4h-4zM28 -32h4v4h-4z"/><path class="pA" d="M32 -36h4v4h-4z"/></g>
+        <g class="spoutMist"><path class="pW" d="M-12 -56h4v4h-4zM12 -56h4v4h-4zM0 -48h4v4h-4z"/><path class="pH" d="M-24 -52h4v4h-4zM24 -52h4v4h-4zM-16 -40h4v4h-4zM16 -40h4v4h-4z"/><path class="pL" d="M-32 -44h4v4h-4zM32 -44h4v4h-4z"/><path class="pA" d="M-24 -32h4v4h-4zM24 -32h4v4h-4z"/></g>
       </g>
-
-      <!-- Articulated Pectoral Fin (Rowing Stroke) -->
       <g transform="translate(8, 8)">
-        <g class="pecFinRow">
-          <path class="pH" d="M-4 0h4v16h-4z"/>
-          <path class="pL" d="M0 0h4v16h-4z"/>
-          <path class="pB" d="M4 0h16v4h-16zM4 4h20v12h-20zM0 16h24v4h-24zM4 20h20v12h-20zM8 32h20v4h-20zM12 36h20v4h-20zM16 40h20v4h-20zM20 44h16v4h-16zM24 48h12v4h-12zM32 52h4v4h-4z"/>
-          <path class="pO" d="M-8 4h4v12h-4zM28 4h4v20h-4zM-8 16h8v4h-8zM-4 20h8v4h-8zM0 24h4v8h-4zM28 24h8v4h-8zM28 28h4v4h-4zM4 32h4v4h-4zM32 32h4v4h-4zM8 36h4v4h-4zM36 36h4v4h-4zM12 40h4v4h-4zM40 40h4v16h-4zM16 44h4v4h-4zM20 48h4v4h-4zM24 52h8v4h-8zM32 56h8v4h-8z"/>
-          <path class="pD" d="M24 4h4v28h-4zM28 32h4v4h-4zM32 36h4v4h-4zM36 40h4v16h-4z"/>
-        </g>
+        <g class="pecFinRow"><path class="pH" d="M-4 0h4v16h-4z"/><path class="pL" d="M0 0h4v16h-4z"/><path class="pB" d="M4 0h16v4h-16zM4 4h20v12h-20zM0 16h24v4h-24zM4 20h20v12h-20zM8 32h20v4h-20zM12 36h20v4h-20zM16 40h20v4h-20zM20 44h16v4h-16zM24 48h12v4h-12zM32 52h4v4h-4z"/><path class="pO" d="M-8 4h4v12h-4zM28 4h4v20h-4zM-8 16h8v4h-8zM-4 20h8v4h-8zM0 24h4v8h-4zM28 24h8v4h-8zM28 28h4v4h-4zM4 32h4v4h-4zM32 32h4v4h-4zM8 36h4v4h-4zM36 36h4v4h-4zM12 40h4v4h-4zM40 40h4v16h-4zM16 44h4v4h-4zM20 48h4v4h-4zM24 52h8v4h-8zM32 56h8v4h-8z"/><path class="pD" d="M24 4h4v28h-4zM28 32h4v4h-4zM32 36h4v4h-4zM36 40h4v16h-4z"/></g>
       </g>
-
-      <!-- Segment 2 -> 3 -> 4: Traveling Dorsoventral Wave -->
       <g transform="translate(32, 0)">
         <g class="midRearFlex">
-          <path class="pO" d="M-8 -8h16v4h-16zM0 -4h24v4h-24zM32 8h4v4h-4zM28 12h4v4h-4zM12 16h12v4h-12z"/>
-          <path class="pL" d="M-8 -4h8v4h-8z"/>
-          <path class="pB" d="M-8 0h44v8h-44zM-8 8h36v4h-36zM-8 12h32v4h-32z"/>
-          <path class="pD" d="M28 8h4v4h-4zM24 12h4v4h-4zM-8 16h20v4h-20z"/>
+          <path class="pO" d="M-8 -8h16v4h-16zM0 -4h24v4h-24zM32 8h4v4h-4zM28 12h4v4h-4zM12 16h12v4h-12z"/><path class="pL" d="M-8 -4h8v4h-8z"/><path class="pB" d="M-8 0h44v8h-44zM-8 8h36v4h-36zM-8 12h32v4h-32z"/><path class="pD" d="M28 8h4v4h-4zM24 12h4v4h-4zM-8 16h20v4h-20z"/>
           <g transform="translate(28, -8)">
             <g class="tailStockFlex">
-              <path class="pO" d="M16 -16h8v4h-8zM12 -12h4v4h-4zM24 -12h4v4h-4zM8 -8h4v4h-4zM28 -8h4v8h-4zM4 -4h4v4h-4zM0 0h8v4h-8zM24 0h4v4h-4zM-4 4h8v4h-8zM20 4h4v4h-4zM16 8h4v4h-4zM12 12h4v4h-4zM4 16h8v4h-8z"/>
-              <path class="pB" d="M16 -12h8v4h-8zM12 -8h12v4h-12zM8 -4h16v4h-16zM8 0h12v4h-12zM4 4h12v4h-12zM-4 8h16v4h-16zM-4 12h12v4h-12zM-4 16h4v4h-4z"/>
-              <path class="pD" d="M24 -8h4v8h-4zM20 0h4v4h-4zM16 4h4v4h-4zM12 8h4v4h-4zM8 12h4v4h-4zM0 16h4v4h-4z"/>
+              <path class="pO" d="M16 -16h8v4h-8zM12 -12h4v4h-4zM24 -12h4v4h-4zM8 -8h4v4h-4zM28 -8h4v8h-4zM4 -4h4v4h-4zM0 0h8v4h-8zM24 0h4v4h-4zM-4 4h8v4h-8zM20 4h4v4h-4zM16 8h4v4h-4zM12 12h4v4h-4zM4 16h8v4h-8z"/><path class="pB" d="M16 -12h8v4h-8zM12 -8h12v4h-12zM8 -4h16v4h-16zM8 0h12v4h-12zM4 4h12v4h-12zM-4 8h16v4h-16zM-4 12h12v4h-12zM-4 16h4v4h-4z"/><path class="pD" d="M24 -8h4v8h-4zM20 0h4v4h-4zM16 4h4v4h-4zM12 8h4v4h-4zM8 12h4v4h-4zM0 16h4v4h-4z"/>
               <g transform="translate(20, -12)">
-                <g class="tailFlukeWhip">
-                  <path class="pO" d="M-20 -28h8v4h-8zM44 -28h8v4h-8zM-20 -24h4v12h-4zM-8 -24h4v4h-4zM40 -24h4v4h-4zM52 -24h4v4h-4zM-4 -20h4v4h-4zM32 -20h4v4h-4zM48 -20h4v4h-4zM0 -16h4v4h-4zM24 -16h4v4h-4zM44 -16h4v4h-4zM-16 -12h4v8h-4zM4 -12h4v4h-4zM20 -12h4v4h-4zM40 -12h4v4h-4zM8 -8h4v4h-4zM16 -8h4v4h-4zM36 -8h4v4h-4zM-12 -4h4v8h-4zM32 -4h4v4h-4zM28 0h4v4h-4zM20 4h4v4h-4z"/>
-                  <path class="pH" d="M-16 -24h4v12h-4zM44 -24h4v4h-4zM36 -20h4v4h-4zM28 -16h4v4h-4zM24 -12h4v4h-4zM20 -8h4v4h-4z"/>
-                  <path class="pL" d="M-12 -24h4v4h-4zM48 -24h4v4h-4zM-8 -20h4v4h-4z"/>
-                  <path class="pB" d="M-12 -20h4v4h-4zM40 -20h8v4h-8zM-12 -16h12v4h-12zM32 -16h12v4h-12zM-12 -12h16v4h-16zM28 -12h8v4h-8zM-12 -8h20v4h-20zM24 -8h8v4h-8zM-8 -4h36v4h-36zM-8 0h32v4h-32zM-8 4h24v4h-24z"/>
-                  <path class="pD" d="M36 -12h4v4h-4zM32 -8h4v4h-4zM28 -4h4v4h-4zM24 0h4v4h-4zM16 4h4v4h-4z"/>
-                </g>
+                <g class="tailFlukeWhip"><path class="pO" d="M-20 -28h8v4h-8zM44 -28h8v4h-8zM-20 -24h4v12h-4zM-8 -24h4v4h-4zM40 -24h4v4h-4zM52 -24h4v4h-4zM-4 -20h4v4h-4zM32 -20h4v4h-4zM48 -20h4v4h-4zM0 -16h4v4h-4zM24 -16h4v4h-4zM44 -16h4v4h-4zM-16 -12h4v8h-4zM4 -12h4v4h-4zM20 -12h4v4h-4zM40 -12h4v4h-4zM8 -8h4v4h-4zM16 -8h4v4h-4zM36 -8h4v4h-4zM-12 -4h4v8h-4zM32 -4h4v4h-4zM28 0h4v4h-4zM20 4h4v4h-4z"/><path class="pH" d="M-16 -24h4v12h-4zM44 -24h4v4h-4zM36 -20h4v4h-4zM28 -16h4v4h-4zM24 -12h4v4h-4zM20 -8h4v4h-4z"/><path class="pL" d="M-12 -24h4v4h-4zM48 -24h4v4h-4zM-8 -20h4v4h-4z"/><path class="pB" d="M-12 -20h4v4h-4zM40 -20h8v4h-8zM-12 -16h12v4h-12zM32 -16h12v4h-12zM-12 -12h16v4h-16zM28 -12h8v4h-8zM-12 -8h20v4h-20zM24 -8h8v4h-8zM-8 -4h36v4h-36zM-8 0h32v4h-32zM-8 4h24v4h-24z"/><path class="pD" d="M36 -12h4v4h-4zM32 -8h4v4h-4zM28 -4h4v4h-4zM24 0h4v4h-4zM16 4h4v4h-4z"/></g>
               </g>
             </g>
           </g>
         </g>
       </g>
-
-      <!-- Foreground Swirling Stardust Ribbon -->
-      <g class="ribbonWaveFront">
-        <path class="pG" d="M-60 -28h4v4h-4zM-64 -20h4v4h-4zM-64 -12h4v4h-4zM-60 -4h4v4h-4zM108 -4h4v4h-4zM24 0h4v4h-4zM-52 4h4v4h-4zM100 4h4v4h-4zM32 8h4v4h-4zM96 8h4v4h-4zM-44 12h4v4h-4zM-40 16h4v4h-4zM40 16h4v4h-4zM84 16h4v4h-4zM-32 20h4v4h-4zM-20 20h4v4h-4zM44 20h4v4h-4zM56 24h4v4h-4zM80 24h4v4h-4z"/>
-        <path class="pY" d="M-56 -28h4v4h-4zM-60 -24h4v8h-4zM-64 -16h4v4h-4zM-60 -12h4v8h-4zM-56 -4h4v8h-4zM28 0h4v8h-4zM104 0h4v8h-4zM-48 4h4v8h-4zM36 8h4v8h-4zM100 8h4v4h-4zM-40 12h4v4h-4zM-32 12h8v4h-8zM92 12h4v4h-4zM-36 16h8v4h-8zM44 16h4v4h-4zM88 16h4v4h-4zM-28 20h8v4h-8zM48 20h8v4h-8zM76 20h8v4h-8zM60 24h20v4h-20z"/>
-        <path class="pK" d="M-56 -24h4v4h-4zM108 0h4v4h-4zM32 4h4v4h-4zM-36 12h4v4h-4zM40 12h4v4h-4zM-28 16h8v4h-8zM48 16h4v4h-4zM56 20h4v4h-4zM84 20h4v4h-4zM44 28h4v4h-4z"/>
-        <path class="pA" d="M-56 -20h4v12h-4zM-52 -8h4v4h-4zM-52 -4h8v4h-8zM-48 0h8v4h-8zM-44 4h8v4h-8zM108 4h4v4h-4zM-40 8h8v4h-8zM104 8h8v4h-8zM44 12h8v4h-8zM100 12h4v4h-4zM52 16h8v4h-8zM92 16h8v4h-8zM60 20h8v4h-8zM88 20h4v4h-4z"/>
-        <path class="pU" d="M-60 -16h4v4h-4zM-56 -8h4v4h-4zM-52 0h4v4h-4zM-44 8h4v4h-4zM96 12h4v4h-4z"/>
-      </g>
+      <g class="ribbonWaveFront"><path class="pG" d="M-60 -28h4v4h-4zM-64 -20h4v4h-4zM-64 -12h4v4h-4zM-60 -4h4v4h-4zM108 -4h4v4h-4zM24 0h4v4h-4zM-52 4h4v4h-4zM100 4h4v4h-4zM32 8h4v4h-4zM96 8h4v4h-4zM-44 12h4v4h-4zM-40 16h4v4h-4zM40 16h4v4h-4zM84 16h4v4h-4zM-32 20h4v4h-4zM-20 20h4v4h-4zM44 20h4v4h-4zM56 24h4v4h-4zM80 24h4v4h-4z"/><path class="pY" d="M-56 -28h4v4h-4zM-60 -24h4v8h-4zM-64 -16h4v4h-4zM-60 -12h4v8h-4zM-56 -4h4v8h-4zM28 0h4v8h-4zM104 0h4v8h-4zM-48 4h4v8h-4zM36 8h4v8h-4zM100 8h4v4h-4zM-40 12h4v4h-4zM-32 12h8v4h-8zM92 12h4v4h-4zM-36 16h8v4h-8zM44 16h4v4h-4zM88 16h4v4h-4zM-28 20h8v4h-8zM48 20h8v4h-8zM76 20h8v4h-8zM60 24h20v4h-20z"/><path class="pK" d="M-56 -24h4v4h-4zM108 0h4v4h-4zM32 4h4v4h-4zM-36 12h4v4h-4zM40 12h4v4h-4zM-28 16h8v4h-8zM48 16h4v4h-4zM56 20h4v4h-4zM84 20h4v4h-4zM44 28h4v4h-4z"/><path class="pA" d="M-56 -20h4v12h-4zM-52 -8h4v4h-4zM-52 -4h8v4h-8zM-48 0h8v4h-8zM-44 4h8v4h-8zM108 4h4v4h-4zM-40 8h8v4h-8zM104 8h8v4h-8zM44 12h8v4h-8zM100 12h4v4h-4zM52 16h8v4h-8zM92 16h8v4h-8zM60 20h8v4h-8zM88 20h4v4h-4z"/><path class="pU" d="M-60 -16h4v4h-4zM-56 -8h4v4h-4zM-52 0h4v4h-4zM-44 8h4v4h-4zM96 12h4v4h-4z"/></g>
       </g>
     </g>
   </g>
 
-  <!-- Thin Stepped Pixel Wave Accent Line Along Bottom (No Solid Fill) -->
-  <g class="waveSlide" transform="translate(0, 240)">
-    <rect x="0" y="8" width="36" height="4" fill="#7DD3FC"/>
-    <rect x="36" y="4" width="36" height="4" fill="#99F6E4"/>
-    <rect x="72" y="0" width="36" height="4" fill="#BAE6FD"/>
-    <rect x="108" y="4" width="36" height="4" fill="#99F6E4"/>
-    <rect x="144" y="8" width="36" height="4" fill="#7DD3FC"/>
-    <rect x="180" y="4" width="36" height="4" fill="#99F6E4"/>
-    <rect x="216" y="0" width="36" height="4" fill="#BAE6FD"/>
-    <rect x="252" y="4" width="36" height="4" fill="#99F6E4"/>
-    <rect x="288" y="8" width="36" height="4" fill="#7DD3FC"/>
-    <rect x="324" y="4" width="36" height="4" fill="#99F6E4"/>
-    <rect x="360" y="0" width="36" height="4" fill="#BAE6FD"/>
-    <rect x="396" y="4" width="36" height="4" fill="#99F6E4"/>
-    <rect x="432" y="8" width="36" height="4" fill="#7DD3FC"/>
-    <rect x="468" y="4" width="36" height="4" fill="#99F6E4"/>
-    <rect x="504" y="0" width="36" height="4" fill="#BAE6FD"/>
-    <rect x="540" y="4" width="36" height="4" fill="#99F6E4"/>
-    <rect x="576" y="8" width="36" height="4" fill="#7DD3FC"/>
-    <rect x="612" y="4" width="36" height="4" fill="#99F6E4"/>
-    <rect x="648" y="0" width="36" height="4" fill="#BAE6FD"/>
-    <rect x="684" y="4" width="36" height="4" fill="#99F6E4"/>
-    <rect x="720" y="8" width="36" height="4" fill="#7DD3FC"/>
-    <rect x="756" y="4" width="36" height="4" fill="#99F6E4"/>
-    <rect x="792" y="0" width="36" height="4" fill="#BAE6FD"/>
-    <rect x="828" y="4" width="36" height="4" fill="#99F6E4"/>
-    <rect x="864" y="8" width="36" height="4" fill="#7DD3FC"/>
-    <rect x="900" y="4" width="36" height="4" fill="#99F6E4"/>
+  <!-- Bottom Stepped Pixel Wave (Outer static translate, inner CSS animation!) -->
+  <g transform="translate(0, 260)">
+    <g class="waveSlide">
+      <rect x="0" y="8" width="36" height="4" fill="#7DD3FC"/>
+      <rect x="36" y="4" width="36" height="4" fill="#99F6E4"/>
+      <rect x="72" y="0" width="36" height="4" fill="#BAE6FD"/>
+      <rect x="108" y="4" width="36" height="4" fill="#99F6E4"/>
+      <rect x="144" y="8" width="36" height="4" fill="#7DD3FC"/>
+      <rect x="180" y="4" width="36" height="4" fill="#99F6E4"/>
+      <rect x="216" y="0" width="36" height="4" fill="#BAE6FD"/>
+      <rect x="252" y="4" width="36" height="4" fill="#99F6E4"/>
+      <rect x="288" y="8" width="36" height="4" fill="#7DD3FC"/>
+      <rect x="324" y="4" width="36" height="4" fill="#99F6E4"/>
+      <rect x="360" y="0" width="36" height="4" fill="#BAE6FD"/>
+      <rect x="396" y="4" width="36" height="4" fill="#99F6E4"/>
+      <rect x="432" y="8" width="36" height="4" fill="#7DD3FC"/>
+      <rect x="468" y="4" width="36" height="4" fill="#99F6E4"/>
+      <rect x="504" y="0" width="36" height="4" fill="#BAE6FD"/>
+      <rect x="540" y="4" width="36" height="4" fill="#99F6E4"/>
+      <rect x="576" y="8" width="36" height="4" fill="#7DD3FC"/>
+      <rect x="612" y="4" width="36" height="4" fill="#99F6E4"/>
+      <rect x="648" y="0" width="36" height="4" fill="#BAE6FD"/>
+      <rect x="684" y="4" width="36" height="4" fill="#99F6E4"/>
+      <rect x="720" y="8" width="36" height="4" fill="#7DD3FC"/>
+      <rect x="756" y="4" width="36" height="4" fill="#99F6E4"/>
+      <rect x="792" y="0" width="36" height="4" fill="#BAE6FD"/>
+      <rect x="828" y="4" width="36" height="4" fill="#99F6E4"/>
+      <rect x="864" y="8" width="36" height="4" fill="#7DD3FC"/>
+      <rect x="900" y="4" width="36" height="4" fill="#99F6E4"/>
+    </g>
   </g>
 </svg>

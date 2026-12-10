@@ -31,7 +31,7 @@ jobs:
         with:
           node-version: "20"
 
-      - name: Generate Contribution Waves SVGs
+      - name: Generate GitHub Stats & Contribution Waves SVGs
         env:
           GITHUB_USERNAME: ${{ github.repository_owner }}
           GITHUB_TOKEN: ${{ secrets.GH_STATS_TOKEN || secrets.GITHUB_TOKEN }}
@@ -45,13 +45,13 @@ jobs:
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
 
           TEMP_DIR="$(mktemp -d)"
-          cp dist/activity-graph-dark.svg dist/activity-graph-light.svg "$TEMP_DIR/"
+          cp dist/activity-graph-dark.svg dist/activity-graph-light.svg dist/github-stats-dark.svg dist/github-stats-light.svg "$TEMP_DIR/"
 
           git checkout --orphan output
           git rm -rf --quiet .
           git clean -fdq
 
-          cp "$TEMP_DIR/activity-graph-dark.svg" "$TEMP_DIR/activity-graph-light.svg" .
-          git add activity-graph-dark.svg activity-graph-light.svg
-          git commit -m "chore: update contribution waves activity graph"
+          cp "$TEMP_DIR"/*.svg .
+          git add activity-graph-dark.svg activity-graph-light.svg github-stats-dark.svg github-stats-light.svg
+          git commit -m "chore: update GitHub stats and contribution waves SVGs"
           git push --force origin output

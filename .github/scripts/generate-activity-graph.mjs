@@ -29,7 +29,7 @@ function toUtcIsoDate(date) {
 }
 
 function formatShortUtcDate(isoDate) {
-  const [year, month, day] = isoDate.split('-').map(Number);
+  const [, month, day] = isoDate.split('-').map(Number);
   return `${MONTHS[month - 1]} ${day}`;
 }
 
@@ -54,12 +54,13 @@ function buildMockDays(days, zero = false) {
 
 async function fetchFromGraphQL(username, token, days) {
   const to = new Date();
-  const from = new Date(to.getTime() - (days + 5) * 86_400_000);
+  const from = new Date(to.getTime() - 365 * 86_400_000);
   const query = `
     query ($username: String!, $from: DateTime!, $to: DateTime!) {
       user(login: $username) {
         contributionsCollection(from: $from, to: $to) {
           contributionCalendar {
+            totalContributions
             weeks {
               contributionDays {
                 date
@@ -98,7 +99,8 @@ async function fetchFromGraphQL(username, token, days) {
     throw new Error(`GraphQL errors: ${JSON.stringify(json.errors)}`);
   }
 
-  const weeks = json?.data?.user?.contributionsCollection?.contributionCalendar?.weeks;
+  const calendar = json?.data?.user?.contributionsCollection?.contributionCalendar;
+  const weeks = calendar?.weeks;
   if (!Array.isArray(weeks)) {
     throw new Error('GraphQL response missing contributionCalendar.weeks');
   }
@@ -117,7 +119,11 @@ async function fetchFromGraphQL(username, token, days) {
     throw new Error(`GraphQL returned too few days (${flattened.length})`);
   }
 
-  return flattened.slice(-days);
+  const summed = flattened.reduce((s, d) => s + d.contributionCount, 0);
+  return {
+    days31: flattened.slice(-days),
+    totalContributions1Y: Number(calendar.totalContributions) || summed,
+  };
 }
 
 async function fetchFromPublicCalendar(username, days) {
@@ -173,20 +179,87 @@ async function fetchFromPublicCalendar(username, days) {
     throw new Error(`Public calendar HTML parsed only ${sorted.length} days`);
   }
 
-  return sorted.slice(-days);
+  return {
+    days31: sorted.slice(-days),
+    totalContributions1Y: sorted.reduce((s, d) => s + d.contributionCount, 0),
+  };
 }
 
-async function getContributionDays() {
+async function safeFetchJson(url, headers) {
+  try {
+    const res = await fetch(url, { headers });
+    if (!res.ok) {
+      console.warn(`[warn] REST fetch ${url} returned HTTP ${res.status}`);
+      return null;
+    }
+    return await res.json();
+  } catch (err) {
+    console.warn(`[warn] REST fetch ${url} failed: ${err.message}`);
+    return null;
+  }
+}
+
+async function fetchProfileStats(username, token) {
+  const headers = {
+    'User-Agent': 'contribution-waves-action',
+    Accept: 'application/vnd.github+json',
+    ...(token ? { Authorization: `Bearer ${token}` } : {}),
+  };
+  const encodedUser = encodeURIComponent(username);
+
+  const [userJson, reposJson, prsJson, issuesJson] = await Promise.all([
+    safeFetchJson(`https://api.github.com/users/${encodedUser}`, headers),
+    safeFetchJson(`https://api.github.com/users/${encodedUser}/repos?per_page=100&type=owner`, headers),
+    safeFetchJson(`https://api.github.com/search/issues?q=author:${encodedUser}+type:pr&per_page=1`, headers),
+    safeFetchJson(`https://api.github.com/search/issues?q=author:${encodedUser}+type:issue&per_page=1`, headers),
+  ]);
+
+  const stars = Array.isArray(reposJson)
+    ? reposJson.reduce((sum, repo) => sum + (Number(repo?.stargazers_count) || 0), 0)
+    : 0;
+
+  return {
+    displayName: (userJson && typeof userJson.name === 'string' && userJson.name.trim()) || username,
+    publicRepos: Math.max(0, Number(userJson?.public_repos) || 0),
+    followers: Math.max(0, Number(userJson?.followers) || 0),
+    stars,
+    prs: Math.max(0, Number(prsJson?.total_count) || 0),
+    issues: Math.max(0, Number(issuesJson?.total_count) || 0),
+  };
+}
+
+async function getContributionAndProfileData() {
   if (USE_MOCK_ZERO) {
-    return buildMockDays(DAYS, true);
+    return {
+      daysData: buildMockDays(DAYS, true),
+      stats: {
+        displayName: USERNAME,
+        totalContributions1Y: 0,
+        stars: 0,
+        prs: 0,
+        issues: 0,
+        publicRepos: 0,
+      },
+    };
   }
   if (USE_MOCK) {
-    return buildMockDays(DAYS, false);
+    return {
+      daysData: buildMockDays(DAYS, false),
+      stats: {
+        displayName: 'Tran Thi Bich Hanh',
+        totalContributions1Y: 267,
+        stars: 14,
+        prs: 18,
+        issues: 9,
+        publicRepos: 12,
+      },
+    };
   }
 
+  let calendarData = null;
   if (TOKEN) {
     try {
-      return await fetchFromGraphQL(USERNAME, TOKEN, DAYS);
+      calendarData = await fetchFromGraphQL(USERNAME, TOKEN, DAYS);
     } catch (err) {
       console.warn(`[warn] GraphQL fetch failed, falling back to public calendar: ${err.message}`);
     }
@@ -194,7 +267,19 @@ async function getContributionDays() {
     console.warn('[warn] GITHUB_TOKEN not set; using public contribution calendar fallback.');
   }
 
-  return await fetchFromPublicCalendar(USERNAME, DAYS);
+  if (!calendarData) {
+    calendarData = await fetchFromPublicCalendar(USERNAME, DAYS);
+  }
+
+  const profileStats = await fetchProfileStats(USERNAME, TOKEN);
+
+  return {
+    daysData: calendarData.days31,
+    stats: {
+      ...profileStats,
+      totalContributions1Y: calendarData.totalContributions1Y,
+    },
+  };
 }
 
 function computeNiceScale(maxCount, tickCount = 4) {
@@ -308,6 +393,13 @@ const THEMES = {
   dark: {
     eyebrow: '#7DD3FC',
     title: '#F0F9FF',
+    statsTitle: '#A5F3FC',
+    statsText: '#E2E8F0',
+    statsMuted: '#94A3B8',
+    statsIcon: '#F9A8D4',
+    ringTrack: '#334155',
+    ringProgress: '#7DD3FC',
+    rankText: '#F0F9FF',
     subtitle: '#94A3B8',
     pillBg: '#1E293B',
     pillBgOpacity: '0.72',
@@ -331,6 +423,13 @@ const THEMES = {
   light: {
     eyebrow: '#0284C7',
     title: '#0F4C81',
+    statsTitle: '#0F4C81',
+    statsText: '#334155',
+    statsMuted: '#64748B',
+    statsIcon: '#F472B6',
+    ringTrack: '#CBD5E1',
+    ringProgress: '#38BDF8',
+    rankText: '#16324F',
     subtitle: '#64748B',
     pillBg: '#E0F2FE',
     pillBgOpacity: '0.85',
@@ -353,7 +452,7 @@ const THEMES = {
   },
 };
 
-function renderSvg(daysData, themeName, username) {
+function renderActivityGraphSvg(daysData, themeName, username) {
   const palette = THEMES[themeName];
   const width = 900;
   const height = 320;
@@ -436,7 +535,7 @@ function renderSvg(daysData, themeName, username) {
 
   const ariaLabel = `Contribution Waves for ${username}: ${total} contributions over the last ${daysData.length} days`;
 
-  return `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 ${width} ${height}" width="100%" role="img" aria-label="${escapeXml(ariaLabel)}">
+  return `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 ${width} ${height}" width="${width}" height="${height}" role="img" aria-label="${escapeXml(ariaLabel)}">
   <defs>
     <style>
       .sans { font-family: 'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', sans-serif; }
@@ -478,23 +577,132 @@ function renderSvg(daysData, themeName, username) {
 `;
 }
 
+function computeRank(stats) {
+  const score =
+    stats.stars * 3 +
+    stats.totalContributions1Y * 0.25 +
+    stats.prs * 4 +
+    stats.issues * 2 +
+    stats.publicRepos * 2;
+
+  if (score <= 0) {
+    return { rank: 'B', progress: 0 };
+  }
+
+  let rank = 'B';
+  if (score >= 300) rank = 'S';
+  else if (score >= 160) rank = 'A+';
+  else if (score >= 85) rank = 'A';
+  else if (score >= 40) rank = 'B+';
+
+  const progress = clamp(score / 320, 0.08, 0.96);
+  return { rank, progress };
+}
+
+function renderStatsSvg(stats, themeName) {
+  const palette = THEMES[themeName];
+  const width = 460;
+  const height = 195;
+
+  const cx = 386;
+  const cy = 108;
+  const r = 40;
+  const circumference = 2 * Math.PI * r;
+  const { rank, progress } = computeRank(stats);
+  const dashOffset = circumference * (1 - progress);
+
+  const rows = [
+    {
+      label: 'Total Stars Earned:',
+      value: stats.stars.toLocaleString('en-US'),
+      icon: `<path d="M8 .25a.75.75 0 0 1 .673.418l1.882 3.815 4.21.612a.75.75 0 0 1 .416 1.279l-3.046 2.97.719 4.192a.75.75 0 0 1-1.088.791L8 12.347l-3.766 1.98a.75.75 0 0 1-1.088-.79l.72-4.194L.818 6.374a.75.75 0 0 1 .416-1.28l4.21-.611L7.327.668A.75.75 0 0 1 8 .25Z" />`,
+    },
+    {
+      label: 'Contributions (1Y):',
+      value: stats.totalContributions1Y.toLocaleString('en-US'),
+      icon: `<path d="M11.93 8.5a4.002 4.002 0 0 1-7.86 0H.75a.75.75 0 0 1 0-1.5h3.32a4.002 4.002 0 0 1 7.86 0h3.32a.75.75 0 0 1 0 1.5Zm-1.43-.75a2.5 2.5 0 1 0-5 0 2.5 2.5 0 0 0 5 0Z" />`,
+    },
+    {
+      label: 'Total PRs:',
+      value: stats.prs.toLocaleString('en-US'),
+      icon: `<path d="M1.5 3.25a2.25 2.25 0 1 1 3 2.122v5.256a2.251 2.251 0 1 1-1.5 0V5.372A2.25 2.25 0 0 1 1.5 3.25Zm5.677-.177L9.573.677A.25.25 0 0 1 10 .854V2.5h1A2.5 2.5 0 0 1 13.5 5v5.628a2.251 2.251 0 1 1-1.5 0V5a1 1 0 0 0-1-1h-1v1.646a.25.25 0 0 1-.427.177L7.177 3.427a.25.25 0 0 1 0-.354ZM3.75 2.5a.75.75 0 1 0 0 1.5.75.75 0 0 0 0-1.5Zm0 9.5a.75.75 0 1 0 0 1.5.75.75 0 0 0 0-1.5Zm8.25.75a.75.75 0 1 0 1.5 0 .75.75 0 0 0-1.5 0Z" />`,
+    },
+    {
+      label: 'Total Issues:',
+      value: stats.issues.toLocaleString('en-US'),
+      icon: `<path d="M8 9.5a1.5 1.5 0 1 0 0-3 1.5 1.5 0 0 0 0 3Z" /><path d="M8 0a8 8 0 1 1 0 16A8 8 0 0 1 8 0ZM1.5 8a6.5 6.5 0 1 0 13 0 6.5 6.5 0 0 0-13 0Z" />`,
+    },
+    {
+      label: 'Public Repositories:',
+      value: stats.publicRepos.toLocaleString('en-US'),
+      icon: `<path d="M2 2.5A2.5 2.5 0 0 1 4.5 0h8.75a.75.75 0 0 1 .75.75v12.5a.75.75 0 0 1-.75.75h-2.5a.75.75 0 0 1 0-1.5h1.75v-2h-8a1 1 0 0 0-.714 1.7.75.75 0 1 1-1.072 1.05A2.495 2.495 0 0 1 2 11.5Zm10.5-1h-8a1 1 0 0 0-1 1v6.708A2.486 2.486 0 0 1 4.5 9h8ZM5 12.25a.25.25 0 0 1 .25-.25h3.5a.25.25 0 0 1 .25.25v3.25a.25.25 0 0 1-.4.2l-1.45-1.087a.249.249 0 0 0-.3 0L5.4 15.7a.25.25 0 0 1-.4-.2Z" />`,
+    },
+  ];
+
+  const startY = 66;
+  const rowStep = 26;
+  const rowsSvg = rows
+    .map((row, idx) => {
+      const y = startY + idx * rowStep;
+      const iconY = y - 12;
+      return `
+    <g transform="translate(24, ${iconY})" fill="${palette.statsIcon}">
+      ${row.icon}
+    </g>
+    <text x="48" y="${y}" class="sans" font-size="13.5" font-weight="600" fill="${palette.statsText}">${escapeXml(row.label)}</text>
+    <text x="295" y="${y}" text-anchor="end" class="sans" font-size="13.5" font-weight="700" fill="${palette.statsText}">${escapeXml(row.value)}</text>`;
+    })
+    .join('');
+
+  const title = `${stats.displayName}'s GitHub Stats`;
+  const ariaLabel = `${title}: ${stats.stars} stars, ${stats.totalContributions1Y} contributions, ${stats.prs} PRs, ${stats.issues} issues, ${stats.publicRepos} repositories`;
+
+  return `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 ${width} ${height}" width="${width}" height="${height}" role="img" aria-label="${escapeXml(ariaLabel)}">
+  <defs>
+    <style>
+      .sans { font-family: 'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', sans-serif; }
+      .mono { font-family: 'JetBrains Mono', 'Fira Code', Consolas, monospace; }
+    </style>
+  </defs>
+
+  <!-- Title -->
+  <text x="24" y="34" class="sans" font-size="17" font-weight="700" fill="${palette.statsTitle}">${escapeXml(title)}</text>
+
+  <!-- Stat Rows -->
+  <g>${rowsSvg}
+  </g>
+
+  <!-- Ocean Rank Ring -->
+  <g>
+    <circle cx="${cx}" cy="${cy}" r="${r}" fill="none" stroke="${palette.ringTrack}" stroke-width="6" />
+    <circle cx="${cx}" cy="${cy}" r="${r}" fill="none" stroke="${palette.ringProgress}" stroke-width="6" stroke-linecap="round" stroke-dasharray="${circumference.toFixed(2)}" stroke-dashoffset="${dashOffset.toFixed(2)}" transform="rotate(-90 ${cx} ${cy})" />
+    <text x="${cx}" y="${cy + 9}" text-anchor="middle" class="sans" font-size="26" font-weight="800" fill="${palette.rankText}">${escapeXml(rank)}</text>
+  </g>
+</svg>
+`;
+}
+
 async function main() {
-  const daysData = await getContributionDays();
+  const { daysData, stats } = await getContributionAndProfileData();
   fs.mkdirSync(OUTPUT_DIR, { recursive: true });
 
-  const darkSvg = renderSvg(daysData, 'dark', USERNAME);
-  const lightSvg = renderSvg(daysData, 'light', USERNAME);
+  const files = [
+    ['activity-graph-dark.svg', renderActivityGraphSvg(daysData, 'dark', USERNAME)],
+    ['activity-graph-light.svg', renderActivityGraphSvg(daysData, 'light', USERNAME)],
+    ['github-stats-dark.svg', renderStatsSvg(stats, 'dark')],
+    ['github-stats-light.svg', renderStatsSvg(stats, 'light')],
+  ];
 
-  const darkPath = path.join(OUTPUT_DIR, 'activity-graph-dark.svg');
-  const lightPath = path.join(OUTPUT_DIR, 'activity-graph-light.svg');
+  for (const [name, content] of files) {
+    fs.writeFileSync(path.join(OUTPUT_DIR, name), content, 'utf8');
+  }
 
-  fs.writeFileSync(darkPath, darkSvg, 'utf8');
-  fs.writeFileSync(lightPath, lightSvg, 'utf8');
-
-  console.log(`Generated ${darkPath} and ${lightPath} (${daysData.length} days, user=${USERNAME})`);
+  console.log(
+    `Generated 4 SVGs in ${OUTPUT_DIR} (${daysData.length} days, 1Y=${stats.totalContributions1Y}, stars=${stats.stars}, user=${USERNAME})`
+  );
 }
 
 main().catch((err) => {
-  console.error('[error] Failed to generate contribution waves SVG:', err);
+  console.error('[error] Failed to generate GitHub SVGs:', err);
   process.exit(1);
 });
