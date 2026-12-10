@@ -49,6 +49,21 @@
 <!-- 🐳 Animated Pastel Pixel Whale Transition -->
 <div align="center">
   <img src="./assets/pixel-whale-swim.svg" width="100%" alt="Animated pastel pixel whale swimming across the ocean" />
+
+  <details>
+    <summary><code>52 Hz</code> · <em>Why the whale? (click to tune in)</em></summary>
+    <br />
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="./assets/signal-52hz-dark.svg" />
+      <source media="(prefers-color-scheme: light)" srcset="./assets/signal-52hz-light.svg" />
+      <img src="./assets/signal-52hz-light.svg" width="76%" alt="52 Hz Pixel Soundwave — The 52-Hertz Whale Signal" />
+    </picture>
+    <p align="center">
+      First detected in the Pacific in <strong>1989</strong>, the <strong>52-hertz whale</strong> ("52 Blue") calls at a frequency higher than any other blue or fin whale—earning the nickname <em>"the loneliest whale in the world."</em><br />
+      Yet for decades, its consistent migrations across thousands of miles suggested it was thriving on its own wavelength—until hydrophones in 2010 picked up similar 52 Hz signals elsewhere, hinting it might not be the only one of its kind.<br /><br />
+      <em>A quiet reminder to stay curious, build on your own frequency, and keep sending out signals—others out there may be tuned to 52 Hz too.</em>
+    </p>
+  </details>
 </div>
 
 <br />

@@ -1,0 +1,85 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 68" width="100%" shape-rendering="crispEdges" role="img" aria-label="52 Hz Pixel Soundwave — Pacific Signal 1989 to Present">
+  <defs>
+    <style>
+      .mono { font-family: 'JetBrains Mono', 'Fira Code', Consolas, monospace; }
+      .ledPulse { animation: ledBlink 2.2s ease-in-out infinite; }
+      .twk { animation: sTwinkle 2.6s ease-in-out infinite; }
+      .b0 { animation: waveBar 1.8s ease-in-out infinite 0s; transform-origin: 0px 0px; }
+      .b1 { animation: waveBar 1.8s ease-in-out infinite -0.22s; transform-origin: 0px 0px; }
+      .b2 { animation: waveBar 1.8s ease-in-out infinite -0.44s; transform-origin: 0px 0px; }
+      .b3 { animation: waveBar 1.8s ease-in-out infinite -0.66s; transform-origin: 0px 0px; }
+      .b4 { animation: waveBar 1.8s ease-in-out infinite -0.88s; transform-origin: 0px 0px; }
+      .b5 { animation: waveBar 1.8s ease-in-out infinite -1.10s; transform-origin: 0px 0px; }
+      .b6 { animation: waveBar 1.8s ease-in-out infinite -1.32s; transform-origin: 0px 0px; }
+      @keyframes ledBlink { 0%, 100% { opacity: 1; } 50% { opacity: 0.35; } }
+      @keyframes sTwinkle { 0%, 100% { opacity: 0.4; } 50% { opacity: 1; } }
+      @keyframes waveBar { 0%, 100% { transform: scaleY(0.35); } 50% { transform: scaleY(1); } }
+      @media (prefers-reduced-motion: reduce) { * { animation: none !important; } }
+    </style>
+  </defs>
+
+  <!-- Subtle Pixel Corner Brackets -->
+  <g fill="#334155">
+    <rect x="4" y="6" width="14" height="2"/>
+    <rect x="4" y="6" width="2" height="14"/>
+    <rect x="662" y="6" width="14" height="2"/>
+    <rect x="674" y="6" width="2" height="14"/>
+    <rect x="4" y="60" width="14" height="2"/>
+    <rect x="4" y="48" width="2" height="14"/>
+    <rect x="662" y="60" width="14" height="2"/>
+    <rect x="674" y="48" width="2" height="14"/>
+  </g>
+
+  <!-- Left 52 Hz Signal Badge -->
+  <g transform="translate(18, 28)">
+    <g class="ledPulse">
+      <rect x="0" y="0" width="8" height="8" fill="#5EEAD4"/>
+      <rect x="2" y="2" width="4" height="4" fill="#A7F3D0"/>
+    </g>
+  </g>
+  <text x="36" y="36" class="mono" font-size="15" font-weight="800" fill="#7DD3FC">52 Hz</text>
+  <text x="36" y="51" class="mono" font-size="9.5" font-weight="600" fill="#94A3B8" letter-spacing="1.2">PACIFIC SIGNAL</text>
+
+  <!-- Center Pixel Soundwave Baseline & 28 Equalizer Bars -->
+  <rect x="174" y="33" width="348" height="2" fill="#334155" fill-opacity="0.55"/>
+  <g>
+    <g transform="translate(180, 34)"><rect class="b0" x="0" y="-4" width="6" height="8" fill="#A5B4FC"/></g>
+    <g transform="translate(192, 34)"><rect class="b1" x="0" y="-6" width="6" height="12" fill="#A5B4FC"/></g>
+    <g transform="translate(204, 34)"><rect class="b2" x="0" y="-9" width="6" height="18" fill="#A5B4FC"/></g>
+    <g transform="translate(216, 34)"><rect class="b3" x="0" y="-7" width="6" height="14" fill="#A5B4FC"/></g>
+    <g transform="translate(228, 34)"><rect class="b4" x="0" y="-12" width="6" height="24" fill="#7DD3FC"/></g>
+    <g transform="translate(240, 34)"><rect class="b5" x="0" y="-16" width="6" height="32" fill="#7DD3FC"/></g>
+    <g transform="translate(252, 34)"><rect class="b6" x="0" y="-11" width="6" height="22" fill="#7DD3FC"/></g>
+    <g transform="translate(264, 34)"><rect class="b0" x="0" y="-8" width="6" height="16" fill="#7DD3FC"/></g>
+    <g transform="translate(276, 34)"><rect class="b1" x="0" y="-14" width="6" height="28" fill="#7DD3FC"/></g>
+    <g transform="translate(288, 34)"><rect class="b2" x="0" y="-19" width="6" height="38" fill="#7DD3FC"/></g>
+    <g transform="translate(300, 34)"><rect class="b3" x="0" y="-22" width="6" height="44" fill="#5EEAD4"/></g>
+    <g transform="translate(312, 34)"><rect class="b4" x="0" y="-17" width="6" height="34" fill="#5EEAD4"/></g>
+    <g transform="translate(324, 34)"><rect class="b5" x="0" y="-12" width="6" height="24" fill="#5EEAD4"/></g>
+    <g transform="translate(336, 34)"><rect class="b6" x="0" y="-20" width="6" height="40" fill="#F9A8D4"/></g>
+    <g transform="translate(348, 34)"><rect class="b0" x="0" y="-24" width="6" height="48" fill="#F9A8D4"/></g>
+    <g transform="translate(360, 34)"><rect class="b1" x="0" y="-18" width="6" height="36" fill="#F9A8D4"/></g>
+    <g transform="translate(372, 34)"><rect class="b2" x="0" y="-13" width="6" height="26" fill="#5EEAD4"/></g>
+    <g transform="translate(384, 34)"><rect class="b3" x="0" y="-21" width="6" height="42" fill="#5EEAD4"/></g>
+    <g transform="translate(396, 34)"><rect class="b4" x="0" y="-17" width="6" height="34" fill="#5EEAD4"/></g>
+    <g transform="translate(408, 34)"><rect class="b5" x="0" y="-11" width="6" height="22" fill="#7DD3FC"/></g>
+    <g transform="translate(420, 34)"><rect class="b6" x="0" y="-15" width="6" height="30" fill="#7DD3FC"/></g>
+    <g transform="translate(432, 34)"><rect class="b0" x="0" y="-10" width="6" height="20" fill="#7DD3FC"/></g>
+    <g transform="translate(444, 34)"><rect class="b1" x="0" y="-7" width="6" height="14" fill="#7DD3FC"/></g>
+    <g transform="translate(456, 34)"><rect class="b2" x="0" y="-12" width="6" height="24" fill="#7DD3FC"/></g>
+    <g transform="translate(468, 34)"><rect class="b3" x="0" y="-9" width="6" height="18" fill="#A5B4FC"/></g>
+    <g transform="translate(480, 34)"><rect class="b4" x="0" y="-6" width="6" height="12" fill="#A5B4FC"/></g>
+    <g transform="translate(492, 34)"><rect class="b5" x="0" y="-7" width="6" height="14" fill="#A5B4FC"/></g>
+    <g transform="translate(504, 34)"><rect class="b6" x="0" y="-4" width="6" height="8" fill="#A5B4FC"/></g>
+  </g>
+
+  <!-- Right Year Stamp & Twinkling Pixel Star -->
+  <g transform="translate(544, 29)">
+    <g class="twk">
+      <rect x="3" y="0" width="3" height="9" fill="#FEF08A"/>
+      <rect x="0" y="3" width="9" height="3" fill="#FEF08A"/>
+      <rect x="3" y="3" width="3" height="3" fill="#FFFFFF"/>
+    </g>
+  </g>
+  <text x="562" y="37" class="mono" font-size="10.5" font-weight="600" fill="#94A3B8" letter-spacing="0.8">1989 — PRESENT</text>
+</svg>
