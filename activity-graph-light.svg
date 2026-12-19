@@ -1,0 +1,85 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 320" width="900" height="320" role="img" aria-label="Contribution Waves for Tran-Thi-Bich-Hanh: 125 contributions over the last 31 days">
+  <defs>
+    <style>
+      .sans { font-family: 'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', sans-serif; }
+      .mono { font-family: 'JetBrains Mono', 'Fira Code', Consolas, monospace; }
+    </style>
+    <linearGradient id="areaGrad-light" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#BAE6FD" stop-opacity="0.75" />
+      <stop offset="100%" stop-color="#BAE6FD" stop-opacity="0.06" />
+    </linearGradient>
+  </defs>
+
+  <!-- Header -->
+  <text x="48" y="28" class="mono" font-size="11" font-weight="700" fill="#0284C7" letter-spacing="1.4">SONAR TELEMETRY  //  LAST 31 DAYS</text>
+  <text x="48" y="54" class="sans" font-size="20" font-weight="800" fill="#0F4C81">Contribution Waves</text>
+
+  <!-- Summary Pill -->
+  <rect x="624" y="27" width="240" height="28" rx="14" fill="#E0F2FE" fill-opacity="0.85" stroke="#BAE6FD" stroke-width="1" />
+  <text x="744" y="45" text-anchor="middle" class="mono" font-size="11.5" font-weight="600" fill="#0F4C81">125 contributions · Peak 46/day</text>
+
+  <!-- Grid & Y Axis -->
+  <g>
+    <line x1="56" y1="266.00" x2="864" y2="266.00" stroke="#CBD5E1" stroke-width="1.5" />
+    <text x="44" y="270.00" text-anchor="end" class="mono" font-size="11" fill="#64748B">0</text>
+    <line x1="56" y1="220.50" x2="864" y2="220.50" stroke="#CBD5E1" stroke-opacity="0.75" stroke-width="1" stroke-dasharray="4 5" />
+    <text x="44" y="224.50" text-anchor="end" class="mono" font-size="11" fill="#64748B">20</text>
+    <line x1="56" y1="175.00" x2="864" y2="175.00" stroke="#CBD5E1" stroke-opacity="0.75" stroke-width="1" stroke-dasharray="4 5" />
+    <text x="44" y="179.00" text-anchor="end" class="mono" font-size="11" fill="#64748B">40</text>
+    <line x1="56" y1="129.50" x2="864" y2="129.50" stroke="#CBD5E1" stroke-opacity="0.75" stroke-width="1" stroke-dasharray="4 5" />
+    <text x="44" y="133.50" text-anchor="end" class="mono" font-size="11" fill="#64748B">60</text>
+    <line x1="56" y1="84.00" x2="864" y2="84.00" stroke="#CBD5E1" stroke-opacity="0.75" stroke-width="1" stroke-dasharray="4 5" />
+    <text x="44" y="88.00" text-anchor="end" class="mono" font-size="11" fill="#64748B">80</text>
+  </g>
+
+  <!-- Area & Wave Line -->
+  <path d="M 56.00 161.35 C 64.98 173.48, 73.96 182.51, 82.93 197.75 C 91.91 212.99, 100.89 259.18, 109.87 259.18 C 118.84 259.18, 127.82 259.18, 136.80 259.18 C 145.78 259.18, 154.76 263.73, 163.73 263.73 C 172.71 263.73, 181.69 256.90, 190.67 256.90 C 199.64 256.90, 208.62 266.00, 217.60 266.00 C 226.58 266.00, 235.56 266.00, 244.53 266.00 C 253.51 266.00, 262.49 266.00, 271.47 266.00 C 280.44 266.00, 289.42 266.00, 298.40 266.00 C 307.38 266.00, 316.36 259.18, 325.33 259.18 C 334.31 259.18, 343.29 266.00, 352.27 266.00 C 361.24 266.00, 370.22 266.00, 379.20 266.00 C 388.18 266.00, 397.16 266.00, 406.13 266.00 C 415.11 266.00, 424.09 266.00, 433.07 266.00 C 442.04 266.00, 451.02 266.00, 460.00 266.00 C 468.98 266.00, 477.96 266.00, 486.93 266.00 C 495.91 266.00, 504.89 266.00, 513.87 266.00 C 522.84 266.00, 531.82 266.00, 540.80 266.00 C 549.78 266.00, 558.76 263.73, 567.73 263.73 C 576.71 263.73, 585.69 266.00, 594.67 266.00 C 603.64 266.00, 612.62 202.30, 621.60 202.30 C 630.58 202.30, 639.56 266.00, 648.53 266.00 C 657.51 266.00, 666.49 266.00, 675.47 266.00 C 684.44 266.00, 693.42 266.00, 702.40 266.00 C 711.38 266.00, 720.36 264.94, 729.33 263.73 C 738.31 262.51, 747.29 254.63, 756.27 254.63 C 765.24 254.63, 774.22 266.00, 783.20 266.00 C 792.18 266.00, 801.16 266.00, 810.13 266.00 C 819.11 266.00, 828.09 266.00, 837.07 266.00 C 846.04 266.00, 855.02 266.00, 864.00 266.00 L 864.00 266.00 L 56.00 266.00 Z" fill="url(#areaGrad-light)" />
+  <path d="M 56.00 161.35 C 64.98 173.48, 73.96 182.51, 82.93 197.75 C 91.91 212.99, 100.89 259.18, 109.87 259.18 C 118.84 259.18, 127.82 259.18, 136.80 259.18 C 145.78 259.18, 154.76 263.73, 163.73 263.73 C 172.71 263.73, 181.69 256.90, 190.67 256.90 C 199.64 256.90, 208.62 266.00, 217.60 266.00 C 226.58 266.00, 235.56 266.00, 244.53 266.00 C 253.51 266.00, 262.49 266.00, 271.47 266.00 C 280.44 266.00, 289.42 266.00, 298.40 266.00 C 307.38 266.00, 316.36 259.18, 325.33 259.18 C 334.31 259.18, 343.29 266.00, 352.27 266.00 C 361.24 266.00, 370.22 266.00, 379.20 266.00 C 388.18 266.00, 397.16 266.00, 406.13 266.00 C 415.11 266.00, 424.09 266.00, 433.07 266.00 C 442.04 266.00, 451.02 266.00, 460.00 266.00 C 468.98 266.00, 477.96 266.00, 486.93 266.00 C 495.91 266.00, 504.89 266.00, 513.87 266.00 C 522.84 266.00, 531.82 266.00, 540.80 266.00 C 549.78 266.00, 558.76 263.73, 567.73 263.73 C 576.71 263.73, 585.69 266.00, 594.67 266.00 C 603.64 266.00, 612.62 202.30, 621.60 202.30 C 630.58 202.30, 639.56 266.00, 648.53 266.00 C 657.51 266.00, 666.49 266.00, 675.47 266.00 C 684.44 266.00, 693.42 266.00, 702.40 266.00 C 711.38 266.00, 720.36 264.94, 729.33 263.73 C 738.31 262.51, 747.29 254.63, 756.27 254.63 C 765.24 254.63, 774.22 266.00, 783.20 266.00 C 792.18 266.00, 801.16 266.00, 810.13 266.00 C 819.11 266.00, 828.09 266.00, 837.07 266.00 C 846.04 266.00, 855.02 266.00, 864.00 266.00" fill="none" stroke="#38BDF8" stroke-width="2.75" stroke-linecap="round" stroke-linejoin="round" />
+
+  <!-- Data Points -->
+  <g>
+    <circle cx="56.00" cy="161.35" r="8" fill="#FB7185" fill-opacity="0.22" />
+    <circle cx="56.00" cy="161.35" r="4.5" fill="#FB7185" stroke="#FFFFFF" stroke-width="1.75" />
+    <text x="56.00" y="150.35" text-anchor="middle" class="mono" font-size="11" font-weight="700" fill="#E11D48">46</text>
+    <circle cx="82.93" cy="197.75" r="3.5" fill="#FB7185" stroke="#FFFFFF" stroke-width="1.5" />
+    <circle cx="109.87" cy="259.18" r="3.5" fill="#FB7185" stroke="#FFFFFF" stroke-width="1.5" />
+    <circle cx="136.80" cy="259.18" r="3.5" fill="#FB7185" stroke="#FFFFFF" stroke-width="1.5" />
+    <circle cx="163.73" cy="263.73" r="3.5" fill="#FB7185" stroke="#FFFFFF" stroke-width="1.5" />
+    <circle cx="190.67" cy="256.90" r="3.5" fill="#FB7185" stroke="#FFFFFF" stroke-width="1.5" />
+    <circle cx="217.60" cy="266.00" r="2" fill="#38BDF8" fill-opacity="0.55" />
+    <circle cx="244.53" cy="266.00" r="2" fill="#38BDF8" fill-opacity="0.55" />
+    <circle cx="271.47" cy="266.00" r="2" fill="#38BDF8" fill-opacity="0.55" />
+    <circle cx="298.40" cy="266.00" r="2" fill="#38BDF8" fill-opacity="0.55" />
+    <circle cx="325.33" cy="259.18" r="3.5" fill="#FB7185" stroke="#FFFFFF" stroke-width="1.5" />
+    <circle cx="352.27" cy="266.00" r="2" fill="#38BDF8" fill-opacity="0.55" />
+    <circle cx="379.20" cy="266.00" r="2" fill="#38BDF8" fill-opacity="0.55" />
+    <circle cx="406.13" cy="266.00" r="2" fill="#38BDF8" fill-opacity="0.55" />
+    <circle cx="433.07" cy="266.00" r="2" fill="#38BDF8" fill-opacity="0.55" />
+    <circle cx="460.00" cy="266.00" r="2" fill="#38BDF8" fill-opacity="0.55" />
+    <circle cx="486.93" cy="266.00" r="2" fill="#38BDF8" fill-opacity="0.55" />
+    <circle cx="513.87" cy="266.00" r="2" fill="#38BDF8" fill-opacity="0.55" />
+    <circle cx="540.80" cy="266.00" r="2" fill="#38BDF8" fill-opacity="0.55" />
+    <circle cx="567.73" cy="263.73" r="3.5" fill="#FB7185" stroke="#FFFFFF" stroke-width="1.5" />
+    <circle cx="594.67" cy="266.00" r="2" fill="#38BDF8" fill-opacity="0.55" />
+    <circle cx="621.60" cy="202.30" r="3.5" fill="#FB7185" stroke="#FFFFFF" stroke-width="1.5" />
+    <circle cx="648.53" cy="266.00" r="2" fill="#38BDF8" fill-opacity="0.55" />
+    <circle cx="675.47" cy="266.00" r="2" fill="#38BDF8" fill-opacity="0.55" />
+    <circle cx="702.40" cy="266.00" r="2" fill="#38BDF8" fill-opacity="0.55" />
+    <circle cx="729.33" cy="263.73" r="3.5" fill="#FB7185" stroke="#FFFFFF" stroke-width="1.5" />
+    <circle cx="756.27" cy="254.63" r="3.5" fill="#FB7185" stroke="#FFFFFF" stroke-width="1.5" />
+    <circle cx="783.20" cy="266.00" r="2" fill="#38BDF8" fill-opacity="0.55" />
+    <circle cx="810.13" cy="266.00" r="2" fill="#38BDF8" fill-opacity="0.55" />
+    <circle cx="837.07" cy="266.00" r="2" fill="#38BDF8" fill-opacity="0.55" />
+    <circle cx="864.00" cy="266.00" r="2" fill="#38BDF8" fill-opacity="0.55" />
+  </g>
+
+  <!-- X Axis Dates -->
+  <g>
+    <text x="56.00" y="290" text-anchor="start" class="mono" font-size="11" fill="#64748B">Nov 19</text>
+    <text x="217.60" y="290" text-anchor="middle" class="mono" font-size="11" fill="#64748B">Nov 25</text>
+    <text x="379.20" y="290" text-anchor="middle" class="mono" font-size="11" fill="#64748B">Dec 1</text>
+    <text x="540.80" y="290" text-anchor="middle" class="mono" font-size="11" fill="#64748B">Dec 7</text>
+    <text x="702.40" y="290" text-anchor="middle" class="mono" font-size="11" fill="#64748B">Dec 13</text>
+    <text x="864.00" y="290" text-anchor="end" class="mono" font-size="11" fill="#64748B">Dec 19</text>
+  </g>
+</svg>
